@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#192141">
+<meta name="description" content="為博士、20 年以上實驗經驗的生醫研究者打造的轉職職缺雷達。每天自動彙整職缺，內湖・南港・汐止優先。">
+<title>Next Chapter｜生醫轉職雷達</title>
+<style>
+:root{
+  --ink:#192141; --muted:#58617d; --line:#d9deec; --bg:#f0f2f9; --card:#fff;
+  --accent:#3b38bd; --accent-dark:#2c2992; --soft:#eae9ff; --navy:#192141;
+  --good:#237c64; --good-soft:#e3f3ec; --warn:#9a5b00; --warn-soft:#fff3dd; --bad:#a6233c;
+  --sage:#e3f0e8; --sage-ink:#2d6a4a; --sand:#f6ecd9; --sand-ink:#7a5516;
+  --lavender:#eeeafc; --lavender-ink:#5a3fa8; --blue:#e4eefb; --blue-ink:#2a5d9c;
+  --rose:#fbe8ee; --rose-ink:#9c2f55; --teal:#ddf1f3; --teal-ink:#1d6b74;
+  font-family:Inter,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+  color:var(--ink); background:var(--bg); line-height:1.55; font-synthesis:none;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg)}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer;color:inherit;border:0;background:transparent}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid #6261e4;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(30px,4.4vw,50px);line-height:1.12;letter-spacing:-.045em}
+h2{font-size:20px;letter-spacing:-.02em}
+h3{font-size:17px}
+input,select,textarea{border:1px solid #abb5d0;border-radius:6px;background:#fff;color:var(--ink);display:block;width:100%;padding:9px 11px}
+label{display:block;font-size:13px;font-weight:650}
+label input,label textarea,label select{margin-top:6px}
+.sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+
+/* ---------- top bar ---------- */
+.topbar{background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;
+  padding:0 max(24px,calc((100vw - 1240px)/2));min-height:72px;gap:20px}
+.brand,.profile{display:flex;align-items:center;gap:12px;padding:0;text-align:left;white-space:nowrap}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.03em;line-height:1.2}
+.brand small{display:block;color:#c4cae6;font-size:11px;letter-spacing:.08em;margin-top:4px;font-weight:500}
+.brand-icon{background:#d6d2ff;color:#271d72;display:grid;place-items:center;width:36px;height:36px;border-radius:7px;font-size:22px}
+nav{display:flex;align-items:center;gap:4px}
+.nav{color:#dce0f5;padding:9px 13px;border-radius:6px;white-space:nowrap;font-size:14px;min-height:40px}
+.nav:hover,.nav[aria-current]{background:#383e69;color:#fff}
+.nav[aria-current]{box-shadow:inset 0 -2px #b6b0ff}
+.nav .count{font-size:11px;padding-left:4px;color:#d4ceff}
+.profile{font-size:13px;color:#fff}
+.profile>span:first-child{border:1px solid #666f9b;padding:5px 8px;border-radius:5px;color:#edeaff}
+
+main{max-width:1288px;margin:auto;padding:0 32px}
+.section-heading{margin:40px 0 24px}
+.section-heading p{margin-top:10px;color:var(--muted);font-size:15px;max-width:760px}
+.panel{border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.primary{background:var(--accent);color:#fff;border-radius:6px;padding:8px 16px;font-weight:650;display:inline-flex;align-items:center;gap:6px;min-height:38px}
+.primary:hover{background:var(--accent-dark)}
+.ghost{border:1px solid var(--line);border-radius:6px;padding:7px 12px;font-size:13px;background:#fff;min-height:36px;white-space:nowrap}
+.ghost:hover{border-color:#b6b2f0;background:#f6f5ff}
+.text-link{color:var(--accent);font-weight:700;font-size:13px}
+.text-link:hover{text-decoration:underline}
+.field-note{color:var(--muted);font-size:12px;margin-top:12px}
+
+/* ---------- radar header ---------- */
+.radar-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:40px 0 18px}
+.radar-head p{margin-top:10px;color:var(--muted);font-size:15px;max-width:700px}
+.update-box{font-size:13px;color:var(--muted);text-align:right;flex-shrink:0}
+.update-box b{color:var(--ink)}
+.update-box button{color:var(--accent);font-weight:650;text-decoration:underline;padding:0;min-height:0}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-align:left}
+.stat b{display:block;font-size:26px;letter-spacing:-.03em;line-height:1.2}
+.stat span{font-size:12px;color:var(--muted)}
+button.stat:hover{border-color:#b6b2f0;background:#f8f7ff}
+.banner{border-radius:8px;padding:12px 16px;font-size:14px;margin-bottom:16px;border:1px solid}
+.banner.warn{background:var(--warn-soft);border-color:#efd19a;color:#5c3a00}
+.banner code{background:#fff8;padding:1px 5px;border-radius:4px}
+
+/* ---------- radar layout ---------- */
+.radar{display:grid;grid-template-columns:268px minmax(0,1fr);gap:22px;align-items:start}
+.filters{padding:18px;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto}
+.filters h2{font-size:15px;margin-bottom:10px}
+.filter-group{border-top:1px solid var(--line);padding:13px 0 10px}
+.filter-group:first-of-type{border-top:0;padding-top:4px}
+.filter-group>span{display:block;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em;margin-bottom:6px}
+.check{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:4px 0;cursor:pointer}
+.check input{width:16px;height:16px;margin:0;flex-shrink:0;accent-color:var(--accent)}
+.check .n{margin-left:auto;font-size:12px;color:var(--muted)}
+.filters .ghost{width:100%;margin-top:6px}
+.filter-toggle{display:none}
+.results-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.results-top p{font-size:14px;color:var(--muted)}
+.results-top select{width:auto;min-height:38px;padding:6px 10px}
+.job-list{display:grid;gap:10px}
+.job-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.job-card.priority{border-left:4px solid var(--good)}
+.job-card.dim{opacity:.62}
+.job-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13px;color:var(--muted)}
+.src{font-size:11px;font-weight:700;letter-spacing:.03em;border-radius:4px;padding:2px 7px;background:#f2f3f9;color:#3d4566}
+.job-card h3{margin:6px 0 8px;font-size:17px;line-height:1.35;overflow-wrap:anywhere}
+.job-card h3 a:hover{color:var(--accent);text-decoration:underline}
+.facts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink)}
+.facts span{display:inline-flex;align-items:center;gap:5px}
+.facts .k{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:12px;border-radius:4px;padding:2px 8px;background:#f4f5fa;border:1px solid var(--line)}
+.tag.sage{background:var(--sage);color:var(--sage-ink);border-color:transparent}
+.tag.sand{background:var(--sand);color:var(--sand-ink);border-color:transparent}
+.tag.lavender{background:var(--lavender);color:var(--lavender-ink);border-color:transparent}
+.tag.blue{background:var(--blue);color:var(--blue-ink);border-color:transparent}
+.tag.rose{background:var(--rose);color:var(--rose-ink);border-color:transparent}
+.tag.teal{background:var(--teal);color:var(--teal-ink);border-color:transparent}
+.tag.flow{background:#fff;color:var(--teal-ink);border-color:#9fd3d9;font-weight:650}
+.tag.good{background:var(--good-soft);color:var(--good);border-color:transparent;font-weight:650}
+.tag.outline{background:#fff}
+.snippet{margin-top:10px;font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.job-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:12px;min-width:150px}
+.fresh{font-size:12px;color:var(--muted);white-space:nowrap}
+.fresh.new{color:var(--good);font-weight:700;background:var(--good-soft);padding:2px 8px;border-radius:999px}
+.job-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+.job-actions .primary{font-size:13px;padding:6px 12px;min-height:34px}
+.job-actions .ghost{min-height:34px;padding:5px 10px}
+.job-actions [aria-pressed=true]{color:var(--accent);border-color:#b6b2f0;background:var(--soft)}
+.more{display:block;margin:16px auto 0;padding:10px 26px}
+.empty{text-align:center;padding:42px 18px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.empty>span{color:var(--accent);font-size:24px}
+.empty h3{margin-top:6px}
+.empty p{margin:8px auto 16px;color:var(--muted);max-width:520px}
+
+/* ---------- search platforms ---------- */
+.desk{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:24px;align-items:start}
+.search-panel{padding:24px}
+.search-fields{display:grid;grid-template-columns:minmax(0,2fr) minmax(140px,1fr);gap:16px}
+.search-fields input,.search-fields select{height:48px}
+.quick{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 22px}
+.quick button{border:1px solid var(--line);border-radius:5px;padding:4px 10px;font-size:13px;min-height:34px;background:#fff}
+.quick button:hover,.quick [aria-pressed=true]{background:var(--soft);color:var(--accent);border-color:#b6b2f0}
+.source-header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:18px 0 10px}
+.source-header select{width:auto;margin:0}
+.source{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;align-items:center;gap:13px;padding:14px 6px;border-bottom:1px solid var(--line)}
+.source:hover{background:#f6f5ff}
+.source-logo{display:grid;place-items:center;width:42px;height:42px;background:#f2f3f9;border-radius:7px;font-size:17px;font-weight:800}
+.source b{font-size:15px}
+.source small,.role-list small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.source-area{color:var(--muted);font-size:12px}
+.source-action{color:var(--accent);font-weight:700;font-size:13px;white-space:nowrap}
+.desk-side{padding:22px;background:#e8e9ff;border-color:#cacbf0}
+.desk-side>p{font-size:13px;color:var(--muted);margin-top:5px}
+.role-list{margin:12px 0 8px}
+.role-list button{width:100%;display:flex;justify-content:space-between;align-items:center;padding:11px 4px;text-align:left;border-bottom:1px solid #ccceed;font-size:14px}
+.role-list button:hover{background:#d9dbfa}
+.role-list button>span:last-child,.role-list .emp>span:last-child{color:var(--accent)}
+.role-list .emp{display:flex;justify-content:space-between;align-items:center;padding:11px 4px;border-bottom:1px solid #ccceed;font-size:14px}
+.role-list .emp:hover{background:#d9dbfa}
+.side-h{margin-top:22px}
+
+/* ---------- career cards ---------- */
+.career-filters{display:flex;align-items:end;gap:16px;padding:18px}
+.career-filters label:first-child{width:min(100%,340px)}
+.career-filters label:nth-child(2){min-width:170px}
+.results-bar{margin:18px 0 10px;font-size:13px;color:var(--muted)}
+.cards{display:grid;gap:12px}
+.career-card{display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:start;padding:20px;gap:16px}
+.career-icon{width:42px;height:42px;border-radius:7px;display:grid;place-items:center;font-size:22px}
+.career-icon.sage{background:var(--sage);color:var(--sage-ink)}
+.career-icon.sand{background:var(--sand);color:var(--sand-ink)}
+.career-icon.lavender{background:var(--lavender);color:var(--lavender-ink)}
+.career-icon.blue{background:var(--blue);color:var(--blue-ink)}
+.career-icon.rose{background:var(--rose);color:var(--rose-ink)}
+.career-icon.teal{background:var(--teal);color:var(--teal-ink)}
+.eyebrow{display:block;font-size:12px;color:var(--muted)}
+.english{color:var(--muted);font-size:12px}
+.description{margin:10px 0;font-size:14px}
+.career-actions{display:flex;gap:12px;align-items:center}
+.save-star{font-size:24px;width:40px;min-height:40px;color:var(--accent)}
+.saved-section{margin-bottom:34px}
+.saved-section h2{margin-bottom:12px}
+
+/* ---------- tracker ---------- */
+.tracker-heading,.job-row{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.toolbar,.row-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.tracker-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;background:var(--soft);border:1px solid #cbd0ee;border-radius:9px;text-align:center;padding:15px 8px;margin-bottom:18px}
+.tracker-stats b,.tracker-stats span{display:block}
+.tracker-stats b{font-size:25px}
+.tracker-stats span{font-size:12px}
+.job-row{padding:18px;margin-bottom:10px}
+.job-row>div:first-child{min-width:0}
+.job-row h3,.job-row p,.job-row .eyebrow{overflow-wrap:anywhere}
+.job-row h3{margin:4px 0}
+.job-row p{white-space:pre-wrap;color:var(--muted);font-size:14px}
+.job-row a,.import-label{color:var(--accent);text-decoration:underline;font-size:13px}
+.row-actions label{font-weight:600}
+.row-actions select{width:auto}
+.backup-note{margin-top:15px;font-size:13px;color:var(--muted)}
+.import-label{display:inline;cursor:pointer}
+
+/* ---------- dialog / toast / footer ---------- */
+dialog{max-width:640px;width:calc(100% - 30px);max-height:86vh;border:1px solid var(--line);border-radius:12px;padding:28px;color:var(--ink)}
+dialog::backdrop{background:#121a40a0}
+dialog h2{padding-right:28px}
+dialog h3{font-size:15px;margin-top:18px}
+dialog p{margin:8px 0;color:var(--muted)}
+.close{position:absolute;top:9px;right:9px;width:40px;height:40px;font-size:24px}
+.modal-note{background:var(--soft);border-radius:6px;padding:13px;margin-top:15px}
+.modal-sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.modal-sources a{color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:7px 9px;font-size:13px}
+.src-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+.src-table th,.src-table td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.src-table th{color:var(--muted);font-weight:650}
+.ok{color:var(--good);font-weight:700}
+.fail{color:var(--bad);font-weight:700}
+.err{display:block;color:var(--bad);font-size:11px;overflow-wrap:anywhere}
+.profile-detail b{display:inline-block;min-width:115px;color:var(--ink)}
+.checklist{padding-left:22px}
+.checklist li{margin-bottom:8px}
+form label{margin:13px 0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#form-error{color:var(--bad)}
+#toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%);background:var(--ink);color:#fff;border-radius:7px;padding:10px 16px;opacity:0;pointer-events:none;width:max-content;max-width:90vw;transition:opacity .2s;z-index:10}
+#toast.show{opacity:1}
+footer{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:1px solid var(--line);margin-top:44px;padding:20px 0;color:var(--muted);font-size:12px}
+
+@media (max-width:980px){
+  .radar{grid-template-columns:1fr}
+  .filter-toggle{display:inline-flex}
+  .filters{position:static;max-height:none;display:none}
+  .filters.open{display:block}
+  .desk{grid-template-columns:1fr}
+  .profile-name,.source-area{display:none}
+  main{padding:0 20px}
+}
+@media (max-width:680px){
+  .topbar{padding:12px 16px 6px;flex-wrap:wrap;gap:8px}
+  nav{order:3;width:100%;overflow-x:auto;gap:2px}
+  .nav{padding:7px 8px;font-size:13px}
+  main{padding:0 14px}
+  .radar-head{flex-direction:column;align-items:flex-start;margin-top:26px}
+  .update-box{text-align:left}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .job-card{grid-template-columns:1fr;padding:15px}
+  .job-side{align-items:flex-start;min-width:0}
+  .job-actions{justify-content:flex-start}
+  .search-fields{grid-template-columns:1fr;gap:9px}
+  .source{grid-template-columns:34px minmax(0,1fr) auto;gap:9px}
+  .source-logo{width:34px;height:34px;font-size:14px}
+  .career-filters,.tracker-heading,.job-row{flex-wrap:wrap}
+  .career-filters label:first-child{width:100%}
+  .career-card{grid-template-columns:34px minmax(0,1fr);padding:14px;gap:10px}
+  .career-icon{width:34px;height:34px}
+  .career-actions{grid-column:2}
+  .form-grid{grid-template-columns:1fr;gap:0}
+  .tracker-stats{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+<!-- 職缺資料：由 Next-Chapter\fetch_jobs.py 每天自動產生 -->
+<script src="Next-Chapter/jobs-data.js"></script>
+</head>
+<body>
+<div id="app"></div>
+<script>
+"use strict";
+
+/* =====================================================================
+   1. 固定資料
+   ===================================================================== */
+
+// 轉職方向（id 與 fetch_jobs.py 的分類代碼一致）
+const CAREERS = [
+  {id:"clinical",title:"臨床研究與科學策略",en:"Clinical Research & Scientific Strategy",icon:"◎",category:"臨床研究",bridge:"研究設計 → 臨床證據",description:"把研究假說、文獻判讀與跨團隊協作，轉化為臨床研究規劃與證據策略。",keywords:"Clinical Scientist 臨床研究",strengths:["研究設計","文獻評讀","跨團隊協作"],gaps:"GCP、臨床試驗流程與法規；部分職缺需既有業界經驗。",roles:["Clinical Scientist","Clinical Research Manager","Scientific Advisor"],color:"sage"},
+  {id:"regulatory",title:"法規事務與科學審查",en:"Regulatory Affairs",icon:"▤",category:"法規事務",bridge:"嚴謹紀錄 → 法規溝通",description:"讓科學資料成為清楚、可追溯的文件，協助藥品或醫材跨越上市門檻。",keywords:"法規事務 Regulatory Affairs",strengths:["文件撰寫","品質意識","科學論證"],gaps:"TFDA／ICH 規範、送件實務；資深職稱通常需相關法規資歷。",roles:["Regulatory Affairs Specialist","Scientific Reviewer","Regulatory Strategy"],color:"sand"},
+  {id:"writing",title:"醫學寫作與科學溝通",en:"Medical Writing & Communication",icon:"✎",category:"醫學寫作",bridge:"論文發表 → 醫學內容",description:"將複雜的研究轉化為易懂、有證據的內容，探索醫學寫作與出版策略。",keywords:"Medical Writer 醫學寫作",strengths:["論文撰寫","證據整合","科學簡報"],gaps:"英文寫作作品集、不同文件類型與出版倫理；遠端依雇主政策。",roles:["Medical Writer","Scientific Communications","Publication Manager"],color:"lavender"},
+  {id:"product",title:"產品與專案管理",en:"Product & Project Management",icon:"◇",category:"產品／專案",bridge:"研究主持 → 專案交付",description:"從實驗需求與研究痛點出發，連結使用者、商業目標與產品團隊。",keywords:"生醫 產品經理 專案經理",strengths:["專案規劃","利害關係人協作","問題拆解"],gaps:"商業案例、產品生命週期、預算及上市經驗；依實際經歷選擇職級。",roles:["Scientific Project Manager","Product Manager","Program Manager"],color:"blue"},
+  {id:"data",title:"資料分析與研究洞察",en:"Data Analytics & Research Insights",icon:"⌁",category:"資料分析",bridge:"實驗分析 → 數據決策",description:"延伸統計與研究方法，從醫療資料、真實世界證據到跨產業分析。",keywords:"醫療 資料分析 Real World Evidence",strengths:["統計思維","研究方法","資料解讀"],gaps:"SQL、Python／R 與可展示的分析專案；不假設已具備程式技能。",roles:["Research Analyst","RWE Scientist","Healthcare Data Analyst"],color:"rose"},
+  {id:"medical",title:"醫學事務與學術合作",en:"Medical Affairs & Scientific Partnerships",icon:"✳",category:"醫學事務",bridge:"領域專長 → 學術交流",description:"以博士訓練與深厚研究經驗，連結醫療專業人士、科學團隊與產業。",keywords:"Medical Science Liaison 醫學事務",strengths:["領域知識","學術交流","研究簡報"],gaps:"疾病領域、醫藥產業與合規知識；MSL 常涉及出差與對外互動。",roles:["Medical Science Liaison","Medical Advisor","Scientific Partnerships"],color:"sage"},
+  {id:"application",title:"應用科學與技術支援",en:"Field Application Scientist & Technical Support",icon:"⬡",category:"應用科學／技術支援",bridge:"實驗專長 → 客戶成功",description:"把多年實驗與儀器經驗（例如流式細胞儀、面板設計、數據分析）用在示範產品、訓練使用者與解決客戶的實驗問題。",keywords:"應用工程師 流式細胞 Application Scientist",strengths:["儀器操作與實驗設計","故障排除","教學與簡報"],gaps:"產品線知識、客戶溝通與出差；部分職位帶業績目標，面試時確認業務比重與出差比例。",roles:["Field Application Scientist","應用工程師 流式細胞","Technical Support Scientist"],color:"teal"}
+];
+const CAT = Object.fromEntries(CAREERS.map(c => [c.id, {label:c.category, color:c.color}]));
+
+const REGIONS = {
+  neihu:   {label:"內湖・南港・汐止", short:"首選地區", score:40},
+  taipei:  {label:"台北・新北其他區", short:"台北／新北", score:28},
+  taiwan:  {label:"台灣其他縣市", short:"台灣", score:16},
+  remote:  {label:"遠端（未限定國家）", short:"遠端", score:12},
+  overseas:{label:"海外（含海外遠端）", short:"海外", score:6}
+};
+const LEVELS = {
+  entry: {label:"入門／Associate", score:0},
+  mid:   {label:"中階／未標示", score:3},
+  senior:{label:"資深／經理", score:6},
+  lead:  {label:"主管／總監", score:4}
+};
+const SORTS = {
+  score: {label:"推薦排序", fn:(a,b)=>b.score-a.score || cmpDate(b.firstSeen,a.firstSeen)},
+  newest:{label:"最新發現", fn:(a,b)=>cmpDate(b.firstSeen,a.firstSeen) || cmpDate(b.posted,a.posted) || b.score-a.score},
+  posted:{label:"刊登日期", fn:(a,b)=>cmpDate(b.posted,a.posted) || b.score-a.score},
+  place: {label:"地點優先", fn:(a,b)=>REGIONS[b.region].score-REGIONS[a.region].score || b.score-a.score}
+};
+const STATUSES = ["待研究","準備投遞","已投遞","面試中","已結束"];
+
+// 無法自動彙整（有機器人驗證）的平台：提供一鍵搜尋
+const PLATFORMS = [
+  {id:"104",name:"104 人力銀行",area:"台灣",desc:"台灣最大職缺量，生技藥廠必看",mark:"104",color:"#df791d",url:"https://www.104.com.tw/jobs/search/",param:"keyword"},
+  {id:"1111",name:"1111 人力銀行",area:"台灣",desc:"延伸搜尋醫療與生技職缺",mark:"1111",color:"#b83048",url:"https://www.1111.com.tw/search/job",param:"ks"},
+  {id:"cake",name:"Cake",area:"台灣／海外",desc:"科技、產品與跨國團隊",mark:"C",color:"#237c64",url:"https://www.cake.me/jobs",param:"q"},
+  {id:"yourator",name:"Yourator",area:"台灣",desc:"新創與數位健康（雷達已自動收錄部分）",mark:"Y",color:"#397ab3",url:"https://www.yourator.co/jobs",param:"term[]"},
+  {id:"linkedin",name:"LinkedIn",area:"台灣／海外",desc:"外商藥廠、CRO 招募主力",mark:"in",color:"#0a66c2",url:"https://www.linkedin.com/jobs/search/",param:"keywords",locParam:"location"},
+  {id:"glassdoor",name:"Glassdoor",area:"歐美",desc:"海外職缺與公司評價",mark:"g",color:"#148044",url:"https://www.glassdoor.com/Job/jobs.htm",param:"sc.keyword"}
+];
+// 不在雷達自動來源、但值得定期看的生醫法人徵才頁（連結取自各機構官網）
+const EMPLOYERS = [
+  {name:"生物技術開發中心 DCB", note:"在 104 徵才", url:"https://www.104.com.tw/jobbank/custjob/index.php?r=cust&j=384a422640363e6748423b1d1d1d1d5f24437323189j56"},
+  {name:"醫藥工業技術發展中心 PITDC", note:"在 104 徵才", url:"https://www.104.com.tw/company/zxh0a00"},
+  {name:"醫藥品查驗中心 CDE", note:"雷達已自動收錄", url:"https://www.cde.org.tw/joincde/1409/1999/13531/jobList"}
+];
+const PLACES = ["內湖","南港","汐止","台北","台灣","Remote","Singapore","United States","Europe","不限地區"];
+const LINKEDIN_PLACE = {"內湖":"Taipei City, Taiwan","南港":"Taipei City, Taiwan","台北":"Taipei City, Taiwan","汐止":"New Taipei City, Taiwan","台灣":"Taiwan","Remote":"Worldwide","Singapore":"Singapore","United States":"United States","Europe":"European Union"};
+
+/* =====================================================================
+   2. 小工具
+   ===================================================================== */
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const safeUrl = u => { try { const x = new URL(u); return ["http:","https:"].includes(x.protocol) ? x.href : null; } catch { return null; } };
+const TODAY = (() => { const d = new Date(); d.setHours(0,0,0,0); return d; })();
+function daysSince(iso){ if(!iso) return Infinity; const d = new Date(iso + "T00:00:00"); return isNaN(d) ? Infinity : Math.round((TODAY - d) / 864e5); }
+function cmpDate(a,b){ return (a||"").localeCompare(b||""); }
+function load(key, fallback){ try { const v = JSON.parse(localStorage.getItem(key)); return v ?? fallback; } catch { return fallback; } }
+function store(key, val){ try { localStorage.setItem(key, JSON.stringify(val)); return true; } catch { return false; } }
+function uid(){ return (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2)); }
+function toast(msg){ const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.timer); toast.timer = setTimeout(() => t.classList.remove("show"), 2800); }
+function openDialog(html){ $("#dialog-content").innerHTML = html; const d = $("#dialog"); if (!d.open) d.showModal(); }
+function closeDialog(){ $("#dialog").close(); }
+function relDays(n){ return n <= 0 ? "今天" : n === 1 ? "昨天" : `${n} 天前`; }
+function fmtTime(iso){ if(!iso) return "—"; const d = new Date(iso); return isNaN(d) ? iso : `${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`; }
+
+/* =====================================================================
+   3. 使用者資料（只存在這個瀏覽器）
+   ===================================================================== */
+let savedCareers = load("nc-saved", []).filter(x => typeof x === "string");
+let tracker = load("nc-jobs", []).filter(e => e && typeof e.title === "string" && typeof e.id === "string");
+let savedJobs = load("nc-saved-jobs", []).filter(e => e && typeof e.id === "string" && typeof e.title === "string");
+let hidden = load("nc-hidden", []).filter(x => typeof x === "string");
+function persist(){
+  const ok = store("nc-saved", savedCareers) & store("nc-jobs", tracker) & store("nc-saved-jobs", savedJobs) & store("nc-hidden", hidden);
+  if (!ok) toast("瀏覽器無法儲存，請到「投遞追蹤」匯出備份。");
+}
+
+/* =====================================================================
+   4. 職缺資料（window.NC_DATA 來自 jobs-data.js）
+   ===================================================================== */
+const DATA = (window.NC_DATA && Array.isArray(window.NC_DATA.jobs)) ? window.NC_DATA : null;
+const JOBS = (DATA ? DATA.jobs : []).filter(j => j && typeof j.id === "string" && typeof j.title === "string").map(j => {
+  const region = REGIONS[j.region] ? j.region : "overseas";
+  const level = LEVELS[j.level] ? j.level : "mid";
+  const cats = Array.isArray(j.cats) ? j.cats.filter(c => CAT[c]) : [];
+  const seen = daysSince(j.firstSeen);
+  const age = daysSince(j.posted || j.firstSeen);
+  const isNew = j.initial ? daysSince(j.posted) <= 3 : seen <= 3;
+  const fresh = age <= 2 ? 12 : age <= 7 ? 8 : age <= 14 ? 4 : age <= 30 ? 1 : 0;
+  const score = REGIONS[region].score + (j.bio ? 30 : 0) + (j.phd ? 6 : 0) + (j.flow ? 8 : 0) + LEVELS[level].score + fresh + (isNew ? 6 : 0);
+  return {...j, region, level, cats, seen, isNew, score};
+});
+const JOB_BY_ID = new Map(JOBS.map(j => [j.id, j]));
+const GROUPS = [...new Set(JOBS.map(j => j.group || "其他"))];
+const dataAgeHours = DATA ? (Date.now() - new Date(DATA.generatedAt).getTime()) / 36e5 : Infinity;
+// 本機開啟（file://）或網站（GitHub Pages）時，更新方式不同
+const IS_LOCAL = location.protocol === "file:";
+const UPDATE_NOW = IS_LOCAL
+  ? "雙擊 <b>OneDrive\\Next-Chapter\\update_jobs.bat</b>"
+  : "到 GitHub 專案的 <b>Actions → Update jobs → Run workflow</b>";
+const UPDATE_WHERE = IS_LOCAL
+  ? "電腦的工作排程器（NextChapter-JobUpdate）"
+  : "GitHub Actions 雲端排程（電腦關機也會更新）";
+
+/* =====================================================================
+   5. 畫面狀態
+   ===================================================================== */
+let tab = "radar";
+const RADAR_DEFAULT = {q:"", cats:[], regions:[], levels:[], groups:[], bioOnly:false, newOnly:false, savedOnly:false, showHidden:false, sort:"score"};
+let radar = {...RADAR_DEFAULT, ...load("nc-radar-filters", {})};
+for (const k of ["cats","regions","levels","groups"]) if (!Array.isArray(radar[k])) radar[k] = [];
+if (!SORTS[radar.sort]) radar.sort = "score";
+let radarLimit = 30;
+let filtersOpen = false;
+let exploreQuery = "", exploreCat = "全部方向";
+let searchKeyword = "", searchPlace = "內湖", platformRegion = "all";
+
+/* =====================================================================
+   6. 版面骨架
+   ===================================================================== */
+$("#app").innerHTML = `
+  <header class="topbar">
+    <button class="brand" data-tab="radar" aria-label="Next Chapter 首頁">
+      <span class="brand-icon" aria-hidden="true">↗</span><span>Next Chapter<small>生醫轉職雷達</small></span>
+    </button>
+    <nav aria-label="主要導覽">
+      <button class="nav" data-tab="radar">職缺雷達</button>
+      <button class="nav" data-tab="search">搜尋平台</button>
+      <button class="nav" data-tab="explore">探索職涯</button>
+      <button class="nav" data-tab="saved">我的收藏<span class="count" id="saved-count"></span></button>
+      <button class="nav" data-tab="tracker">投遞追蹤<span class="count" id="tracker-count"></span></button>
+    </nav>
+    <button class="profile" id="profile-btn"><span>PhD</span><span class="profile-name">我的轉職檔案</span></button>
+  </header>
+  <main><div id="workspace"></div>
+    <footer><span>Next Chapter｜職缺每天 08:00、18:00 自動更新</span><span>收藏、略過與投遞紀錄只存在此瀏覽器，建議定期匯出備份。</span></footer>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dialog" aria-label="詳細資料"><button id="close-dialog" class="close" aria-label="關閉視窗">×</button><div id="dialog-content"></div></dialog>`;
+
+function updateNav(){
+  $("#saved-count").textContent = savedJobs.length + savedCareers.length ? " " + (savedJobs.length + savedCareers.length) : "";
+  $("#tracker-count").textContent = tracker.length ? " " + tracker.length : "";
+  document.querySelectorAll(".nav").forEach(b => b.dataset.tab === tab ? b.setAttribute("aria-current","page") : b.removeAttribute("aria-current"));
+}
+function render(){
+  updateNav();
+  ({radar:renderRadar, search:renderSearch, explore:renderExplore, saved:renderSaved, tracker:renderTracker})[tab]();
+}
+function go(t){ tab = t; render(); window.scrollTo({top:0}); }
+
+/* =====================================================================
+   7. 職缺雷達
+   ===================================================================== */
+function isHidden(id){ return hidden.includes(id); }
+function isSaved(id){ return savedJobs.some(s => s.id === id); }
+
+function filteredJobs(){
+  const terms = radar.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return JOBS.filter(j => {
+    if (!radar.showHidden && isHidden(j.id)) return false;
+    if (radar.savedOnly && !isSaved(j.id)) return false;
+    if (radar.cats.length && !j.cats.some(c => radar.cats.includes(c))) return false;
+    if (radar.regions.length && !radar.regions.includes(j.region)) return false;
+    if (radar.levels.length && !radar.levels.includes(j.level)) return false;
+    if (radar.groups.length && !radar.groups.includes(j.group || "其他")) return false;
+    if (radar.bioOnly && !j.bio) return false;
+    if (radar.newOnly && !j.isNew) return false;
+    if (terms.length){
+      const hay = [j.title, j.company, j.location, j.snippet, j.source, j.group].join(" ").toLowerCase();
+      if (!terms.every(t => hay.includes(t))) return false;
+    }
+    return true;
+  }).sort(SORTS[radar.sort].fn);
+}
+
+function facetCounts(key, getter){
+  const c = {};
+  JOBS.forEach(j => { if (isHidden(j.id)) return; [].concat(getter(j)).forEach(v => c[v] = (c[v] || 0) + 1); });
+  return c;
+}
+
+function checkList(facet, entries, counts){
+  return entries.map(([value,label]) => `
+    <label class="check"><input type="checkbox" data-facet="${facet}" value="${esc(value)}" ${radar[facet].includes(value) ? "checked" : ""}>
+      ${esc(label)}<span class="n">${counts[value] || 0}</span></label>`).join("");
+}
+
+function renderRadar(){
+  const ws = $("#workspace");
+  if (!DATA){
+    ws.innerHTML = `
+      <section class="radar-head"><div><h1>生醫轉職職缺雷達</h1>
+        <p>還沒有職缺資料。第一次使用請先執行更新程式。</p></div></section>
+      <div class="empty"><span>↻</span><h3>還沒有職缺資料</h3>
+        <p>${IS_LOCAL ? "請到 <b>OneDrive\\Next-Chapter</b> 資料夾，雙擊 <b>update_jobs.bat</b>（約 3–8 分鐘），完成後重新整理此頁。" : "雲端第一次更新還沒完成，請過幾分鐘再重新整理。"}之後每天 08:00、18:00 會自動更新。</p>
+        <button class="primary" data-tab="search">先用搜尋平台找職缺</button></div>`;
+    return;
+  }
+  const newCount = JOBS.filter(j => j.isNew && !isHidden(j.id)).length;
+  const nearCount = JOBS.filter(j => j.region === "neihu" && !isHidden(j.id)).length;
+  const okSources = DATA.sources.filter(s => s.ok).length;
+  const catCounts = facetCounts("cats", j => j.cats);
+  const regionCounts = facetCounts("regions", j => j.region);
+  const levelCounts = facetCounts("levels", j => j.level);
+  const groupCounts = facetCounts("groups", j => j.group || "其他");
+  const stale = dataAgeHours > 36;
+
+  ws.innerHTML = `
+    <section class="radar-head">
+      <div><h1>生醫轉職職缺雷達</h1>
+        <p>每天自動彙整台灣就業通、Yourator、醫藥品查驗中心、藥廠／CRO 與儀器公司官網職缺，依臨床研究、法規、醫學寫作、產品專案、資料分析、醫學事務、應用科學分類。內湖・南港・汐止排最前面；提到流式細胞的職缺會加分。</p></div>
+      <div class="update-box">資料更新於 <b>${esc(fmtTime(DATA.generatedAt))}</b><br>
+        <button id="src-status">${okSources}/${DATA.sources.length} 個來源正常 · 查看來源</button></div>
+    </section>
+    ${stale ? `<div class="banner warn" role="alert">職缺資料已經 ${Math.max(1, Math.floor(dataAgeHours/24))} 天以上沒更新。立即更新：${UPDATE_NOW}；或檢查${UPDATE_WHERE}是否仍在執行。</div>` : ""}
+    <div class="stat-row">
+      <div class="stat"><b>${JOBS.length - JOBS.filter(j => isHidden(j.id)).length}</b><span>符合轉職方向的職缺</span></div>
+      <button class="stat" data-quick="new"><b>${newCount}</b><span>3 天內新出現 →</span></button>
+      <button class="stat" data-quick="near"><b>${nearCount}</b><span>內湖・南港・汐止 →</span></button>
+      <button class="stat" data-quick="saved"><b>${savedJobs.length}</b><span>已收藏職缺 →</span></button>
+    </div>
+    <div class="radar">
+      <button class="ghost filter-toggle" id="filter-toggle" aria-expanded="${filtersOpen}">篩選條件 ▾</button>
+      <aside class="panel filters ${filtersOpen ? "open" : ""}" id="filters" aria-label="篩選條件">
+        <div class="filter-group"><label for="rq">關鍵字<input id="rq" type="search" placeholder="職稱、公司、地點…" value="${esc(radar.q)}"></label></div>
+        <div class="filter-group"><span>轉職方向</span>${checkList("cats", CAREERS.map(c => [c.id, c.category]), catCounts)}</div>
+        <div class="filter-group"><span>地區</span>${checkList("regions", Object.entries(REGIONS).map(([k,v]) => [k, v.label]), regionCounts)}</div>
+        <div class="filter-group"><span>職級</span>${checkList("levels", Object.entries(LEVELS).map(([k,v]) => [k, v.label]), levelCounts)}</div>
+        <div class="filter-group"><span>來源</span>${checkList("groups", GROUPS.map(g => [g, g]), groupCounts)}</div>
+        <div class="filter-group"><span>其他</span>
+          <label class="check"><input type="checkbox" data-toggle="bioOnly" ${radar.bioOnly ? "checked" : ""}>只看生醫相關</label>
+          <label class="check"><input type="checkbox" data-toggle="newOnly" ${radar.newOnly ? "checked" : ""}>只看 3 天內新職缺</label>
+          <label class="check"><input type="checkbox" data-toggle="savedOnly" ${radar.savedOnly ? "checked" : ""}>只看已收藏</label>
+          <label class="check"><input type="checkbox" data-toggle="showHidden" ${radar.showHidden ? "checked" : ""}>顯示已略過（${hidden.length}）</label>
+          <button class="ghost" id="reset-filters">清除篩選</button>
+        </div>
+      </aside>
+      <section aria-label="職缺列表">
+        <div class="results-top"><p id="result-count" aria-live="polite"></p>
+          <label><span class="sr-only">排序</span><select id="sort">${Object.entries(SORTS).map(([k,v]) => `<option value="${k}" ${radar.sort === k ? "selected" : ""}>${v.label}</option>`).join("")}</select></label>
+        </div>
+        <div class="job-list" id="job-list"></div>
+        <button class="ghost more" id="more" hidden>顯示更多職缺</button>
+      </section>
+    </div>`;
+
+  $("#rq").oninput = e => { radar.q = e.target.value; radarLimit = 30; saveFilters(); updateResults(); };
+  $("#sort").onchange = e => { radar.sort = e.target.value; saveFilters(); updateResults(); };
+  $("#more").onclick = () => { radarLimit += 30; updateResults(); };
+  $("#reset-filters").onclick = () => { radar = {...RADAR_DEFAULT, cats:[], regions:[], levels:[], groups:[]}; saveFilters(); renderRadar(); };
+  $("#filter-toggle").onclick = () => { filtersOpen = !filtersOpen; $("#filters").classList.toggle("open", filtersOpen); $("#filter-toggle").setAttribute("aria-expanded", filtersOpen); };
+  $("#src-status").onclick = showSources;
+  ws.querySelectorAll("[data-facet]").forEach(cb => cb.onchange = () => {
+    const f = cb.dataset.facet;
+    radar[f] = cb.checked ? [...new Set([...radar[f], cb.value])] : radar[f].filter(v => v !== cb.value);
+    radarLimit = 30; saveFilters(); updateResults();
+  });
+  ws.querySelectorAll("[data-toggle]").forEach(cb => cb.onchange = () => { radar[cb.dataset.toggle] = cb.checked; radarLimit = 30; saveFilters(); updateResults(); });
+  ws.querySelectorAll("[data-quick]").forEach(b => b.onclick = () => {
+    radar = {...RADAR_DEFAULT, cats:[], regions:[], levels:[], groups:[], sort:radar.sort};
+    if (b.dataset.quick === "new") { radar.newOnly = true; radar.sort = "newest"; }
+    if (b.dataset.quick === "near") radar.regions = ["neihu"];
+    if (b.dataset.quick === "saved") radar.savedOnly = true;
+    saveFilters(); renderRadar();
+  });
+  updateResults();
+}
+
+function saveFilters(){ store("nc-radar-filters", radar); }
+
+function updateResults(){
+  const list = filteredJobs();
+  const shown = list.slice(0, radarLimit);
+  $("#result-count").textContent = list.length ? `顯示 ${shown.length} / ${list.length} 筆職缺` : "沒有符合的職缺";
+  $("#job-list").innerHTML = shown.length ? shown.map(j => jobCard(j)).join("") : `
+    <div class="empty"><span>⌕</span><h3>沒有符合條件的職缺</h3>
+      <p>試著減少篩選條件，或到「搜尋平台」用 104、LinkedIn 等網站一鍵搜尋。</p>
+      <button class="ghost" id="empty-reset">清除篩選</button></div>`;
+  $("#more").hidden = list.length <= radarLimit;
+  const er = $("#empty-reset"); if (er) er.onclick = () => $("#reset-filters").click();
+}
+
+function jobCard(j){
+  const url = safeUrl(j.url);
+  const saved = isSaved(j.id), hid = isHidden(j.id);
+  const fresh = j.isNew ? `<span class="fresh new">${j.initial ? "近 3 天刊登" : relDays(j.seen) + "新增"}</span>`
+    : j.posted ? `<span class="fresh">刊登 ${esc(j.posted)}</span>` : `<span class="fresh">${relDays(j.seen)}收錄</span>`;
+  const tags = [
+    ...j.cats.map(c => `<span class="tag ${CAT[c].color}">${esc(CAT[c].label)}</span>`),
+    j.region === "neihu" ? `<span class="tag good">首選地區</span>` : "",
+    j.flow ? `<span class="tag flow">流式細胞</span>` : "",
+    j.remote && j.region !== "remote" ? `<span class="tag outline">可遠端</span>` : "",
+    j.phd ? `<span class="tag outline">提到博士</span>` : "",
+    j.bio ? "" : `<span class="tag outline">跨產業</span>`
+  ].join("");
+  return `
+  <article class="job-card ${j.region === "neihu" ? "priority" : ""} ${hid ? "dim" : ""}">
+    <div>
+      <div class="job-top"><span class="src">${esc(j.group || "")}</span><span>${esc(j.company || "未提供公司")}</span></div>
+      <h3>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(j.title)}</a>` : esc(j.title)}</h3>
+      <div class="facts">
+        <span><span class="k">地點</span>${esc(j.location || REGIONS[j.region].label)}</span>
+        <span><span class="k">薪資</span>${esc(j.salary || "未提供")}</span>
+        <span><span class="k">職級</span>${esc(LEVELS[j.level].label)}</span>
+        ${j.edu ? `<span><span class="k">學歷</span>${esc(j.edu)}</span>` : ""}
+        ${j.exp ? `<span><span class="k">經驗</span>${esc(j.exp)}</span>` : ""}
+      </div>
+      <div class="tags">${tags}</div>
+      ${j.snippet ? `<p class="snippet">${esc(j.snippet)}</p>` : ""}
+    </div>
+    <div class="job-side">
+      ${fresh}
+      <div class="job-actions">
+        ${url ? `<a class="primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">查看職缺 ↗</a>` : ""}
+        <button class="ghost" data-save-job="${esc(j.id)}" aria-pressed="${saved}">${saved ? "★ 已收藏" : "☆ 收藏"}</button>
+        <button class="ghost" data-track="${esc(j.id)}">＋ 追蹤</button>
+        <button class="ghost" data-hide="${esc(j.id)}">${hid ? "取消略過" : "略過"}</button>
+      </div>
+    </div>
+  </article>`;
+}
+
+function toggleSaveJob(id){
+  if (isSaved(id)) { savedJobs = savedJobs.filter(s => s.id !== id); toast("已取消收藏"); }
+  else {
+    const j = JOB_BY_ID.get(id); if (!j) return;
+    savedJobs = [{id:j.id, title:j.title, company:j.company, location:j.location, url:j.url, group:j.group, cats:j.cats, savedAt:new Date().toISOString().slice(0,10)}, ...savedJobs];
+    toast("已收藏職缺");
+  }
+  persist(); updateNav();
+}
+function toggleHide(id){
+  if (isHidden(id)) { hidden = hidden.filter(h => h !== id); toast("已取消略過"); }
+  else { hidden = [...hidden, id]; toast("已略過，可在篩選中「顯示已略過」找回"); }
+  persist();
+}
+function trackJob(id){
+  const j = JOB_BY_ID.get(id) || savedJobs.find(s => s.id === id); if (!j) return;
+  if (tracker.some(t => t.jobRef === id)) { toast("這個職缺已在投遞追蹤中"); return; }
+  tracker = [{id:uid(), jobRef:id, title:j.title, company:j.company || "", location:j.location || "", url:safeUrl(j.url) || "",
+    notes:`來源：${j.source || j.group || ""}｜方向：${(j.cats || []).map(c => CAT[c] ? CAT[c].label : c).join("、")}`, status:"待研究"}, ...tracker];
+  persist(); updateNav(); toast("已加入投遞追蹤（狀態：待研究）");
+}
+
+function showSources(){
+  const rows = [...DATA.sources].sort((a,b) => (a.group||"").localeCompare(b.group||"") || (b.kept||0) - (a.kept||0)).map(s => `
+    <tr><td>${esc(s.name)}<br><small class="eyebrow">${esc(s.group)}</small></td>
+      <td>${s.ok ? `<span class="ok">正常</span>` : `<span class="fail">失敗</span><span class="err">${esc(s.error)}</span>`}</td>
+      <td>${s.kept ?? "—"} / ${s.raw ?? "—"}</td><td>${esc(fmtTime(s.lastOk))}</td></tr>`).join("");
+  openDialog(`<h2>職缺來源與更新狀態</h2>
+    <p>資料更新於 ${esc(fmtTime(DATA.generatedAt))}。每天 08:00、18:00 由${UPDATE_WHERE}自動更新。立即更新：${UPDATE_NOW}（約 5–10 分鐘）。</p>
+    <table class="src-table"><thead><tr><th>來源</th><th>狀態</th><th>收錄／原始</th><th>上次成功</th></tr></thead><tbody>${rows}</tbody></table>
+    <div class="modal-note"><b>為什麼沒有 104、1111、Cake、Glassdoor？</b>
+      <p>這些網站有 Cloudflare 或人機驗證，不允許程式自動抓取。請用「搜尋平台」分頁一鍵帶關鍵字搜尋，找到的職缺可加到「投遞追蹤」。</p></div>
+    <p class="field-note">「收錄」是符合你的轉職方向、排除業務／會計／人資等職位後的數量。職缺可能已關閉，投遞前請以原始頁面為準。</p>`);
+}
+
+/* =====================================================================
+   8. 搜尋平台（一鍵帶關鍵字到原站）
+   ===================================================================== */
+function platformUrl(p, keyword, place){
+  const u = new URL(p.url);
+  const loc = place === "不限地區" ? "" : place;
+  if (p.locParam) {
+    u.searchParams.set(p.param, keyword);
+    if (loc && LINKEDIN_PLACE[loc]) u.searchParams.set(p.locParam, LINKEDIN_PLACE[loc]);
+    if (loc === "Remote") u.searchParams.set("f_WT", "2");
+  } else {
+    u.searchParams.set(p.param, [keyword, loc].filter(Boolean).join(" "));
+  }
+  return u.href;
+}
+function renderSearch(){
+  const list = () => PLATFORMS.filter(p => platformRegion === "all" || (platformRegion === "global" ? ["glassdoor","linkedin"].includes(p.id) : p.id !== "glassdoor")).map(p => `
+    <a class="source" data-platform="${p.id}" target="_blank" rel="noopener noreferrer">
+      <span class="source-logo" style="color:${p.color}" aria-hidden="true">${p.mark}</span>
+      <span><b>${p.name}</b><small>${p.desc}</small></span>
+      <span class="source-area">${p.area}</span>
+      <span class="source-action">前往搜尋 <span aria-hidden="true">↗</span></span>
+    </a>`).join("");
+  $("#workspace").innerHTML = `
+    <section class="section-heading"><h1>搜尋平台</h1>
+      <p>104、1111、Cake、Glassdoor 有機器人驗證，無法自動彙整到雷達。這裡把職稱與地區帶到原站，一鍵開啟搜尋結果。</p></section>
+    <div class="desk">
+      <section class="panel search-panel" aria-label="職缺搜尋">
+        <div class="search-fields">
+          <label for="kw">職稱或關鍵字<input id="kw" type="search" placeholder="例如 Clinical Scientist、法規、醫學寫作" value="${esc(searchKeyword)}"></label>
+          <label for="place">搜尋地區<select id="place">${PLACES.map(p => `<option ${p === searchPlace ? "selected" : ""}>${p}</option>`).join("")}</select></label>
+        </div>
+        <div class="quick" aria-label="常用地區">${["內湖","南港","汐止","Remote"].map(p => `<button data-place="${p}" aria-pressed="${p === searchPlace}">${p === "Remote" ? "遠端" : p}</button>`).join("")}</div>
+        <div class="source-header"><h2>求職平台</h2>
+          <label><span class="sr-only">平台地區</span><select id="platform-region">
+            <option value="all">所有平台</option><option value="tw">台灣優先</option><option value="global">海外</option></select></label></div>
+        <div id="platform-list">${list()}</div>
+        <p class="field-note">104、1111 的地區以關鍵字帶入，精確的行政區篩選請在原站點選。LinkedIn 會帶入城市與遠端條件。</p>
+      </section>
+      <aside class="panel desk-side">
+        <h2>用職稱開始找</h2><p>點一個職稱，帶入搜尋欄。</p>
+        <div class="role-list">${CAREERS.flatMap(c => c.roles.slice(0,2).map(r => `<button data-role="${esc(r)}"><span>${esc(r)}<small>${c.category}</small></span><span aria-hidden="true">↗</span></button>`)).join("")}</div>
+        <button class="text-link" id="checklist-btn">查看轉職準備清單 →</button>
+        <h2 class="side-h">生醫法人徵才頁</h2>
+        <div class="role-list">${EMPLOYERS.map(x => `<a class="emp" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(x.name)}<small>${esc(x.note)}</small></span><span aria-hidden="true">↗</span></a>`).join("")}</div>
+      </aside>
+    </div>`;
+  const refresh = () => {
+    const kw = searchKeyword.trim() || "生醫 博士";
+    document.querySelectorAll("[data-platform]").forEach(a => a.href = platformUrl(PLATFORMS.find(p => p.id === a.dataset.platform), kw, searchPlace));
+  };
+  $("#platform-region").value = platformRegion;
+  $("#kw").oninput = e => { searchKeyword = e.target.value; refresh(); };
+  $("#place").onchange = e => { searchPlace = e.target.value; document.querySelectorAll("[data-place]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.place === searchPlace))); refresh(); };
+  document.querySelectorAll("[data-place]").forEach(b => b.onclick = () => { $("#place").value = b.dataset.place; $("#place").onchange({target:$("#place")}); });
+  document.querySelectorAll("[data-role]").forEach(b => b.onclick = () => { $("#kw").value = b.dataset.role; searchKeyword = b.dataset.role; refresh(); $("#kw").focus(); });
+  $("#platform-region").onchange = e => { platformRegion = e.target.value; $("#platform-list").innerHTML = list(); refresh(); };
+  $("#checklist-btn").onclick = showChecklist;
+  refresh();
+}
+
+/* =====================================================================
+   9. 探索職涯
+   ===================================================================== */
+function careerCard(c){
+  const s = savedCareers.includes(c.id);
+  const n = JOBS.filter(j => j.cats.includes(c.id) && !isHidden(j.id)).length;
+  return `<article class="panel career-card">
+    <span class="career-icon ${c.color}" aria-hidden="true">${c.icon}</span>
+    <div><span class="eyebrow">${c.category}${DATA ? ` · 雷達中 ${n} 筆職缺` : ""}</span>
+      <h3>${c.title}</h3><div class="english">${c.en}</div>
+      <p class="description">${c.description}</p>
+      <div class="tags">${c.strengths.map(x => `<span class="tag">${x}</span>`).join("")}</div></div>
+    <div class="career-actions">
+      <button class="save-star" data-save-career="${c.id}" aria-label="${s ? "取消收藏" : "收藏"}${c.title}" aria-pressed="${s}">${s ? "★" : "☆"}</button>
+      <button class="text-link" data-detail="${c.id}">探索方向 →</button>
+    </div></article>`;
+}
+function renderExplore(){
+  $("#workspace").innerHTML = `
+    <section class="section-heading"><h1>探索職涯方向</h1>
+      <p>看看研究經驗能用在哪些角色，以及轉職前可以補強什麼。每個方向都可以直接看雷達中的相關職缺。</p></section>
+    <div class="panel career-filters">
+      <label>關鍵字<input id="eq" type="search" placeholder="職稱、技能或方向" value="${esc(exploreQuery)}"></label>
+      <label>職涯方向<select id="ec">${["全部方向", ...CAREERS.map(c => c.category)].map(x => `<option ${x === exploreCat ? "selected" : ""}>${x}</option>`).join("")}</select></label>
+      <button class="ghost" id="er">清除篩選</button>
+    </div>
+    <p class="results-bar" id="ecount" aria-live="polite"></p>
+    <div class="cards" id="ecards"></div>`;
+  const update = () => {
+    const q = exploreQuery.toLowerCase();
+    const list = CAREERS.filter(c => (exploreCat === "全部方向" || c.category === exploreCat) && (!q || JSON.stringify(c).toLowerCase().includes(q)));
+    $("#ecount").textContent = `${list.length} 個轉職方向`;
+    $("#ecards").innerHTML = list.length ? list.map(careerCard).join("") : `<div class="empty"><span>⌕</span><h3>找不到符合的方向</h3><p>試試「研究」、「寫作」或清除篩選。</p></div>`;
+  };
+  $("#eq").oninput = e => { exploreQuery = e.target.value; update(); };
+  $("#ec").onchange = e => { exploreCat = e.target.value; update(); };
+  $("#er").onclick = () => { exploreQuery = ""; exploreCat = "全部方向"; renderExplore(); };
+  update();
+}
+function showCareer(id){
+  const c = CAREERS.find(x => x.id === id);
+  const n = JOBS.filter(j => j.cats.includes(id) && !isHidden(j.id)).length;
+  openDialog(`<h2>${c.title}</h2><p>${c.description}</p>
+    ${DATA ? `<button class="primary" data-radar-cat="${c.id}">查看雷達中的 ${n} 筆相關職缺 →</button>` : ""}
+    <h3>可以搜尋的職稱</h3><div class="tags">${c.roles.map(r => `<span class="tag">${r}</span>`).join("")}</div>
+    <h3>你可以帶走的能力</h3><p>${c.bridge}。可用實際成果說明你的${c.strengths.join("、")}。</p>
+    <div class="modal-note"><b>轉換前，先補上這一塊</b><p>${c.gaps}</p></div>
+    <h3>到人才平台搜尋</h3><p class="field-note">目前地區：${esc(searchPlace)}。海外搜尋建議使用英文職稱及目的地。</p>
+    <div class="modal-sources">${PLATFORMS.map(p => `<a target="_blank" rel="noopener noreferrer" href="${esc(platformUrl(p, ["glassdoor","linkedin"].includes(p.id) ? c.roles[0] : c.keywords, searchPlace))}">${p.name} ↗</a>`).join("")}</div>`);
+}
+
+/* =====================================================================
+   10. 我的收藏
+   ===================================================================== */
+function renderSaved(){
+  const jobsHtml = savedJobs.map(s => {
+    const live = JOB_BY_ID.get(s.id);
+    if (live) return jobCard(live);
+    const url = safeUrl(s.url);
+    return `<article class="job-card dim"><div>
+        <div class="job-top"><span class="src">${esc(s.group || "")}</span><span>${esc(s.company || "")}</span></div>
+        <h3>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>` : esc(s.title)}</h3>
+        <div class="facts"><span><span class="k">地點</span>${esc(s.location || "—")}</span><span><span class="k">收藏於</span>${esc(s.savedAt || "")}</span></div>
+        <p class="snippet">此職缺已不在最新資料中，可能已關閉或額滿。</p></div>
+      <div class="job-side"><div class="job-actions">
+        <button class="ghost" data-track="${esc(s.id)}">＋ 追蹤</button>
+        <button class="ghost" data-save-job="${esc(s.id)}" aria-pressed="true">移除收藏</button></div></div></article>`;
+  }).join("");
+  const careers = CAREERS.filter(c => savedCareers.includes(c.id));
+  $("#workspace").innerHTML = `
+    <section class="section-heading"><h1>我的收藏</h1><p>收藏的職缺與轉職方向。職缺下架後仍保留標題與連結，方便回顧。</p></section>
+    <div class="saved-section"><h2>收藏的職缺（${savedJobs.length}）</h2>
+      <div class="job-list">${jobsHtml || `<div class="empty"><span>☆</span><h3>還沒有收藏職缺</h3><p>在「職缺雷達」按下 ☆ 收藏，就會出現在這裡。</p><button class="primary" data-tab="radar">前往職缺雷達</button></div>`}</div></div>
+    <div class="saved-section"><h2>收藏的轉職方向（${careers.length}）</h2>
+      <div class="cards">${careers.map(careerCard).join("") || `<div class="empty"><span>☆</span><h3>還沒有收藏方向</h3><p>在「探索職涯」點方向卡上的星號即可收藏。</p><button class="primary" data-tab="explore">探索職涯方向</button></div>`}</div></div>`;
+}
+
+/* =====================================================================
+   11. 投遞追蹤
+   ===================================================================== */
+function renderTracker(){
+  $("#workspace").innerHTML = `
+    <section class="section-heading tracker-heading"><div><h1>我的投遞追蹤</h1>
+      <p>從雷達按「＋ 追蹤」，或手動貼上在 104、LinkedIn 找到的職缺。資料僅儲存在目前瀏覽器。</p></div>
+      <div class="toolbar"><button class="ghost" id="export">匯出備份</button><button class="primary" id="add-job">＋ 新增職缺</button></div></section>
+    <div class="tracker-stats">${STATUSES.map(s => `<div><b>${tracker.filter(t => t.status === s).length}</b><span>${s}</span></div>`).join("")}</div>
+    <div>${tracker.length ? tracker.map(t => `
+      <article class="panel job-row"><div>
+        <span class="eyebrow">${esc(t.company || "未填公司")} · ${esc(t.location || "未填地區")}</span>
+        <h3>${esc(t.title)}</h3><p>${esc(t.notes || "尚未加入筆記")}</p>
+        ${safeUrl(t.url) ? `<a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener noreferrer">查看原始職缺 ↗</a>` : ""}</div>
+        <div class="row-actions"><label>投遞狀態<select data-status="${esc(t.id)}">${STATUSES.map(s => `<option ${t.status === s ? "selected" : ""}>${s}</option>`).join("")}</select></label>
+          <button class="ghost" data-edit="${esc(t.id)}">編輯</button><button class="ghost" data-remove="${esc(t.id)}" aria-label="刪除${esc(t.title)}">刪除</button></div>
+      </article>`).join("") : `<div class="empty"><span>↗</span><h3>你的下一章，從一個機會開始</h3>
+        <p>在職缺雷達按「＋ 追蹤」，或貼上連結並記下想法。這裡會成為你的個人求職進度表。</p>
+        <button class="primary" id="first-job">＋ 新增第一個職缺</button></div>`}</div>
+    <div class="backup-note">◈ 清除瀏覽器資料後紀錄會消失，建議定期匯出。
+      <label class="import-label">匯入備份<input type="file" id="import" accept="application/json" hidden></label></div>`;
+  $("#add-job").onclick = () => editJob();
+  if ($("#first-job")) $("#first-job").onclick = () => editJob();
+  document.querySelectorAll("[data-edit]").forEach(b => b.onclick = () => editJob(tracker.find(t => t.id === b.dataset.edit)));
+  document.querySelectorAll("[data-remove]").forEach(b => b.onclick = () => {
+    const removed = tracker.find(t => t.id === b.dataset.remove);
+    tracker = tracker.filter(t => t.id !== removed.id); persist(); render();
+    openDialog(`<h2>已刪除職缺</h2><p>${esc(removed.title)}</p><button class="primary" id="undo">復原刪除</button>`);
+    $("#undo").onclick = () => { tracker.push(removed); persist(); closeDialog(); render(); };
+  });
+  document.querySelectorAll("[data-status]").forEach(s => s.onchange = () => {
+    tracker.find(t => t.id === s.dataset.status).status = s.value; persist(); render(); toast("已更新投遞狀態");
+  });
+  $("#export").onclick = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({version:2, jobs:tracker, saved:savedCareers, savedJobs, hidden}, null, 2)], {type:"application/json"}));
+    a.download = `next-chapter-backup-${new Date().toISOString().slice(0,10)}.json`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  $("#import").onchange = async e => {
+    try {
+      const f = e.target.files[0]; if (!f) return;
+      if (f.size > 4e6) throw Error("too big");
+      const d = JSON.parse(await f.text());
+      if (![1,2].includes(d.version) || !Array.isArray(d.jobs) || !Array.isArray(d.saved)) throw Error("format");
+      if (!d.jobs.every(j => j && typeof j.id === "string" && typeof j.title === "string" && STATUSES.includes(j.status))) throw Error("jobs");
+      const byId = new Map(tracker.map(t => [t.id, t])); d.jobs.forEach(j => { if (!byId.has(j.id)) byId.set(j.id, j); }); tracker = [...byId.values()];
+      savedCareers = [...new Set([...savedCareers, ...d.saved.filter(x => CAREERS.some(c => c.id === x))])];
+      if (Array.isArray(d.savedJobs)) { const m = new Map(savedJobs.map(s => [s.id, s])); d.savedJobs.forEach(s => { if (s && typeof s.id === "string" && typeof s.title === "string" && !m.has(s.id)) m.set(s.id, s); }); savedJobs = [...m.values()]; }
+      if (Array.isArray(d.hidden)) hidden = [...new Set([...hidden, ...d.hidden.filter(x => typeof x === "string")])];
+      persist(); render(); toast("已合併匯入，保留現有紀錄");
+    } catch { toast("無法匯入，請使用本站匯出的 JSON 備份"); }
+  };
+}
+function editJob(t){
+  openDialog(`<h2>${t ? "編輯職缺" : "新增職缺"}</h2><form id="job-form">
+    <label>職缺名稱 *<input name="title" required maxlength="150" value="${esc(t?.title || "")}" placeholder="例如：Scientific Project Manager"></label>
+    <div class="form-grid"><label>公司<input name="company" maxlength="120" value="${esc(t?.company || "")}" placeholder="公司名稱"></label>
+      <label>工作地點<input name="location" maxlength="120" value="${esc(t?.location || "")}" placeholder="內湖／南港／汐止／遠端"></label></div>
+    <label>職缺連結<input type="url" name="url" value="${esc(t?.url || "")}" placeholder="https://…"></label>
+    <label>筆記<textarea name="notes" rows="3" maxlength="3000" placeholder="需求、技能落差、投遞日期或待確認事項">${esc(t?.notes || "")}</textarea></label>
+    <p id="form-error" role="alert"></p><button class="primary" type="submit">儲存職缺</button></form>`);
+  $("#job-form").onsubmit = e => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(e.target));
+    if (!f.title.trim() || (f.url && !safeUrl(f.url))) { $("#form-error").textContent = "請填寫職缺名稱，連結需使用 http 或 https。"; return; }
+    const rec = {...(t || {}), ...f, title:f.title.trim(), id:t?.id || uid(), status:t?.status || "待研究"};
+    tracker = t ? tracker.map(x => x.id === t.id ? rec : x) : [rec, ...tracker];
+    persist(); closeDialog(); render(); toast("已儲存職缺");
+  };
+}
+
+/* =====================================================================
+   12. 其他對話框與全域事件
+   ===================================================================== */
+function showChecklist(){
+  openDialog(`<h2>轉職準備清單</h2><ol class="checklist">
+    <li><b>盤點 3 個可量化的成果</b><p>研究專案、團隊協作、流程改善或發表，說明問題、行動與影響。</p></li>
+    <li><b>先選 2 個方向，各讀 5 份職缺</b><p>用雷達篩選內湖・南港・汐止，對照共同要求、產業年資及工作型態。</p></li>
+    <li><b>補一份對應作品</b><p>寫作可做醫學文章，產品可做案例分析，資料分析可做公開資料專案。</p></li>
+    <li><b>確認現實條件</b><p>薪資、出差、英文溝通、海外工作許可及遠端所在地限制，逐項向雇主確認。</p></li></ol>`);
+}
+function showProfile(){
+  openDialog(`<h2>我的轉職檔案</h2><div class="profile-detail">
+    <p><b>最高學歷</b>博士</p><p><b>實驗工作經驗</b>20 年以上</p>
+    <p><b>優先地點</b>台北內湖、南港、新北汐止</p><p><b>其他選項</b>遠端與海外工作</p>
+    <p><b>目標方向</b>臨床研究、法規、醫學寫作、產品／專案管理、資料分析（另含醫學事務、應用科學／技術支援）</p>
+    <p><b>核心專長</b>高維度光譜流式細胞儀（30+ 色）</p></div>
+    <h3>「推薦排序」怎麼算？</h3>
+    <p>地點（內湖・南港・汐止 > 台北新北 > 台灣其他 > 遠端 > 海外）＋ 生醫相關 ＋ 提到流式細胞 ＋ 提到博士 ＋ 職級 ＋ 新鮮度。只是幫你排順序，不代表錄取機率或職級保證；研究年資通常不等同其他職種的業界年資。</p>`);
+}
+
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-tab],[data-save-job],[data-track],[data-hide],[data-save-career],[data-detail],[data-radar-cat]");
+  if (!el) return;
+  const d = el.dataset;
+  if (d.tab) { if ($("#dialog").open) closeDialog(); go(d.tab); return; }
+  if (d.saveJob) { toggleSaveJob(d.saveJob); tab === "radar" ? updateResults() : render(); return; }
+  if (d.track) { trackJob(d.track); return; }
+  if (d.hide) { toggleHide(d.hide); tab === "radar" ? updateResults() : render(); return; }
+  if (d.saveCareer) { const id = d.saveCareer; savedCareers = savedCareers.includes(id) ? savedCareers.filter(x => x !== id) : [...savedCareers, id]; persist(); render(); return; }
+  if (d.detail) { showCareer(d.detail); return; }
+  if (d.radarCat) { closeDialog(); radar = {...RADAR_DEFAULT, cats:[d.radarCat], regions:[], levels:[], groups:[]}; saveFilters(); go("radar"); }
+});
+$("#close-dialog").onclick = closeDialog;
+$("#dialog").addEventListener("click", e => { if (e.target === $("#dialog")) closeDialog(); });
+$("#profile-btn").onclick = showProfile;
+render();
+</script>
+</body>
+</html>
