@@ -36,6 +36,8 @@ jobs:
 
       - name: Fetch jobs
         if: github.event_name != 'push'
+        env:
+          NC_SKIP_WORKDAY: "1"   # Workday 公司官網會擋雲端（429），由本機電腦負責
         run: python Next-Chapter/fetch_jobs.py
 
       - name: Save job data to the repository

@@ -25,6 +25,7 @@ Next Chapter｜生醫轉職雷達 — 職缺自動更新程式
 import datetime as dt
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -579,8 +580,19 @@ def main():
     new_jobs = {}
     source_status = db.get("sources", {})
     detail_budget = WORKDAY_DETAIL_LIMIT
+    # 環境變數 NC_SKIP_WORKDAY=1：不抓 Workday 公司官網（GitHub 雲端會被 Workday 擋 429），
+    # 保留上次在本機抓到的結果（最多 KEEP_DAYS_WHEN_SOURCE_FAILS 天）
+    skip_workday = os.environ.get("NC_SKIP_WORKDAY") == "1"
+    keep_cutoff = (TODAY - dt.timedelta(days=KEEP_DAYS_WHEN_SOURCE_FAILS)).isoformat()
+    if skip_workday:
+        log("NC_SKIP_WORKDAY=1：略過 Workday 公司官網，沿用上次結果")
 
     for key, group, name, fn, default_cats in build_sources():
+        if skip_workday and key.startswith("wd-"):
+            for jid, job in old_jobs.items():
+                if jid.startswith(key + ":") and job.get("lastSeen", "") >= keep_cutoff:
+                    new_jobs[jid] = job
+            continue
         try:
             raw = fn()
             kept = 0
@@ -635,9 +647,8 @@ def main():
             st.setdefault("lastOk", "")
             source_status[key] = st
             # 保留這個來源上次成功的職缺，避免暫時失敗就把職缺清空
-            cutoff = (TODAY - dt.timedelta(days=KEEP_DAYS_WHEN_SOURCE_FAILS)).isoformat()
             for jid, job in old_jobs.items():
-                if jid.startswith(key + ":") and job.get("lastSeen", "") >= cutoff:
+                if jid.startswith(key + ":") and job.get("lastSeen", "") >= keep_cutoff:
                     new_jobs[jid] = job
         time.sleep(DELAY)
 
