@@ -363,12 +363,19 @@ const GROUPS = [...new Set(JOBS.map(j => j.group || "其他"))];
 const dataAgeHours = DATA ? (Date.now() - new Date(DATA.generatedAt).getTime()) / 36e5 : Infinity;
 // 本機開啟（file://）或網站（GitHub Pages）時，更新方式不同
 const IS_LOCAL = location.protocol === "file:";
+const PC_UPDATE = "在電腦上雙擊 <b>OneDrive\\Next-Chapter\\update_jobs.bat</b>";
 const UPDATE_NOW = IS_LOCAL
-  ? "雙擊 <b>OneDrive\\Next-Chapter\\update_jobs.bat</b>"
-  : "到 GitHub 專案的 <b>Actions → Update jobs → Run workflow</b>";
+  ? PC_UPDATE + "（會一併上傳到線上網站）"
+  : PC_UPDATE + "（全部來源）；不在電腦旁時，到 GitHub 專案的 <b>Actions → Update jobs → Run workflow</b>（藥廠／CRO／儀器公司官網除外）";
 const UPDATE_WHERE = IS_LOCAL
   ? "電腦的工作排程器（NextChapter-JobUpdate）"
-  : "GitHub Actions 雲端排程（電腦關機也會更新）";
+  : "電腦的工作排程器（NextChapter-JobUpdate）和 GitHub Actions";
+const SCHEDULE_TEXT = IS_LOCAL
+  ? "每天 08:00、18:00 由電腦的工作排程器（NextChapter-JobUpdate）更新全部來源，並同步上傳到線上網站。"
+  : "每天 08:00、18:00 由電腦更新全部來源後上傳；12:00、22:00 由 GitHub 雲端補抓其他來源。藥廠／CRO／儀器公司官網（Workday）會擋雲端，只有電腦抓得到，電腦沒開機時這部分會停在上次的結果。";
+// 藥廠／CRO／儀器公司官網（Workday，來源代碼 wd-）只能由電腦抓：最近一次成功距今幾小時
+const pcAgeHours = DATA ? Math.min(...DATA.sources.filter(s => (s.key || "").startsWith("wd-"))
+  .map(s => s.lastOk ? (Date.now() - new Date(s.lastOk).getTime()) / 36e5 : Infinity)) : Infinity;
 
 /* =====================================================================
    5. 畫面狀態
@@ -482,6 +489,7 @@ function renderRadar(){
         <button id="src-status">${okSources}/${DATA.sources.length} 個來源正常 · 查看來源</button></div>
     </section>
     ${stale ? `<div class="banner warn" role="alert">職缺資料已經 ${Math.max(1, Math.floor(dataAgeHours/24))} 天以上沒更新。立即更新：${UPDATE_NOW}；或檢查${UPDATE_WHERE}是否仍在執行。</div>` : ""}
+    ${!stale && isFinite(pcAgeHours) && pcAgeHours > 36 ? `<div class="banner warn" role="alert">藥廠／CRO／儀器公司官網的職缺已經 ${Math.max(1, Math.floor(pcAgeHours/24))} 天沒更新。這部分只能由你的電腦抓取，超過 7 天沒更新會從列表消失。請開機讓排程補跑，或${PC_UPDATE}。</div>` : ""}
     <div class="stat-row">
       <div class="stat"><b>${JOBS.length - JOBS.filter(j => isHidden(j.id)).length}</b><span>符合轉職方向的職缺</span></div>
       <button class="stat" data-quick="new"><b>${newCount}</b><span>3 天內新出現 →</span></button>
@@ -617,7 +625,7 @@ function showSources(){
       <td>${s.ok ? `<span class="ok">正常</span>` : `<span class="fail">失敗</span><span class="err">${esc(s.error)}</span>`}</td>
       <td>${s.kept ?? "—"} / ${s.raw ?? "—"}</td><td>${esc(fmtTime(s.lastOk))}</td></tr>`).join("");
   openDialog(`<h2>職缺來源與更新狀態</h2>
-    <p>資料更新於 ${esc(fmtTime(DATA.generatedAt))}。每天 08:00、18:00 由${UPDATE_WHERE}自動更新。立即更新：${UPDATE_NOW}（約 5–10 分鐘）。</p>
+    <p>資料更新於 ${esc(fmtTime(DATA.generatedAt))}。${SCHEDULE_TEXT}立即更新：${UPDATE_NOW}（約 5–10 分鐘）。</p>
     <table class="src-table"><thead><tr><th>來源</th><th>狀態</th><th>收錄／原始</th><th>上次成功</th></tr></thead><tbody>${rows}</tbody></table>
     <div class="modal-note"><b>為什麼沒有 104、1111、Cake、Glassdoor？</b>
       <p>這些網站有 Cloudflare 或人機驗證，不允許程式自動抓取。請用「搜尋平台」分頁一鍵帶關鍵字搜尋，找到的職缺可加到「投遞追蹤」。</p></div>

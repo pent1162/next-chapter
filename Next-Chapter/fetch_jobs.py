@@ -10,8 +10,10 @@ Next Chapter｜生醫轉職雷達 — 職缺自動更新程式
   4. 寫成 jobs-data.js；打開 Next-Chapter.html 就會讀到最新職缺
 
 怎麼執行？
-  - 手動：雙擊同資料夾的 update_jobs.bat
-  - 自動：Windows「工作排程器」每天 08:00、18:00 執行（工作名稱 NextChapter-JobUpdate）
+  - 電腦：update_and_upload.py 會先執行這支程式，再把結果上傳到 GitHub
+      手動：雙擊 OneDrive\\Next-Chapter\\update_jobs.bat
+      自動：Windows「工作排程器」每天 08:00、18:00（工作名稱 NextChapter-JobUpdate）
+  - 雲端：GitHub Actions 每天 12:00、22:00，設 NC_SKIP_WORKDAY=1 略過 Workday 官網
 
 只用 Python 內建套件，不需要 pip install。
 
