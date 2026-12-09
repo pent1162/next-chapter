@@ -6,8 +6,9 @@ name: Update jobs
 
 on:
   schedule:
-    - cron: "0 4 * * *"    # UTC 04:00 = 台灣 12:00
-    - cron: "0 14 * * *"   # UTC 14:00 = 台灣 22:00
+    # 避開整點（GitHub 整點排程最擁擠，容易延遲或被略過）
+    - cron: "17 4 * * *"    # UTC 04:17 = 台灣 12:17
+    - cron: "17 14 * * *"   # UTC 14:17 = 台灣 22:17
   workflow_dispatch:       # 在 Actions 頁面手動按 Run workflow
   push:                    # 改了網頁或程式 → 只重新發布，不抓職缺
     branches: [main]
