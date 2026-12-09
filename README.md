@@ -8,6 +8,8 @@
 
 - `Next-Chapter/fetch_jobs.py`：抓職缺、分類，產生 `Next-Chapter/jobs-data.js`（只用 Python 內建套件）
 - `Next-Chapter/update_and_upload.py`：在自己的電腦執行 `fetch_jobs.py`（全部來源），再把職缺資料上傳到這個專案
+- `Next-Chapter/install_schedule.ps1`、`Next-Chapter/update_jobs.bat`：在 Windows 建立每天排程／雙擊立即更新（不寫死路徑）
+- 換新電腦：見 [SETUP_NEW_PC.md](SETUP_NEW_PC.md)
 - `.github/workflows/update-jobs.yml`：GitHub Actions 雲端補抓，並發布到 GitHub Pages
 - `index.html`：網站本體，讀取 `Next-Chapter/jobs-data.js`
 

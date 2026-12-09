@@ -1,0 +1,3 @@
+# Windows 腳本保持 CRLF 換行，換新電腦 clone 下來也能直接執行
+*.bat text eol=crlf
+*.ps1 text eol=crlf
