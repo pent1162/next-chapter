@@ -1,5 +1,33 @@
 {
  "jobs": {
+  "taiwanjobs:1236-14875979": {
+   "src": "taiwanjobs",
+   "ext": "1236-14875979",
+   "title": "廣告投放暨數據分析管理師",
+   "company": "全鋒汽車股份有限公司",
+   "location": "台北市大安區",
+   "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1236&HIRE_ID=14875979",
+   "salary": "依學經歷、證照核薪(每月經常性薪資達4萬元以上)",
+   "posted": "2026-12-11",
+   "snippet": "【關於我們】 鋒買 Fun Buy 是全鋒面向消費者的樂活購物商城，匯集生活好物、旅遊休閒體驗與食衣住行票券。從提升日常生活品質到安排週末出遊，強化自己的生活體驗。透過您精準廣告及數據分析，提升有效流量、交易轉換及營收貢獻。 【工作內容】 • 數位廣告投放：Google Ads、Meta Ads、LINE Ads操作及優化。 • 廣告策略及預算管理：媒體配置、受眾、預算及投資效益。 • 廣告成效優化：素材測試、再行銷、受眾及獲客成本。…",
+   "edu": "專科",
+   "exp": "3年以上",
+   "cats": [
+    "data"
+   ],
+   "bio": false,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "taipei",
+   "id": "taiwanjobs:1236-14875979",
+   "group": "台灣就業通",
+   "source": "台灣就業通（勞動部開放資料）",
+   "firstSeen": "2026-12-11",
+   "initial": false,
+   "lastSeen": "2026-12-11"
+  },
   "yourator:49015": {
    "src": "yourator",
    "ext": "49015",
@@ -11474,32 +11502,6 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6270547004": {
-   "src": "gh-natera",
-   "ext": "6270547004",
-   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
-   "salary": "",
-   "posted": "2026-12-07",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6270547004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-11"
-  },
   "gh-natera:6268558004": {
    "src": "gh-natera",
    "ext": "6268558004",
@@ -11520,6 +11522,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6268558004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-11"
+  },
+  "gh-natera:6270547004": {
+   "src": "gh-natera",
+   "ext": "6270547004",
+   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
+   "salary": "",
+   "posted": "2026-12-07",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6270547004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11578,32 +11606,6 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6250248004": {
-   "src": "gh-natera",
-   "ext": "6250248004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6250248004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6250248004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-11"
-  },
   "gh-natera:6239427004": {
    "src": "gh-natera",
    "ext": "6239427004",
@@ -11630,13 +11632,13 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6236212004": {
+  "gh-natera:6250248004": {
    "src": "gh-natera",
-   "ext": "6236212004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
+   "ext": "6250248004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist",
    "company": "Natera",
    "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6250248004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11649,7 +11651,7 @@
    "flow": false,
    "remote": false,
    "region": "overseas",
-   "id": "gh-natera:6236212004",
+   "id": "gh-natera:6250248004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11682,13 +11684,13 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6250688004": {
+  "gh-natera:6236212004": {
    "src": "gh-natera",
-   "ext": "6250688004",
-   "title": "Lead Biostatistician (IVD Analytical)",
+   "ext": "6236212004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
    "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11699,9 +11701,9 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": true,
+   "remote": false,
    "region": "overseas",
-   "id": "gh-natera:6250688004",
+   "id": "gh-natera:6236212004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11728,6 +11730,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6253508004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-11"
+  },
+  "gh-natera:6250688004": {
+   "src": "gh-natera",
+   "ext": "6250688004",
+   "title": "Lead Biostatistician (IVD Analytical)",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6250688004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11786,32 +11814,6 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6229298004": {
-   "src": "gh-natera",
-   "ext": "6229298004",
-   "title": "Manager of Bioinformatics (Oncology Product Development)",
-   "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6229298004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-natera:6229298004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-11"
-  },
   "gh-natera:6233175004": {
    "src": "gh-natera",
    "ext": "6233175004",
@@ -11838,13 +11840,13 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6198753004": {
+  "gh-natera:6229298004": {
    "src": "gh-natera",
-   "ext": "6198753004",
-   "title": "Manager of Data Analysis, Production Support",
+   "ext": "6229298004",
+   "title": "Manager of Bioinformatics (Oncology Product Development)",
    "company": "Natera",
    "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6198753004",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6229298004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11857,7 +11859,7 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-natera:6198753004",
+   "id": "gh-natera:6229298004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11890,13 +11892,13 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6219610004": {
+  "gh-natera:6198753004": {
    "src": "gh-natera",
-   "ext": "6219610004",
-   "title": "Manager of Statistical Programming",
+   "ext": "6198753004",
+   "title": "Manager of Data Analysis, Production Support",
    "company": "Natera",
    "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6219610004",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6198753004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11909,7 +11911,7 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-natera:6219610004",
+   "id": "gh-natera:6198753004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11936,6 +11938,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6220240004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-11"
+  },
+  "gh-natera:6219610004": {
+   "src": "gh-natera",
+   "ext": "6219610004",
+   "title": "Manager of Statistical Programming",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6219610004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6219610004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12046,6 +12074,32 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
+  "gh-natera:6278451004": {
+   "src": "gh-natera",
+   "ext": "6278451004",
+   "title": "Patient Experience Quality Assurance Team Lead",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6278451004",
+   "salary": "",
+   "posted": "2026-12-10",
+   "snippet": "",
+   "cats": [
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6278451004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-11",
+   "initial": false,
+   "lastSeen": "2026-12-11"
+  },
   "gh-natera:6217258004": {
    "src": "gh-natera",
    "ext": "6217258004",
@@ -12066,32 +12120,6 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6217258004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-11"
-  },
-  "gh-natera:6230402004": {
-   "src": "gh-natera",
-   "ext": "6230402004",
-   "title": "Senior Bioinformatics & Genomics Data System Engineer",
-   "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6230402004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-natera:6230402004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12124,15 +12152,15 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6268817004": {
+  "gh-natera:6230402004": {
    "src": "gh-natera",
-   "ext": "6268817004",
-   "title": "Senior Bioinformatics Scientist (Oncology Product Development)",
+   "ext": "6230402004",
+   "title": "Senior Bioinformatics & Genomics Data System Engineer",
    "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6268817004",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6230402004",
    "salary": "",
-   "posted": "2026-11-24",
+   "posted": "2026-11-20",
    "snippet": "",
    "cats": [
     "data"
@@ -12141,9 +12169,9 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": false,
+   "remote": true,
    "region": "overseas",
-   "id": "gh-natera:6268817004",
+   "id": "gh-natera:6230402004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12170,6 +12198,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6256156004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-11"
+  },
+  "gh-natera:6268817004": {
+   "src": "gh-natera",
+   "ext": "6268817004",
+   "title": "Senior Bioinformatics Scientist (Oncology Product Development)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6268817004",
+   "salary": "",
+   "posted": "2026-11-24",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6268817004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12358,32 +12412,6 @@
    "initial": false,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6250660004": {
-   "src": "gh-natera",
-   "ext": "6250660004",
-   "title": "Sr Product Manager",
-   "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6250660004",
-   "salary": "",
-   "posted": "2026-12-04",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-natera:6250660004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-11"
-  },
   "gh-natera:6225774004": {
    "src": "gh-natera",
    "ext": "6225774004",
@@ -12404,6 +12432,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6225774004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-11"
+  },
+  "gh-natera:6250660004": {
+   "src": "gh-natera",
+   "ext": "6250660004",
+   "title": "Sr Product Manager",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6250660004",
+   "salary": "",
+   "posted": "2026-12-04",
+   "snippet": "",
+   "cats": [
+    "product"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6250660004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12436,32 +12490,6 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6221120004": {
-   "src": "gh-natera",
-   "ext": "6221120004",
-   "title": "Staff Biostatistician (Clinical Validation)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6221120004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6221120004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-11"
-  },
   "gh-natera:6219612004": {
    "src": "gh-natera",
    "ext": "6219612004",
@@ -12482,6 +12510,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6219612004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-11"
+  },
+  "gh-natera:6221120004": {
+   "src": "gh-natera",
+   "ext": "6221120004",
+   "title": "Staff Biostatistician (Clinical Validation)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6221120004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6221120004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12540,32 +12594,6 @@
    "initial": true,
    "lastSeen": "2026-12-11"
   },
-  "gh-natera:6254068004": {
-   "src": "gh-natera",
-   "ext": "6254068004",
-   "title": "Staff Scientist, Machine Learning (Genomics)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6254068004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6254068004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-11"
-  },
   "gh-natera:6250768004": {
    "src": "gh-natera",
    "ext": "6250768004",
@@ -12586,6 +12614,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6250768004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-11"
+  },
+  "gh-natera:6254068004": {
+   "src": "gh-natera",
+   "ext": "6254068004",
+   "title": "Staff Scientist, Machine Learning (Genomics)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6254068004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6254068004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -13647,7 +13701,7 @@
    "location": "Remote, Australia",
    "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6271785004",
    "salary": "",
-   "posted": "2026-11-26",
+   "posted": "2026-12-11",
    "snippet": "",
    "cats": [
     "clinical"
@@ -16383,18 +16437,18 @@
    "group": "台灣就業通",
    "name": "台灣就業通（勞動部開放資料）",
    "ok": true,
-   "raw": 2295,
-   "kept": 0,
-   "lastOk": "2026-12-11T08:00",
+   "raw": 2210,
+   "kept": 1,
+   "lastOk": "2026-12-11T15:08",
    "error": ""
   },
   "yourator": {
    "group": "Yourator",
    "name": "Yourator",
    "ok": true,
-   "raw": 381,
+   "raw": 384,
    "kept": 36,
-   "lastOk": "2026-12-11T08:01",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "cde": {
@@ -16403,7 +16457,7 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-11T08:01",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "wd-iqvia": {
@@ -16590,9 +16644,9 @@
    "group": "歐美生技官網",
    "name": "Natera",
    "ok": true,
-   "raw": 217,
-   "kept": 47,
-   "lastOk": "2026-12-11T08:07",
+   "raw": 216,
+   "kept": 48,
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -16601,7 +16655,7 @@
    "ok": true,
    "raw": 28,
    "kept": 6,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -16610,7 +16664,7 @@
    "ok": true,
    "raw": 22,
    "kept": 7,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-komodohealth": {
@@ -16619,7 +16673,7 @@
    "ok": true,
    "raw": 18,
    "kept": 1,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-abcellera": {
@@ -16628,7 +16682,7 @@
    "ok": true,
    "raw": 35,
    "kept": 15,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
@@ -16637,7 +16691,7 @@
    "ok": true,
    "raw": 140,
    "kept": 85,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-healthverity": {
@@ -16646,7 +16700,7 @@
    "ok": true,
    "raw": 16,
    "kept": 2,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-truveta": {
@@ -16655,7 +16709,7 @@
    "ok": true,
    "raw": 33,
    "kept": 8,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-pathai": {
@@ -16664,7 +16718,7 @@
    "ok": true,
    "raw": 22,
    "kept": 7,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-freenome": {
@@ -16673,16 +16727,16 @@
    "ok": true,
    "raw": 24,
    "kept": 6,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
    "group": "歐美生技官網",
    "name": "Adaptive Biotechnologies",
    "ok": true,
-   "raw": 21,
+   "raw": 22,
    "kept": 5,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   },
   "wd-bdx": {
@@ -16736,7 +16790,7 @@
    "ok": true,
    "raw": 9,
    "kept": 2,
-   "lastOk": "2026-12-11T08:07",
+   "lastOk": "2026-12-11T15:09",
    "error": ""
   }
  }
