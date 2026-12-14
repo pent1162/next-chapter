@@ -16271,11 +16271,11 @@
   "taiwanjobs": {
    "group": "台灣就業通",
    "name": "台灣就業通（勞動部開放資料）",
-   "ok": true,
+   "ok": false,
    "raw": 2161,
    "kept": 1,
    "lastOk": "2026-12-14T08:00",
-   "error": ""
+   "error": "IncompleteRead: IncompleteRead(401816 bytes read, 27274 more expected)"
   },
   "yourator": {
    "group": "Yourator",
@@ -16283,7 +16283,7 @@
    "ok": true,
    "raw": 382,
    "kept": 36,
-   "lastOk": "2026-12-14T08:01",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "cde": {
@@ -16292,7 +16292,7 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-14T08:01",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "wd-iqvia": {
@@ -16481,7 +16481,7 @@
    "ok": true,
    "raw": 209,
    "kept": 46,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -16490,7 +16490,7 @@
    "ok": true,
    "raw": 14,
    "kept": 5,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -16499,7 +16499,7 @@
    "ok": true,
    "raw": 26,
    "kept": 9,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-komodohealth": {
@@ -16508,7 +16508,7 @@
    "ok": true,
    "raw": 16,
    "kept": 1,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-abcellera": {
@@ -16517,7 +16517,7 @@
    "ok": true,
    "raw": 35,
    "kept": 15,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
@@ -16526,7 +16526,7 @@
    "ok": true,
    "raw": 141,
    "kept": 87,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-healthverity": {
@@ -16535,7 +16535,7 @@
    "ok": true,
    "raw": 15,
    "kept": 2,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-truveta": {
@@ -16544,16 +16544,16 @@
    "ok": true,
    "raw": 34,
    "kept": 8,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-pathai": {
    "group": "歐美生技官網",
    "name": "PathAI",
    "ok": true,
-   "raw": 21,
+   "raw": 20,
    "kept": 6,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-freenome": {
@@ -16562,7 +16562,7 @@
    "ok": true,
    "raw": 24,
    "kept": 6,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
@@ -16571,7 +16571,7 @@
    "ok": true,
    "raw": 24,
    "kept": 6,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   },
   "wd-bdx": {
@@ -16625,7 +16625,7 @@
    "ok": true,
    "raw": 10,
    "kept": 2,
-   "lastOk": "2026-12-14T08:06",
+   "lastOk": "2026-12-14T13:04",
    "error": ""
   }
  }
