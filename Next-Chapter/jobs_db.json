@@ -716,7 +716,7 @@
    "url": "https://www.yourator.co/companies/WONDERLAND/jobs/47805",
    "salary": "面議（經常性薪資達4萬元）",
    "posted": "",
-   "snippet": "兩週內更新",
+   "snippet": "一個月內更新",
    "cats": [
     "data"
    ],
@@ -3357,32 +3357,6 @@
    "region": "taipei",
    "detail": true,
    "id": "wd-syneoshealth:/job/TWN-Taipei-Hybrid/CRA-II_25111502",
-   "group": "藥廠／CRO 官網",
-   "source": "Syneos Health",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-syneoshealth:/job/TWN-Client/CRA-II_25114407": {
-   "src": "wd-syneoshealth",
-   "ext": "/job/TWN-Client/CRA-II_25114407",
-   "title": "CRA II",
-   "company": "Syneos Health",
-   "location": "TWN-Client",
-   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TWN-Client/CRA-II_25114407",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "mid",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-syneoshealth:/job/TWN-Client/CRA-II_25114407",
    "group": "藥廠／CRO 官網",
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
@@ -7030,39 +7004,13 @@
    "initial": false,
    "lastSeen": "2026-12-16"
   },
-  "wd-gsk:/job/Singapore---Rochester-Park/Regulatory-Affairs-Manager_452520-1": {
+  "wd-gsk:/job/India---Karnataka---Bengaluru/P-F-Junior-Analyst_452136": {
    "src": "wd-gsk",
-   "ext": "/job/Singapore---Rochester-Park/Regulatory-Affairs-Manager_452520-1",
-   "title": "Regulatory Affairs Manager",
+   "ext": "/job/India---Karnataka---Bengaluru/P-F-Junior-Analyst_452136",
+   "title": "P&F Junior Analyst",
    "company": "GSK",
-   "location": "Singapore - Rochester Park",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Rochester-Park/Regulatory-Affairs-Manager_452520-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/Singapore---Rochester-Park/Regulatory-Affairs-Manager_452520-1",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-gsk:/job/Singapore---Jurong/Laboratory-Analyst-Trainee--Attach-and-Train-Programme-_452157": {
-   "src": "wd-gsk",
-   "ext": "/job/Singapore---Jurong/Laboratory-Analyst-Trainee--Attach-and-Train-Programme-_452157",
-   "title": "Laboratory Analyst Trainee (Attach and Train Programme)",
-   "company": "GSK",
-   "location": "Singapore - Jurong",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Jurong/Laboratory-Analyst-Trainee--Attach-and-Train-Programme-_452157",
+   "location": "India - Karnataka - Bengaluru",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/India---Karnataka---Bengaluru/P-F-Junior-Analyst_452136",
    "salary": "",
    "posted": "",
    "snippet": "",
@@ -7075,7 +7023,138 @@
    "flow": false,
    "remote": false,
    "region": "overseas",
-   "id": "wd-gsk:/job/Singapore---Jurong/Laboratory-Analyst-Trainee--Attach-and-Train-Programme-_452157",
+   "id": "wd-gsk:/job/India---Karnataka---Bengaluru/P-F-Junior-Analyst_452136",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-16",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "wd-gsk:/job/India---Karnataka---Bengaluru/P-F-Analyst_452129": {
+   "src": "wd-gsk",
+   "ext": "/job/India---Karnataka---Bengaluru/P-F-Analyst_452129",
+   "title": "P&F Analyst",
+   "company": "GSK",
+   "location": "India - Karnataka - Bengaluru",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/India---Karnataka---Bengaluru/P-F-Analyst_452129",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-gsk:/job/India---Karnataka---Bengaluru/P-F-Analyst_452129",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-16",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "wd-gsk:/job/India---Karnataka---Bengaluru/P-F-Analyst_452131": {
+   "src": "wd-gsk",
+   "ext": "/job/India---Karnataka---Bengaluru/P-F-Analyst_452131",
+   "title": "P&F Analyst",
+   "company": "GSK",
+   "location": "India - Karnataka - Bengaluru",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/India---Karnataka---Bengaluru/P-F-Analyst_452131",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-gsk:/job/India---Karnataka---Bengaluru/P-F-Analyst_452131",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-16",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Design-Assurance---Product-Management---Network---Zero-Trust_450132": {
+   "src": "wd-gsk",
+   "ext": "/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Design-Assurance---Product-Management---Network---Zero-Trust_450132",
+   "title": "Senior Principal - Design Assurance & Product Management - Network & Zero Trust",
+   "company": "GSK",
+   "location": "Bengaluru Luxor North Tower / Hyderabad Wework Krishe Emerald（現場）",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Design-Assurance---Product-Management---Network---Zero-Trust_450132",
+   "salary": "",
+   "posted": "2026-12-16",
+   "snippet": "GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our posit…",
+   "cats": [
+    "product"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "detail": true,
+   "id": "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Design-Assurance---Product-Management---Network---Zero-Trust_450132",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-16",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "wd-gsk:/job/Petach-Tikvah/Medical-Advisor---Oncology_453326": {
+   "src": "wd-gsk",
+   "ext": "/job/Petach-Tikvah/Medical-Advisor---Oncology_453326",
+   "title": "Medical Advisor - Oncology",
+   "company": "GSK",
+   "location": "Petach Tikvah",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Petach-Tikvah/Medical-Advisor---Oncology_453326",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-gsk:/job/Petach-Tikvah/Medical-Advisor---Oncology_453326",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-16",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "wd-gsk:/job/Vietnam---Ho-Chi-Minh-City/Country-Medical-Director--Vietnam_453432": {
+   "src": "wd-gsk",
+   "ext": "/job/Vietnam---Ho-Chi-Minh-City/Country-Medical-Director--Vietnam_453432",
+   "title": "Country Medical Director, Vietnam",
+   "company": "GSK",
+   "location": "Vietnam - Ho Chi Minh City",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Vietnam---Ho-Chi-Minh-City/Country-Medical-Director--Vietnam_453432",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-gsk:/job/Vietnam---Ho-Chi-Minh-City/Country-Medical-Director--Vietnam_453432",
    "group": "藥廠／CRO 官網",
    "source": "GSK",
    "firstSeen": "2026-12-16",
@@ -7113,20 +7192,21 @@
    "ext": "/job/UK--London--New-Oxford-Street/Associate-Director---Evidence-Synthesis--Global-Real-World-Evidence---Health-Outcomes-Research-_452085-2",
    "title": "Associate Director - Evidence Synthesis (Global Real-World Evidence & Health Outcomes Research)",
    "company": "GSK",
-   "location": "3 個地點",
+   "location": "UK – London – New Oxford Street / USA - Pennsylvania - Philadelphia / Belgium-Wavre（混合（遠端和現場)）",
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Associate-Director---Evidence-Synthesis--Global-Real-World-Evidence---Health-Outcomes-Research-_452085-2",
    "salary": "",
-   "posted": "",
-   "snippet": "",
+   "posted": "2026-12-15",
+   "snippet": "This role sits within the Data Generation & Scientific Communications, CPO (Chief Patient Organisation) Department, and reports into the Director for Evidence Synthesis. For medicines to be successful GSK requires robust…",
    "cats": [
     "data"
    ],
    "bio": true,
    "level": "lead",
-   "phd": false,
+   "phd": true,
    "flow": false,
-   "remote": false,
+   "remote": true,
    "region": "overseas",
+   "detail": true,
    "id": "wd-gsk:/job/UK--London--New-Oxford-Street/Associate-Director---Evidence-Synthesis--Global-Real-World-Evidence---Health-Outcomes-Research-_452085-2",
    "group": "藥廠／CRO 官網",
    "source": "GSK",
@@ -7139,11 +7219,11 @@
    "ext": "/job/USA---Pennsylvania---Philadelphia/Senior-Manager--Product-Management-Customer-Planning-and-AI-Enablement_450437",
    "title": "Senior Manager, Product Management - Field Technology Enablement",
    "company": "GSK",
-   "location": "2 個地點",
+   "location": "USA - Pennsylvania - Philadelphia / Durham Blackwell Street（混合（遠端和現場)）",
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Philadelphia/Senior-Manager--Product-Management-Customer-Planning-and-AI-Enablement_450437",
    "salary": "",
-   "posted": "",
-   "snippet": "",
+   "posted": "2026-12-15",
+   "snippet": "Business Introduction GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significan…",
    "cats": [
     "product"
    ],
@@ -7151,139 +7231,10 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": false,
+   "remote": true,
    "region": "overseas",
+   "detail": true,
    "id": "wd-gsk:/job/USA---Pennsylvania---Philadelphia/Senior-Manager--Product-Management-Customer-Planning-and-AI-Enablement_450437",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-gsk:/job/Italy---Siena/SERM-Medical-Director_442147-2": {
-   "src": "wd-gsk",
-   "ext": "/job/Italy---Siena/SERM-Medical-Director_442147-2",
-   "title": "SERM Medical Director",
-   "company": "GSK",
-   "location": "4 個地點",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Italy---Siena/SERM-Medical-Director_442147-2",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "medical"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/Italy---Siena/SERM-Medical-Director_442147-2",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-gsk:/job/Mexico-City-Torre-Mitikah/Commercial-Strategy-Partner_453174": {
-   "src": "wd-gsk",
-   "ext": "/job/Mexico-City-Torre-Mitikah/Commercial-Strategy-Partner_453174",
-   "title": "Commercial Strategy Partner",
-   "company": "GSK",
-   "location": "Mexico City Torre Mitikah",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Mexico-City-Torre-Mitikah/Commercial-Strategy-Partner_453174",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "mid",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/Mexico-City-Torre-Mitikah/Commercial-Strategy-Partner_453174",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-gsk:/job/UK---Hertfordshire---Stevenage/Principal-Data-Scientist_452428": {
-   "src": "wd-gsk",
-   "ext": "/job/UK---Hertfordshire---Stevenage/Principal-Data-Scientist_452428",
-   "title": "Principal Data Scientist",
-   "company": "GSK",
-   "location": "2 個地點",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK---Hertfordshire---Stevenage/Principal-Data-Scientist_452428",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/UK---Hertfordshire---Stevenage/Principal-Data-Scientist_452428",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-gsk:/job/Japan---Tokyo---Akasaka/Real-World-Data--RWD--Analytics-Lead--Asia-Development-Sciences_452552": {
-   "src": "wd-gsk",
-   "ext": "/job/Japan---Tokyo---Akasaka/Real-World-Data--RWD--Analytics-Lead--Asia-Development-Sciences_452552",
-   "title": "Real-World Data (RWD) Analytics Lead, Asia Development Sciences",
-   "company": "GSK",
-   "location": "Japan - Tokyo - Akasaka",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Japan---Tokyo---Akasaka/Real-World-Data--RWD--Analytics-Lead--Asia-Development-Sciences_452552",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/Japan---Tokyo---Akasaka/Real-World-Data--RWD--Analytics-Lead--Asia-Development-Sciences_452552",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Director---Automation-Engineer---Product-Manager_449190": {
-   "src": "wd-gsk",
-   "ext": "/job/Bengaluru-Luxor-North-Tower/Director---Automation-Engineer---Product-Manager_449190",
-   "title": "Director - Automation Engineer / Product Manager",
-   "company": "GSK",
-   "location": "Bengaluru Luxor North Tower",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Director---Automation-Engineer---Product-Manager_449190",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Director---Automation-Engineer---Product-Manager_449190",
    "group": "藥廠／CRO 官網",
    "source": "GSK",
    "firstSeen": "2026-12-16",
@@ -7685,33 +7636,6 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-16"
-  },
-  "wd-beigene:/job/Italy-Remote/Global-Clinical-Study-Manager_R37668": {
-   "src": "wd-beigene",
-   "ext": "/job/Italy-Remote/Global-Clinical-Study-Manager_R37668",
-   "title": "Global Clinical Study Manager",
-   "company": "BeiGene／BeOne",
-   "location": "Italy Remote / France Remote / Spain Remote",
-   "url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Italy-Remote/Global-Clinical-Study-Manager_R37668",
-   "salary": "",
-   "posted": "2026-11-12",
-   "snippet": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated,…",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "detail": true,
-   "id": "wd-beigene:/job/Italy-Remote/Global-Clinical-Study-Manager_R37668",
-   "group": "藥廠／CRO 官網",
-   "source": "BeiGene／BeOne",
-   "firstSeen": "2026-12-13",
-   "initial": false,
    "lastSeen": "2026-12-16"
   },
   "wd-beigene:/job/Germany-Remote/Senior-Clinical-Research-Associate_R37318": {
@@ -8763,6 +8687,32 @@
    "initial": false,
    "lastSeen": "2026-12-16"
   },
+  "wd-astrazeneca:/job/US---San-Francisco---CA/Clinical-Research-Associate--CRA----Northern-California_R-266099": {
+   "src": "wd-astrazeneca",
+   "ext": "/job/US---San-Francisco---CA/Clinical-Research-Associate--CRA----Northern-California_R-266099",
+   "title": "Clinical Research Associate (CRA) - Northern California",
+   "company": "AstraZeneca",
+   "location": "2 個地點",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---San-Francisco---CA/Clinical-Research-Associate--CRA----Northern-California_R-266099",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "entry",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-astrazeneca:/job/US---San-Francisco---CA/Clinical-Research-Associate--CRA----Northern-California_R-266099",
+   "group": "藥廠／CRO 官網",
+   "source": "AstraZeneca",
+   "firstSeen": "2026-12-16",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
   "wd-sanofi:/job/Petaling-Jaya/Customer-Contact-Management-Senior-Analyst_R2870425": {
    "src": "wd-sanofi",
    "ext": "/job/Petaling-Jaya/Customer-Contact-Management-Senior-Analyst_R2870425",
@@ -8973,6 +8923,58 @@
    "source": "Sanofi",
    "firstSeen": "2026-12-08",
    "initial": true,
+   "lastSeen": "2026-12-16"
+  },
+  "wd-sanofi:/job/Clinical-Research-Associate_R2883098": {
+   "src": "wd-sanofi",
+   "ext": "/job/Clinical-Research-Associate_R2883098",
+   "title": "Clinical Research Associate",
+   "company": "Sanofi",
+   "location": "成都市",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Clinical-Research-Associate_R2883098",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "entry",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "taiwan",
+   "id": "wd-sanofi:/job/Clinical-Research-Associate_R2883098",
+   "group": "藥廠／CRO 官網",
+   "source": "Sanofi",
+   "firstSeen": "2026-12-16",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "wd-sanofi:/job/Atlanta-GA/Rheumatology-MSL-Southeast_R2879466": {
+   "src": "wd-sanofi",
+   "ext": "/job/Atlanta-GA/Rheumatology-MSL-Southeast_R2879466",
+   "title": "Rheumatology MSL Southeast",
+   "company": "Sanofi",
+   "location": "5 个地点",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Atlanta-GA/Rheumatology-MSL-Southeast_R2879466",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-sanofi:/job/Atlanta-GA/Rheumatology-MSL-Southeast_R2879466",
+   "group": "藥廠／CRO 官網",
+   "source": "Sanofi",
+   "firstSeen": "2026-12-16",
+   "initial": false,
    "lastSeen": "2026-12-16"
   },
   "wd-sanofi:/job/Bogota/Senior-Finance-Analyst_R2882661": {
@@ -14481,7 +14483,7 @@
    "location": "Remote, Australia",
    "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6219138004",
    "salary": "",
-   "posted": "2026-12-14",
+   "posted": "2026-12-16",
    "snippet": "",
    "cats": [
     "clinical",
@@ -14605,58 +14607,6 @@
    "initial": true,
    "lastSeen": "2026-12-16"
   },
-  "gh-precisionmedicinegroup:6202620004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6202620004",
-   "title": "Regulatory Manager / Senior Regulatory Manager",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Slovakia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202620004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202620004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-16"
-  },
-  "gh-precisionmedicinegroup:6202609004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6202609004",
-   "title": "Regulatory Manager / Senior Regulatory Manager",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Serbia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202609004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202609004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-16"
-  },
   "gh-precisionmedicinegroup:6202543004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6202543004",
@@ -14683,13 +14633,13 @@
    "initial": true,
    "lastSeen": "2026-12-16"
   },
-  "gh-precisionmedicinegroup:6202606004": {
+  "gh-precisionmedicinegroup:6202615004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202606004",
+   "ext": "6202615004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202606004",
+   "location": "Remote, Hungary",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202615004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14701,8 +14651,34 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202606004",
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6202615004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-16"
+  },
+  "gh-precisionmedicinegroup:6202620004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6202620004",
+   "title": "Regulatory Manager / Senior Regulatory Manager",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Slovakia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202620004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6202620004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14735,13 +14711,39 @@
    "initial": true,
    "lastSeen": "2026-12-16"
   },
-  "gh-precisionmedicinegroup:6202615004": {
+  "gh-precisionmedicinegroup:6202606004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202615004",
+   "ext": "6202606004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hungary",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202615004",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202606004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6202606004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-16"
+  },
+  "gh-precisionmedicinegroup:6202609004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6202609004",
+   "title": "Regulatory Manager / Senior Regulatory Manager",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Serbia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202609004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14754,7 +14756,7 @@
    "flow": false,
    "remote": true,
    "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202615004",
+   "id": "gh-precisionmedicinegroup:6202609004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14919,58 +14921,6 @@
    "initial": true,
    "lastSeen": "2026-12-16"
   },
-  "gh-precisionmedicinegroup:6202570004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6202570004",
-   "title": "Senior Clinical Research Associate",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202570004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202570004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-16"
-  },
-  "gh-precisionmedicinegroup:6202584004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6202584004",
-   "title": "Senior Clinical Research Associate",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202584004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202584004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-16"
-  },
   "gh-precisionmedicinegroup:6202590004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6202590004",
@@ -15023,13 +14973,13 @@
    "initial": true,
    "lastSeen": "2026-12-16"
   },
-  "gh-precisionmedicinegroup:6253912004": {
+  "gh-precisionmedicinegroup:6202584004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6253912004",
+   "ext": "6202584004",
    "title": "Senior Clinical Research Associate",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hong Kong",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6253912004",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202584004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -15042,7 +14992,33 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6253912004",
+   "id": "gh-precisionmedicinegroup:6202584004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-16"
+  },
+  "gh-precisionmedicinegroup:6202570004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6202570004",
+   "title": "Senior Clinical Research Associate",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202570004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6202570004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -15073,6 +15049,58 @@
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
    "initial": true,
+   "lastSeen": "2026-12-16"
+  },
+  "gh-precisionmedicinegroup:6253912004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6253912004",
+   "title": "Senior Clinical Research Associate",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Hong Kong",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6253912004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6253912004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-16"
+  },
+  "gh-precisionmedicinegroup:6235920004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6235920004",
+   "title": "Senior Clinical Research Associate",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6235920004",
+   "salary": "",
+   "posted": "2026-12-16",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6235920004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-16",
+   "initial": false,
    "lastSeen": "2026-12-16"
   },
   "gh-precisionmedicinegroup:5984091004": {
@@ -15179,13 +15207,13 @@
    "initial": true,
    "lastSeen": "2026-12-16"
   },
-  "gh-precisionmedicinegroup:6211882004": {
+  "gh-precisionmedicinegroup:6211899004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6211882004",
+   "ext": "6211899004",
    "title": "Senior Medical Writer/Principal Medical Writer",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Slovakia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211882004",
+   "location": "Remote, Hungary",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211899004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -15198,33 +15226,7 @@
    "flow": false,
    "remote": true,
    "region": "remote",
-   "id": "gh-precisionmedicinegroup:6211882004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-10",
-   "initial": false,
-   "lastSeen": "2026-12-16"
-  },
-  "gh-precisionmedicinegroup:6211888004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6211888004",
-   "title": "Senior Medical Writer/Principal Medical Writer",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Serbia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211888004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "writing"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6211888004",
+   "id": "gh-precisionmedicinegroup:6211899004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -15257,13 +15259,13 @@
    "initial": false,
    "lastSeen": "2026-12-16"
   },
-  "gh-precisionmedicinegroup:6211899004": {
+  "gh-precisionmedicinegroup:6211888004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6211899004",
+   "ext": "6211888004",
    "title": "Senior Medical Writer/Principal Medical Writer",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hungary",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211899004",
+   "location": "Remote, Serbia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211888004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -15276,7 +15278,59 @@
    "flow": false,
    "remote": true,
    "region": "remote",
-   "id": "gh-precisionmedicinegroup:6211899004",
+   "id": "gh-precisionmedicinegroup:6211888004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-10",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "gh-precisionmedicinegroup:6211882004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6211882004",
+   "title": "Senior Medical Writer/Principal Medical Writer",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Slovakia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211882004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "writing"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6211882004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-10",
+   "initial": false,
+   "lastSeen": "2026-12-16"
+  },
+  "gh-precisionmedicinegroup:6211877004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6211877004",
+   "title": "Senior Medical Writer/Principal Medical Writer",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211877004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "writing"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6211877004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -15329,32 +15383,6 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-precisionmedicinegroup:6128136004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-10",
-   "initial": false,
-   "lastSeen": "2026-12-16"
-  },
-  "gh-precisionmedicinegroup:6211877004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6211877004",
-   "title": "Senior Medical Writer/Principal Medical Writer",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211877004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "writing"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6211877004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -16381,9 +16409,9 @@
    "group": "台灣就業通",
    "name": "台灣就業通（勞動部開放資料）",
    "ok": true,
-   "raw": 1956,
+   "raw": 1960,
    "kept": 1,
-   "lastOk": "2026-12-16T14:58",
+   "lastOk": "2026-12-16T18:00",
    "error": ""
   },
   "yourator": {
@@ -16392,7 +16420,7 @@
    "ok": true,
    "raw": 379,
    "kept": 36,
-   "lastOk": "2026-12-16T14:59",
+   "lastOk": "2026-12-16T18:01",
    "error": ""
   },
   "cde": {
@@ -16401,62 +16429,62 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:01",
    "error": ""
   },
   "wd-iqvia": {
    "group": "藥廠／CRO 官網",
    "name": "IQVIA",
    "ok": true,
-   "raw": 53,
+   "raw": 56,
    "kept": 30,
-   "lastOk": "2026-12-16T08:01",
+   "lastOk": "2026-12-16T18:03",
    "error": ""
   },
   "wd-parexel": {
    "group": "藥廠／CRO 官網",
    "name": "Parexel",
-   "ok": true,
+   "ok": false,
    "raw": 33,
    "kept": 30,
    "lastOk": "2026-12-16T08:01",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-fortrea": {
    "group": "藥廠／CRO 官網",
    "name": "Fortrea",
-   "ok": true,
+   "ok": false,
    "raw": 29,
    "kept": 24,
    "lastOk": "2026-12-16T08:01",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-syneoshealth": {
    "group": "藥廠／CRO 官網",
    "name": "Syneos Health",
    "ok": true,
-   "raw": 30,
-   "kept": 18,
-   "lastOk": "2026-12-16T08:02",
+   "raw": 29,
+   "kept": 17,
+   "lastOk": "2026-12-16T18:07",
    "error": ""
   },
   "wd-icon": {
    "group": "藥廠／CRO 官網",
    "name": "ICON",
-   "ok": true,
+   "ok": false,
    "raw": 49,
    "kept": 34,
    "lastOk": "2026-12-16T08:02",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-thermofisher": {
    "group": "儀器／試劑公司官網",
    "name": "Thermo Fisher／PPD",
-   "ok": true,
+   "ok": false,
    "raw": 92,
    "kept": 21,
    "lastOk": "2026-12-16T08:02",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-pfizer": {
    "group": "藥廠／CRO 官網",
@@ -16464,26 +16492,26 @@
    "ok": true,
    "raw": 36,
    "kept": 11,
-   "lastOk": "2026-12-16T08:02",
+   "lastOk": "2026-12-16T18:10",
    "error": ""
   },
   "wd-msd": {
    "group": "藥廠／CRO 官網",
    "name": "MSD",
-   "ok": true,
+   "ok": false,
    "raw": 41,
    "kept": 6,
    "lastOk": "2026-12-16T08:02",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-jj": {
    "group": "藥廠／CRO 官網",
    "name": "Johnson & Johnson",
-   "ok": true,
+   "ok": false,
    "raw": 53,
    "kept": 23,
    "lastOk": "2026-12-16T08:03",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-amgen": {
    "group": "藥廠／CRO 官網",
@@ -16491,25 +16519,25 @@
    "ok": true,
    "raw": 56,
    "kept": 25,
-   "lastOk": "2026-12-16T08:03",
+   "lastOk": "2026-12-16T18:14",
    "error": ""
   },
   "wd-gsk": {
    "group": "藥廠／CRO 官網",
    "name": "GSK",
    "ok": true,
-   "raw": 56,
-   "kept": 13,
-   "lastOk": "2026-12-16T08:03",
+   "raw": 55,
+   "kept": 12,
+   "lastOk": "2026-12-16T18:15",
    "error": ""
   },
   "wd-beigene": {
    "group": "藥廠／CRO 官網",
    "name": "BeiGene／BeOne",
    "ok": true,
-   "raw": 32,
-   "kept": 18,
-   "lastOk": "2026-12-16T08:03",
+   "raw": 33,
+   "kept": 17,
+   "lastOk": "2026-12-16T18:17",
    "error": ""
   },
   "wd-bristolmyerssquibb": {
@@ -16518,16 +16546,16 @@
    "ok": true,
    "raw": 22,
    "kept": 9,
-   "lastOk": "2026-12-16T08:04",
+   "lastOk": "2026-12-16T18:17",
    "error": ""
   },
   "wd-novartis": {
    "group": "藥廠／CRO 官網",
    "name": "Novartis",
    "ok": true,
-   "raw": 39,
+   "raw": 40,
    "kept": 14,
-   "lastOk": "2026-12-16T08:04",
+   "lastOk": "2026-12-16T18:18",
    "error": ""
   },
   "wd-astrazeneca": {
@@ -16535,8 +16563,8 @@
    "name": "AstraZeneca",
    "ok": true,
    "raw": 47,
-   "kept": 15,
-   "lastOk": "2026-12-16T08:04",
+   "kept": 16,
+   "lastOk": "2026-12-16T18:18",
    "error": ""
   },
   "wd-sanofi": {
@@ -16544,8 +16572,8 @@
    "name": "Sanofi",
    "ok": true,
    "raw": 49,
-   "kept": 19,
-   "lastOk": "2026-12-16T08:04",
+   "kept": 21,
+   "lastOk": "2026-12-16T18:18",
    "error": ""
   },
   "wd-gilead": {
@@ -16554,7 +16582,7 @@
    "ok": true,
    "raw": 22,
    "kept": 7,
-   "lastOk": "2026-12-16T08:04",
+   "lastOk": "2026-12-16T18:19",
    "error": ""
   },
   "wd-roche": {
@@ -16563,7 +16591,7 @@
    "ok": true,
    "raw": 50,
    "kept": 8,
-   "lastOk": "2026-12-16T08:05",
+   "lastOk": "2026-12-16T18:19",
    "error": ""
   },
   "wd-illumina": {
@@ -16572,7 +16600,7 @@
    "ok": true,
    "raw": 40,
    "kept": 9,
-   "lastOk": "2026-12-16T08:05",
+   "lastOk": "2026-12-16T18:19",
    "error": ""
   },
   "wd-medtronic": {
@@ -16581,7 +16609,7 @@
    "ok": true,
    "raw": 28,
    "kept": 1,
-   "lastOk": "2026-12-16T08:05",
+   "lastOk": "2026-12-16T18:20",
    "error": ""
   },
   "gh-natera": {
@@ -16590,7 +16618,7 @@
    "ok": true,
    "raw": 200,
    "kept": 46,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -16599,7 +16627,7 @@
    "ok": true,
    "raw": 14,
    "kept": 5,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -16608,7 +16636,7 @@
    "ok": true,
    "raw": 27,
    "kept": 11,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-komodohealth": {
@@ -16617,7 +16645,7 @@
    "ok": true,
    "raw": 17,
    "kept": 1,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-abcellera": {
@@ -16626,16 +16654,16 @@
    "ok": true,
    "raw": 35,
    "kept": 15,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
    "group": "歐美生技官網",
    "name": "Precision for Medicine（CRO）",
    "ok": true,
-   "raw": 138,
-   "kept": 85,
-   "lastOk": "2026-12-16T15:00",
+   "raw": 139,
+   "kept": 86,
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-healthverity": {
@@ -16644,7 +16672,7 @@
    "ok": true,
    "raw": 13,
    "kept": 2,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-truveta": {
@@ -16653,7 +16681,7 @@
    "ok": true,
    "raw": 33,
    "kept": 7,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-pathai": {
@@ -16662,7 +16690,7 @@
    "ok": true,
    "raw": 19,
    "kept": 6,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-freenome": {
@@ -16671,7 +16699,7 @@
    "ok": true,
    "raw": 25,
    "kept": 6,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
@@ -16680,17 +16708,17 @@
    "ok": true,
    "raw": 25,
    "kept": 6,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "wd-bdx": {
    "group": "儀器／試劑公司官網",
    "name": "BD",
-   "ok": true,
+   "ok": false,
    "raw": 28,
    "kept": 4,
    "lastOk": "2026-12-16T08:05",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-danaher": {
    "group": "儀器／試劑公司官網",
@@ -16698,7 +16726,7 @@
    "ok": true,
    "raw": 63,
    "kept": 10,
-   "lastOk": "2026-12-16T08:05",
+   "lastOk": "2026-12-16T18:22",
    "error": ""
   },
   "wd-agilent": {
@@ -16707,7 +16735,7 @@
    "ok": true,
    "raw": 55,
    "kept": 14,
-   "lastOk": "2026-12-16T08:05",
+   "lastOk": "2026-12-16T18:23",
    "error": ""
   },
   "wd-biotechne": {
@@ -16716,16 +16744,16 @@
    "ok": true,
    "raw": 27,
    "kept": 6,
-   "lastOk": "2026-12-16T08:06",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "wd-abbott": {
    "group": "儀器／試劑公司官網",
    "name": "Abbott",
    "ok": true,
-   "raw": 72,
+   "raw": 71,
    "kept": 21,
-   "lastOk": "2026-12-16T08:06",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   },
   "gh-parsebiosciences": {
@@ -16734,7 +16762,7 @@
    "ok": true,
    "raw": 11,
    "kept": 2,
-   "lastOk": "2026-12-16T15:00",
+   "lastOk": "2026-12-16T18:24",
    "error": ""
   }
  }
