@@ -2878,7 +2878,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Taipei/QPPV-Professsional_266416": {
    "src": "wd-fortrea",
@@ -2905,7 +2905,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Seoul/Executive-Director--Business-Development_264723-1": {
    "src": "wd-fortrea",
@@ -2932,7 +2932,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Taipei/Clinical-Research-Associate-II_267048": {
    "src": "wd-fortrea",
@@ -2959,7 +2959,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Taipei/Clinical-Research-Associate--Taipei-_252020": {
    "src": "wd-fortrea",
@@ -2986,7 +2986,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Taipei/Site-Navigator-I--SSU---IHCRA-_261006": {
    "src": "wd-fortrea",
@@ -3013,7 +3013,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Taipei/Site-Navigator-II--SSU---IHCRA-_261005": {
    "src": "wd-fortrea",
@@ -3040,7 +3040,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/FSP-Sr-CRA----Ophthalmology---Remote-US_266283": {
    "src": "wd-fortrea",
@@ -3067,7 +3067,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Durham/Sr-Medical-Director--Rheumatology---US-Remote_262461": {
    "src": "wd-fortrea",
@@ -3094,18 +3094,18 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Durham/Senior-Clinical-Project-Manager--Phase-I--Remote--US-or-Canada_267410-1": {
    "src": "wd-fortrea",
    "ext": "/job/Durham/Senior-Clinical-Project-Manager--Phase-I--Remote--US-or-Canada_267410-1",
    "title": "Senior Clinical Project Manager, Phase I- Remote, US or Canada",
    "company": "Fortrea",
-   "location": "3 個地點",
+   "location": "Durham / Remote Canada / Remote United States（Remote）",
    "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/Senior-Clinical-Project-Manager--Phase-I--Remote--US-or-Canada_267410-1",
    "salary": "",
-   "posted": "",
-   "snippet": "",
+   "posted": "2026-12-15",
+   "snippet": "Our Phase I team is seeking a Sr. Clinical Project Manager to join our growing team. This role requires 4-5 + years of global project management experience , with mandatory experience in phase I . Candidates must be base…",
    "cats": [
     "clinical",
     "product"
@@ -3115,13 +3115,14 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "remote",
+   "region": "overseas",
+   "detail": true,
    "id": "wd-fortrea:/job/Durham/Senior-Clinical-Project-Manager--Phase-I--Remote--US-or-Canada_267410-1",
    "group": "藥廠／CRO 官網",
    "source": "Fortrea",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/FSP-CRA-2---Sr-CRA----Oncology---Multi-Specialty-TAs---Remote-US_266680": {
    "src": "wd-fortrea",
@@ -3148,7 +3149,34 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-fortrea:/job/Durham/QA-Compliance-Lead-Auditor--GCP-Auditor--REMOTE_261425": {
+   "src": "wd-fortrea",
+   "ext": "/job/Durham/QA-Compliance-Lead-Auditor--GCP-Auditor--REMOTE_261425",
+   "title": "QA Compliance Lead Auditor (GCP) North Carolina area Remote Based",
+   "company": "Fortrea",
+   "location": "Durham / Remote North Carolina（Remote）",
+   "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/QA-Compliance-Lead-Auditor--GCP-Auditor--REMOTE_261425",
+   "salary": "",
+   "posted": "2026-12-16",
+   "snippet": "The QA Compliance Lead Auditor is a senior‑level role that is US remote based with preference for candidates near Durham, NC location . This position is within Fortrea’s Global Quality Assurance organization, responsible…",
+   "cats": [
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "detail": true,
+   "id": "wd-fortrea:/job/Durham/QA-Compliance-Lead-Auditor--GCP-Auditor--REMOTE_261425",
+   "group": "藥廠／CRO 官網",
+   "source": "Fortrea",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Durham/Senior-Medical-Director---Medical-Director--Psychiatry-or-Neurology---US-Remote-Based_267347": {
    "src": "wd-fortrea",
@@ -3175,7 +3203,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/FSP-CRA-2---Sr-CRA----Oncology---Northeast---West-Coast-US_266827": {
    "src": "wd-fortrea",
@@ -3202,7 +3230,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/CRA1--Monitoring-Excellence-Academy---CAR-T--Central-or-West-Coast_267409": {
    "src": "wd-fortrea",
@@ -3228,7 +3256,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/Sr-Clinical-Research-Associate---Oncology-or-CAR-T_266836": {
    "src": "wd-fortrea",
@@ -3255,7 +3283,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-New-York/FSP---Sr-CRAs---CRA-1-2---Ophthalmology_264786": {
    "src": "wd-fortrea",
@@ -3282,7 +3310,33 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-fortrea:/job/Maidenhead/Senior-Principal-Biostatistician---HEOR-Consulting-Team_267543": {
+   "src": "wd-fortrea",
+   "ext": "/job/Maidenhead/Senior-Principal-Biostatistician---HEOR-Consulting-Team_267543",
+   "title": "Senior Principal Biostatistician - HEOR Consulting Team",
+   "company": "Fortrea",
+   "location": "16 個地點",
+   "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Maidenhead/Senior-Principal-Biostatistician---HEOR-Consulting-Team_267543",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-fortrea:/job/Maidenhead/Senior-Principal-Biostatistician---HEOR-Consulting-Team_267543",
+   "group": "藥廠／CRO 官網",
+   "source": "Fortrea",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/Sr-CRA-II----General-Medicine---East-Coast-or-Mid-West_265238": {
    "src": "wd-fortrea",
@@ -3309,7 +3363,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/CRA-II---Sr-CRA---General-Medicine_267002": {
    "src": "wd-fortrea",
@@ -3335,7 +3389,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-12",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/CRA-II---Sr-CRA---Ophthalmology_267001": {
    "src": "wd-fortrea",
@@ -3361,7 +3415,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-12",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Remote-United-States/Experienced-CRA-2_264877": {
    "src": "wd-fortrea",
@@ -3387,7 +3441,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-13",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Warsaw/Statistical-Programming-Opportunities---SP-II---Senior---Principal_267136": {
    "src": "wd-fortrea",
@@ -3413,7 +3467,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-13",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-fortrea:/job/Durham/Clinical-Research-Associate-II--Phase-I_265546": {
    "src": "wd-fortrea",
@@ -3439,59 +3493,7 @@
    "source": "Fortrea",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-fortrea:/job/Durham/Sr-Clinical-Research-Associate-II--Phase-I_265547": {
-   "src": "wd-fortrea",
-   "ext": "/job/Durham/Sr-Clinical-Research-Associate-II--Phase-I_265547",
-   "title": "Sr Clinical Research Associate, Phase I - MIdwest",
-   "company": "Fortrea",
-   "location": "10 個地點",
-   "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/Sr-Clinical-Research-Associate-II--Phase-I_265547",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-fortrea:/job/Durham/Sr-Clinical-Research-Associate-II--Phase-I_265547",
-   "group": "藥廠／CRO 官網",
-   "source": "Fortrea",
-   "firstSeen": "2026-12-17",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-fortrea:/job/Maidenhead/Senior-Clinical-Data-Manager---FSO_265503": {
-   "src": "wd-fortrea",
-   "ext": "/job/Maidenhead/Senior-Clinical-Data-Manager---FSO_265503",
-   "title": "Senior Clinical Data Manager - FSO",
-   "company": "Fortrea",
-   "location": "12 個地點",
-   "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Maidenhead/Senior-Clinical-Data-Manager---FSO_265503",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-fortrea:/job/Maidenhead/Senior-Clinical-Data-Manager---FSO_265503",
-   "group": "藥廠／CRO 官網",
-   "source": "Fortrea",
-   "firstSeen": "2026-12-17",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/TWN-Taipei/Clinical-Trial-Manager_25106972": {
    "src": "wd-syneoshealth",
@@ -3518,7 +3520,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/TWN-Taipei-Hybrid/Country-Regulatory-Specialist_25114623": {
    "src": "wd-syneoshealth",
@@ -3545,7 +3547,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/Country-Regulatory-Specialist_25114615": {
    "src": "wd-syneoshealth",
@@ -3571,7 +3573,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/IND-Gurugram/Central-Monitor-II-Sr-Central-Monitor--Hyderabad---Gurugram--Office-based-_25107211": {
    "src": "wd-syneoshealth",
@@ -3598,7 +3600,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/MEX-Remote/Central-Monitor-II---Remote-Mexico_25115525-1": {
    "src": "wd-syneoshealth",
@@ -3624,7 +3626,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/NLD-Remote/Senior-Medical-Writer---Remote--FSP-Team_25115275": {
    "src": "wd-syneoshealth",
@@ -3651,33 +3653,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-syneoshealth:/job/BRA-Remote/Clinical-Operations-Specialist---Sponsor-dedicated---Brazil---Remote_25115465": {
-   "src": "wd-syneoshealth",
-   "ext": "/job/BRA-Remote/Clinical-Operations-Specialist---Sponsor-dedicated---Brazil---Remote_25115465",
-   "title": "Clinical Operations Specialist - Sponsor dedicated - Brazil - Remote",
-   "company": "Syneos Health",
-   "location": "BRA-Remote",
-   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/BRA-Remote/Clinical-Operations-Specialist---Sponsor-dedicated---Brazil---Remote_25115465",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "mid",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "wd-syneoshealth:/job/BRA-Remote/Clinical-Operations-Specialist---Sponsor-dedicated---Brazil---Remote_25115465",
-   "group": "藥廠／CRO 官網",
-   "source": "Syneos Health",
-   "firstSeen": "2026-12-11",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/CAN-Remote/Sponsor-Dedicated-Senior-Medical-Writer--Canada-Remote-Based_25114110": {
    "src": "wd-syneoshealth",
@@ -3703,7 +3679,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/USA-NC-Remote/Sr-Medical-Writer-Publications---Sponsor-Dedicated---Remote-Based_25103907": {
    "src": "wd-syneoshealth",
@@ -3730,7 +3706,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/CAN-Remote/Principal-Statistical-Programmer--FSP----Canada---Remote---Oncology--SAS--CDISC_25114633": {
    "src": "wd-syneoshealth",
@@ -3756,7 +3732,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/USA-NC-Remote/Study-Manager---Immunology_25108968": {
    "src": "wd-syneoshealth",
@@ -3783,7 +3759,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/USA-NC-Remote/Sr-Project-Manager--Real-World-Late-Phase--Remote-US-Based-_25115097": {
    "src": "wd-syneoshealth",
@@ -3810,7 +3786,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/USA-NC-Remote/Medical-Affairs-Project-Statistician--remote--anywhere-in-US-or-Canada-_25115382": {
    "src": "wd-syneoshealth",
@@ -3837,7 +3813,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/SRB-Belgrade-Hybrid/Senior-Clinical-Trial-Regulatory-Advisor_25113336": {
    "src": "wd-syneoshealth",
@@ -3864,7 +3840,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/CAN-Remote/Sponsor-Dedicated-Senior-Medical-Writer---Canada-Remote-Based_25114221": {
    "src": "wd-syneoshealth",
@@ -3891,7 +3867,7 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-syneoshealth:/job/USA-Remote/Sponsor-Dedicated-Senior-Medical-Writer--Regulatory-Submission-Documents---US-Remote-Based_25114220": {
    "src": "wd-syneoshealth",
@@ -3918,7 +3894,33 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-syneoshealth:/job/GBR-Remote/Medical-Writer-II-OR-Senior-Medical-Writer---Remote---EUROPE---FSP-Team_25114860": {
+   "src": "wd-syneoshealth",
+   "ext": "/job/GBR-Remote/Medical-Writer-II-OR-Senior-Medical-Writer---Remote---EUROPE---FSP-Team_25114860",
+   "title": "Medical Writer II OR Senior Medical Writer - Remote - EUROPE - FSP Team",
+   "company": "Syneos Health",
+   "location": "GBR-Remote",
+   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/GBR-Remote/Medical-Writer-II-OR-Senior-Medical-Writer---Remote---EUROPE---FSP-Team_25114860",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "writing"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "wd-syneoshealth:/job/GBR-Remote/Medical-Writer-II-OR-Senior-Medical-Writer---Remote---EUROPE---FSP-Team_25114860",
+   "group": "藥廠／CRO 官網",
+   "source": "Syneos Health",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-icon:/job/Taiwan-Taipei/Statistical-Programmer--All-levels-_JR134672": {
    "src": "wd-icon",
@@ -4910,16 +4912,43 @@
    "initial": false,
    "lastSeen": "2026-12-17"
   },
+  "wd-thermofisher:/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1": {
+   "src": "wd-thermofisher",
+   "ext": "/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1",
+   "title": "Biotech Portfolio Lead (BPL) Director – Client Relationship Management",
+   "company": "Thermo Fisher／PPD",
+   "location": "Seoul, Korea, Republic of / Taipei, Taiwan / Melbourne, Australia / Singapore, Singapore（Fully Remote）",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1",
+   "salary": "",
+   "posted": "2026-12-02",
+   "snippet": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office Job Description As part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our coll…",
+   "cats": [
+    "product"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "taipei",
+   "detail": true,
+   "id": "wd-thermofisher:/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1",
+   "group": "儀器／試劑公司官網",
+   "source": "Thermo Fisher／PPD",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
   "wd-thermofisher:/job/Remote-China/Application-Engineer-Specialist_R-01377173-1": {
    "src": "wd-thermofisher",
    "ext": "/job/Remote-China/Application-Engineer-Specialist_R-01377173-1",
    "title": "Application Engineer Specialist",
    "company": "Thermo Fisher／PPD",
-   "location": "2 個地點",
+   "location": "Remote, China / Remote, Taiwan（Fully Remote）",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-China/Application-Engineer-Specialist_R-01377173-1",
    "salary": "",
-   "posted": "",
-   "snippet": "",
+   "posted": "2026-12-16",
+   "snippet": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office Job Description As part of the Thermo Fisher Scientific team, you'll discover meaningful work that makes a positive impact on a global scale. Join our coll…",
    "cats": [
     "application"
    ],
@@ -4927,14 +4956,15 @@
    "level": "mid",
    "phd": false,
    "flow": false,
-   "remote": false,
-   "region": "overseas",
+   "remote": true,
+   "region": "taiwan",
+   "detail": true,
    "id": "wd-thermofisher:/job/Remote-China/Application-Engineer-Specialist_R-01377173-1",
    "group": "儀器／試劑公司官網",
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Remote-Taiwan/Clinical-Trial-Manager--Senior-Principal----Internal-Medicine_R-01375138": {
    "src": "wd-thermofisher",
@@ -4961,7 +4991,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Remote-Taiwan/Clinical-Trial-Coordinator--CTC-_R-01371670": {
    "src": "wd-thermofisher",
@@ -4988,7 +5018,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Taipei-Taiwan/Strategic-Partnership-and-Business-Development-Manager_R-01364842": {
    "src": "wd-thermofisher",
@@ -5015,7 +5045,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Giheung-Korea-Republic-of/GTS-F-APAC-Technical-Support-Specialist_R-01374759": {
    "src": "wd-thermofisher",
@@ -5042,7 +5072,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-15",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Taipei-Taiwan/IT-systems-administrator_R-01368466": {
    "src": "wd-thermofisher",
@@ -5069,34 +5099,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-thermofisher:/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1": {
-   "src": "wd-thermofisher",
-   "ext": "/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1",
-   "title": "Biotech Portfolio Lead (BPL) Director – Client Relationship Management",
-   "company": "Thermo Fisher／PPD",
-   "location": "Seoul, Korea, Republic of / Taipei, Taiwan / Melbourne, Australia / Singapore, Singapore（Fully Remote）",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1",
-   "salary": "",
-   "posted": "2026-12-02",
-   "snippet": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office Job Description As part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our coll…",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "taipei",
-   "detail": true,
-   "id": "wd-thermofisher:/job/Seoul-Korea-Republic-of/BPL-Director_R-01373185-1",
-   "group": "儀器／試劑公司官網",
-   "source": "Thermo Fisher／PPD",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Taipei-City-Taiwan/Data-Scientist_R-01374765": {
    "src": "wd-thermofisher",
@@ -5123,7 +5126,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Remote-Taiwan/FSP-Clinical-Trial-Manager---Oncology--Taiwan-_R-01376726": {
    "src": "wd-thermofisher",
@@ -5150,7 +5153,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Remote-Taiwan/Field-Bioinformatics-Scientist_R-01375058": {
    "src": "wd-thermofisher",
@@ -5177,7 +5180,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Mumbai-India/Sr-Manager--Strategy-and-Business-Development--APMEA_R-01374941": {
    "src": "wd-thermofisher",
@@ -5203,7 +5206,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Taipei-Taiwan/FSP-Clinical-Research-Associate--Level-II-_R-01374650": {
    "src": "wd-thermofisher",
@@ -5230,7 +5233,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Taipei-Taiwan/CRA_R-01374945": {
    "src": "wd-thermofisher",
@@ -5257,7 +5260,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Taipei-Taiwan/Field-Applications-Scientist_R-01373602": {
    "src": "wd-thermofisher",
@@ -5284,15 +5287,119 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
-  "wd-thermofisher:/job/Brno-Czechia/Applications-Scientist---Cryo-TEM-Development_R-01377821": {
+  "wd-thermofisher:/job/Madison-Wisconsin-USA/Software-Quality-Assurance-Engineer-III_R-01374920": {
    "src": "wd-thermofisher",
-   "ext": "/job/Brno-Czechia/Applications-Scientist---Cryo-TEM-Development_R-01377821",
-   "title": "Applications Scientist – Cryo-TEM Development",
+   "ext": "/job/Madison-Wisconsin-USA/Software-Quality-Assurance-Engineer-III_R-01374920",
+   "title": "Software Quality Assurance Engineer III",
    "company": "Thermo Fisher／PPD",
-   "location": "Brno, Czechia",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Applications-Scientist---Cryo-TEM-Development_R-01377821",
+   "location": "Madison, Wisconsin, USA",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madison-Wisconsin-USA/Software-Quality-Assurance-Engineer-III_R-01374920",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-thermofisher:/job/Madison-Wisconsin-USA/Software-Quality-Assurance-Engineer-III_R-01374920",
+   "group": "儀器／試劑公司官網",
+   "source": "Thermo Fisher／PPD",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-thermofisher:/job/Athlone-Ireland/Project-Manager-II---Labs_R-01379860": {
+   "src": "wd-thermofisher",
+   "ext": "/job/Athlone-Ireland/Project-Manager-II---Labs_R-01379860",
+   "title": "Project Manager II - Labs",
+   "company": "Thermo Fisher／PPD",
+   "location": "Athlone, Ireland",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Project-Manager-II---Labs_R-01379860",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "product"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-thermofisher:/job/Athlone-Ireland/Project-Manager-II---Labs_R-01379860",
+   "group": "儀器／試劑公司官網",
+   "source": "Thermo Fisher／PPD",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-thermofisher:/job/Remote-India/Sr-Application-Manager_R-01338608": {
+   "src": "wd-thermofisher",
+   "ext": "/job/Remote-India/Sr-Application-Manager_R-01338608",
+   "title": "Sr. Application Manager",
+   "company": "Thermo Fisher／PPD",
+   "location": "2 個地點",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-India/Sr-Application-Manager_R-01338608",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "application"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-thermofisher:/job/Remote-India/Sr-Application-Manager_R-01338608",
+   "group": "儀器／試劑公司官網",
+   "source": "Thermo Fisher／PPD",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-thermofisher:/job/Remote-Chile/Sr-CRA--Level-I----FSP_R-01372767": {
+   "src": "wd-thermofisher",
+   "ext": "/job/Remote-Chile/Sr-CRA--Level-I----FSP_R-01372767",
+   "title": "Sr CRA (Level I) - FSP",
+   "company": "Thermo Fisher／PPD",
+   "location": "Remote, Chile",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Chile/Sr-CRA--Level-I----FSP_R-01372767",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "wd-thermofisher:/job/Remote-Chile/Sr-CRA--Level-I----FSP_R-01372767",
+   "group": "儀器／試劑公司官網",
+   "source": "Thermo Fisher／PPD",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-thermofisher:/job/Remote-Italy/On-Site-Field-Application-Specialist-North-West_R-01374962": {
+   "src": "wd-thermofisher",
+   "ext": "/job/Remote-Italy/On-Site-Field-Application-Specialist-North-West_R-01374962",
+   "title": "On Site Field Application Specialist North-West",
+   "company": "Thermo Fisher／PPD",
+   "location": "Remote, Italy",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Italy/On-Site-Field-Application-Specialist-North-West_R-01374962",
    "salary": "",
    "posted": "",
    "snippet": "",
@@ -5303,118 +5410,14 @@
    "level": "mid",
    "phd": false,
    "flow": false,
-   "remote": false,
+   "remote": true,
    "region": "overseas",
-   "id": "wd-thermofisher:/job/Brno-Czechia/Applications-Scientist---Cryo-TEM-Development_R-01377821",
+   "id": "wd-thermofisher:/job/Remote-Italy/On-Site-Field-Application-Specialist-North-West_R-01374962",
    "group": "儀器／試劑公司官網",
    "source": "Thermo Fisher／PPD",
-   "firstSeen": "2026-12-16",
+   "firstSeen": "2026-12-18",
    "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-thermofisher:/job/Middleton-Wisconsin-USA/Senior-Study-Lead--Quality-Investigator_R-01376217": {
-   "src": "wd-thermofisher",
-   "ext": "/job/Middleton-Wisconsin-USA/Senior-Study-Lead--Quality-Investigator_R-01376217",
-   "title": "Senior Study Lead, Biopharmaceuticals (GMP)",
-   "company": "Thermo Fisher／PPD",
-   "location": "Middleton, Wisconsin, USA",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Middleton-Wisconsin-USA/Senior-Study-Lead--Quality-Investigator_R-01376217",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-thermofisher:/job/Middleton-Wisconsin-USA/Senior-Study-Lead--Quality-Investigator_R-01376217",
-   "group": "儀器／試劑公司官網",
-   "source": "Thermo Fisher／PPD",
-   "firstSeen": "2026-12-15",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-thermofisher:/job/Sofia-Bulgaria/Sr-CRA--Level-I-_R-01376773": {
-   "src": "wd-thermofisher",
-   "ext": "/job/Sofia-Bulgaria/Sr-CRA--Level-I-_R-01376773",
-   "title": "Sr CRA (Level I)",
-   "company": "Thermo Fisher／PPD",
-   "location": "Sofia, Bulgaria",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Sofia-Bulgaria/Sr-CRA--Level-I-_R-01376773",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-thermofisher:/job/Sofia-Bulgaria/Sr-CRA--Level-I-_R-01376773",
-   "group": "儀器／試劑公司官網",
-   "source": "Thermo Fisher／PPD",
-   "firstSeen": "2026-12-17",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-thermofisher:/job/Prague-Czechia/Sn-Clinical-Research-Nurse_R-01374370": {
-   "src": "wd-thermofisher",
-   "ext": "/job/Prague-Czechia/Sn-Clinical-Research-Nurse_R-01374370",
-   "title": "Sn Clinical Research Nurse",
-   "company": "Thermo Fisher／PPD",
-   "location": "Prague, Czechia",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Prague-Czechia/Sn-Clinical-Research-Nurse_R-01374370",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "mid",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-thermofisher:/job/Prague-Czechia/Sn-Clinical-Research-Nurse_R-01374370",
-   "group": "儀器／試劑公司官網",
-   "source": "Thermo Fisher／PPD",
-   "firstSeen": "2026-12-17",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-thermofisher:/job/Shanghai-China/Sr-Finance-Analyst_R-01379322": {
-   "src": "wd-thermofisher",
-   "ext": "/job/Shanghai-China/Sr-Finance-Analyst_R-01379322",
-   "title": "Sr. Finance Analyst",
-   "company": "Thermo Fisher／PPD",
-   "location": "Shanghai, China",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Shanghai-China/Sr-Finance-Analyst_R-01379322",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-thermofisher:/job/Shanghai-China/Sr-Finance-Analyst_R-01379322",
-   "group": "儀器／試劑公司官網",
-   "source": "Thermo Fisher／PPD",
-   "firstSeen": "2026-12-17",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-thermofisher:/job/Singapore-Singapore/Team-Leader--Clinical-Trial-Operations_R-01378278-1": {
    "src": "wd-thermofisher",
@@ -5440,7 +5443,7 @@
    "source": "Thermo Fisher／PPD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Taiwan---Taipei/Medical-Scientific-Liaison---Oncology_4956381": {
    "src": "wd-pfizer",
@@ -5467,7 +5470,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Taiwan---Taipei/Senior-Clinical-Research-Associate_4963018": {
    "src": "wd-pfizer",
@@ -5494,7 +5497,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Taiwan---Taipei/RIO-Execution-Hub--EH--Sr-Associate--Regulatory-_4968943": {
    "src": "wd-pfizer",
@@ -5521,7 +5524,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Poland---Warsaw/Director--Real-World-Evidence-Scientist---Epidemiologist-for-MED-Oncology_4968742-2": {
    "src": "wd-pfizer",
@@ -5548,7 +5551,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Singapore---Mapletree-Business-City/Medical-Manager-Oncology-Singapore---Philippines_4960625": {
    "src": "wd-pfizer",
@@ -5574,33 +5577,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-pfizer:/job/Germany---Remote/Clinical-Research-Manager--m-w-d-_4967925-1": {
-   "src": "wd-pfizer",
-   "ext": "/job/Germany---Remote/Clinical-Research-Manager--m-w-d-_4967925-1",
-   "title": "Clinical Research Associate (m/w/d)",
-   "company": "Pfizer",
-   "location": "Germany - Remote",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Germany---Remote/Clinical-Research-Manager--m-w-d-_4967925-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "entry",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "wd-pfizer:/job/Germany---Remote/Clinical-Research-Manager--m-w-d-_4967925-1",
-   "group": "藥廠／CRO 官網",
-   "source": "Pfizer",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Germany---Remote/Medical-Affairs-Scientist-Field--m-w-d--Oncology---Lungenkrebs_4968065-1": {
    "src": "wd-pfizer",
@@ -5626,7 +5603,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Germany---Remote/XMLNAME--Senior--Medical-Affairs-Scientist-Field-Oncology--m-w-d----Hmatologie-Sddeutschland_4969199-2": {
    "src": "wd-pfizer",
@@ -5652,7 +5629,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Germany---Remote/XMLNAME--Senior--Medical-Affairs-Scientist-Field-Oncology--m-w-d----Brustkrebs-West-Deutschland_4966175": {
    "src": "wd-pfizer",
@@ -5678,7 +5655,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/Germany---Remote/XMLNAME--Senior--Medical-Affairs-Scientist-Field-Oncology--m-w-d----Hmatologie---Nordwestdeutschland_4967662": {
    "src": "wd-pfizer",
@@ -5704,7 +5681,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-pfizer:/job/United-States---California---Remote/Oncology-Field-Medical--Director-Thoracic--non-MD-_4963434-1": {
    "src": "wd-pfizer",
@@ -5730,7 +5707,7 @@
    "source": "Pfizer",
    "firstSeen": "2026-12-15",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-msd:/job/SGP------Biomedical-Grove/Senior-Specialist--Data-Science--AI-ML-Spatial-Omics---Digital-Pathology---Quantitative-Biosciences_R430373": {
    "src": "wd-msd",
@@ -5756,7 +5733,7 @@
    "source": "MSD",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-msd:/job/SGP---Singapore---Singapore-Boulevard-Towers/Product-Manager--Vaccines---Pharma_R426585-1": {
    "src": "wd-msd",
@@ -5782,7 +5759,59 @@
    "source": "MSD",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-msd:/job/ARG---Buenos-Aires---Munro/Clinical-Research-Associate_R432416": {
+   "src": "wd-msd",
+   "ext": "/job/ARG---Buenos-Aires---Munro/Clinical-Research-Associate_R432416",
+   "title": "專員，臨床研究",
+   "company": "MSD",
+   "location": "ARG - Buenos Aires - Munro",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ARG---Buenos-Aires---Munro/Clinical-Research-Associate_R432416",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-msd:/job/ARG---Buenos-Aires---Munro/Clinical-Research-Associate_R432416",
+   "group": "藥廠／CRO 官網",
+   "source": "MSD",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-msd:/job/USA------Rahway/Associate-Director--Scientific-Competitive-Strategy--Hematology-Oncology_R431676-2": {
+   "src": "wd-msd",
+   "ext": "/job/USA------Rahway/Associate-Director--Scientific-Competitive-Strategy--Hematology-Oncology_R431676-2",
+   "title": "Associate Director, Scientific Competitive Strategy, Hematology/Oncology",
+   "company": "MSD",
+   "location": "2 個地點",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA------Rahway/Associate-Director--Scientific-Competitive-Strategy--Hematology-Oncology_R431676-2",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "product"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-msd:/job/USA------Rahway/Associate-Director--Scientific-Competitive-Strategy--Hematology-Oncology_R431676-2",
+   "group": "藥廠／CRO 官網",
+   "source": "MSD",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-msd:/job/USA------Rahway/Clinical-Research-Manager--CRM----Women-s-Cancer_R431310-1": {
    "src": "wd-msd",
@@ -5809,7 +5838,7 @@
    "source": "MSD",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-msd:/job/USA---------Upper-Gwynedd/Associate-Director--US-Oncology-Health-Care-Professional--HCP--Marketing-Strategy---Field-Execution--Breast-Cancer_R429527-1": {
    "src": "wd-msd",
@@ -5836,7 +5865,7 @@
    "source": "MSD",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-msd:/job/GBR---London---London-Moorgate-WeWork/Clinical-Research-Associate---Midlands-or-North-East-England_R429795-1": {
    "src": "wd-msd",
@@ -5862,7 +5891,7 @@
    "source": "MSD",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Chiyoda-Tokyo-Japan/APAC-Director-Strategic-Market-Access-Oncology_R-115168": {
    "src": "wd-jj",
@@ -5888,7 +5917,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Beijing-China/APAC-Director-Strategic-Market-Access-Oncology_R-115167-1": {
    "src": "wd-jj",
@@ -5914,7 +5943,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Seoul-Korea-Republic-of/APAC-Director-Strategic-Market-Access-Oncology_R-115169": {
    "src": "wd-jj",
@@ -5940,7 +5969,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/North-Ryde-New-South-Wales-Australia/APAC-Director-Strategic-Market-Access-Oncology_R-115166": {
    "src": "wd-jj",
@@ -5966,7 +5995,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Singapore-Singapore/Director--Market-Access-Oncology_R-114956": {
    "src": "wd-jj",
@@ -5993,7 +6022,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Taipei-City-Taiwan/Director--Market-Access-Oncology_R-114979": {
    "src": "wd-jj",
@@ -6020,7 +6049,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Taipei-City-Taiwan/Associate-Market-Access-Manager_R-113951": {
    "src": "wd-jj",
@@ -6047,7 +6076,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Taipei-City-Taiwan/Innovative-Medicine--Sr-Product-Manager-Lung-Cancer-Head---Neck_R-108286": {
    "src": "wd-jj",
@@ -6074,7 +6103,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Taipei-City-Taiwan/Associate-Market-Access-Manager_R-025672": {
    "src": "wd-jj",
@@ -6101,7 +6130,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Singapore-Singapore/Product-Specialist--Surgery_R-115733": {
    "src": "wd-jj",
@@ -6127,7 +6156,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-15",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Singapore-Singapore/Product-Specialist--Surgery_R-115719": {
    "src": "wd-jj",
@@ -6153,7 +6182,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-15",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Singapore-Singapore/Product-Specialist--Surgery_R-108977": {
    "src": "wd-jj",
@@ -6179,7 +6208,218 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/Raritan-New-Jersey-United-States-of-America/Senior-Clinical-Scientist---Neuroscience_R-116817-1": {
+   "src": "wd-jj",
+   "ext": "/job/Raritan-New-Jersey-United-States-of-America/Senior-Clinical-Scientist---Neuroscience_R-116817-1",
+   "title": "Senior Clinical Scientist - Neuroscience",
+   "company": "Johnson & Johnson",
+   "location": "Raritan, New Jersey, United States of America / Titusville, New Jersey, United States of America / Spring House, Pennsylvania, United States of America（混合工作）",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Senior-Clinical-Scientist---Neuroscience_R-116817-1",
+   "salary": "",
+   "posted": "2026-12-17",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less in…",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": true,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "detail": true,
+   "id": "wd-jj:/job/Raritan-New-Jersey-United-States-of-America/Senior-Clinical-Scientist---Neuroscience_R-116817-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/Bogot-Distrito-Capital-Colombia/IM-Transcend-Deployment-Lead-Analyst_R-109616": {
+   "src": "wd-jj",
+   "ext": "/job/Bogot-Distrito-Capital-Colombia/IM-Transcend-Deployment-Lead-Analyst_R-109616",
+   "title": "IM Transcend Deployment Lead Analyst",
+   "company": "Johnson & Johnson",
+   "location": "Bogotá, Distrito Capital, Colombia",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Bogot-Distrito-Capital-Colombia/IM-Transcend-Deployment-Lead-Analyst_R-109616",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-jj:/job/Bogot-Distrito-Capital-Colombia/IM-Transcend-Deployment-Lead-Analyst_R-109616",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/Minneapolis-Minnesota-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--UPPER-MIDWEST_R-113116-1": {
+   "src": "wd-jj",
+   "ext": "/job/Minneapolis-Minnesota-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--UPPER-MIDWEST_R-113116-1",
+   "title": "Senior Medical Science Liaison, Lymphoid & Myeloid Malignancies (LMM)-UPPER MIDWEST",
+   "company": "Johnson & Johnson",
+   "location": "Minneapolis, Minnesota, United States of America / Wisconsin (Any City) / North Dakota (Any City) / South Dakota (Any City) / Iowa (Any City)（外勤工作）",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Minneapolis-Minnesota-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--UPPER-MIDWEST_R-113116-1",
+   "salary": "",
+   "posted": "2026-12-17",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less in…",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": true,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "detail": true,
+   "id": "wd-jj:/job/Minneapolis-Minnesota-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--UPPER-MIDWEST_R-113116-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/Chicago-Illinois-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--MID-SOUTH_R-113119-1": {
+   "src": "wd-jj",
+   "ext": "/job/Chicago-Illinois-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--MID-SOUTH_R-113119-1",
+   "title": "Senior Medical Science Liaison, Lymphoid & Myeloid Malignancies (LMM)-MID-SOUTH",
+   "company": "Johnson & Johnson",
+   "location": "Chicago, Illinois, United States / Missouri (Any City) / Arkansas (Any City)（外勤工作）",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Chicago-Illinois-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--MID-SOUTH_R-113119-1",
+   "salary": "",
+   "posted": "2026-12-17",
+   "snippet": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less in…",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": true,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "detail": true,
+   "id": "wd-jj:/job/Chicago-Illinois-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--MID-SOUTH_R-113119-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/San-Francisco-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--WEST-COAST_R-113111-2": {
+   "src": "wd-jj",
+   "ext": "/job/San-Francisco-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--WEST-COAST_R-113111-2",
+   "title": "Senior Medical Science Liaison, Lymphoid & Myeloid Malignancies (LMM)-WEST COAST",
+   "company": "Johnson & Johnson",
+   "location": "4 個地點",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/San-Francisco-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--WEST-COAST_R-113111-2",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-jj:/job/San-Francisco-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--WEST-COAST_R-113111-2",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/San-Diego-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTHERN-CALIFORNIA-HAWAII_R-113115-1": {
+   "src": "wd-jj",
+   "ext": "/job/San-Diego-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTHERN-CALIFORNIA-HAWAII_R-113115-1",
+   "title": "Senior Medical Science Liaison, Lymphoid & Myeloid Malignancies (LMM)-SOUTHERN CALIFORNIA/HAWAII",
+   "company": "Johnson & Johnson",
+   "location": "3 個地點",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/San-Diego-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTHERN-CALIFORNIA-HAWAII_R-113115-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-jj:/job/San-Diego-California-United-States-of-America/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTHERN-CALIFORNIA-HAWAII_R-113115-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/Dallas-Texas-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTH-CENTRAL_R-113118-1": {
+   "src": "wd-jj",
+   "ext": "/job/Dallas-Texas-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTH-CENTRAL_R-113118-1",
+   "title": "Senior Medical Science Liaison, Lymphoid & Myeloid Malignancies (LMM)-SOUTH CENTRAL",
+   "company": "Johnson & Johnson",
+   "location": "3 個地點",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Dallas-Texas-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTH-CENTRAL_R-113118-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "medical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-jj:/job/Dallas-Texas-United-States/Senior-Medical-Science-Liaison--Lymphoid---Myeloid-Malignancies--LMM--SOUTH-CENTRAL_R-113118-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-jj:/job/Spring-House-Pennsylvania-United-States-of-America/Manager--Strategy---Operations_R-112874-1": {
+   "src": "wd-jj",
+   "ext": "/job/Spring-House-Pennsylvania-United-States-of-America/Manager--Strategy---Operations_R-112874-1",
+   "title": "Manager, Strategy & Operations",
+   "company": "Johnson & Johnson",
+   "location": "3 個地點",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Manager--Strategy---Operations_R-112874-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "product"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-jj:/job/Spring-House-Pennsylvania-United-States-of-America/Manager--Strategy---Operations_R-112874-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Johnson & Johnson",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Cambridge-Massachusetts-United-States-of-America/Principal-Scientist--Computational-Biology-Oncology-Translational-Research_R-116778-1": {
    "src": "wd-jj",
@@ -6205,7 +6445,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Bangalore-Karnataka-India/Performance-Analytics-Lead---Transportation_R-116225": {
    "src": "wd-jj",
@@ -6231,7 +6471,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Beerse-Antwerp-Belgium/Associate-Director--Clinical-Development---Research_R-116470-1": {
    "src": "wd-jj",
@@ -6257,7 +6497,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-jj:/job/Titusville-New-Jersey-United-States-of-America/Associate-Director--Clinical-Development---Research_R-114703-1": {
    "src": "wd-jj",
@@ -6283,60 +6523,7 @@
    "source": "Johnson & Johnson",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-jj:/job/Raritan-New-Jersey-United-States-of-America/Associate-Director--Global-Medical-Affairs-Strategy---Execution---Neuroscience_R-116323-1": {
-   "src": "wd-jj",
-   "ext": "/job/Raritan-New-Jersey-United-States-of-America/Associate-Director--Global-Medical-Affairs-Strategy---Execution---Neuroscience_R-116323-1",
-   "title": "Associate Director, Global Medical Affairs Strategy & Execution – Neuroscience",
-   "company": "Johnson & Johnson",
-   "location": "Raritan, New Jersey, United States of America",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Associate-Director--Global-Medical-Affairs-Strategy---Execution---Neuroscience_R-116323-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "product",
-    "medical"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-jj:/job/Raritan-New-Jersey-United-States-of-America/Associate-Director--Global-Medical-Affairs-Strategy---Execution---Neuroscience_R-116323-1",
-   "group": "藥廠／CRO 官網",
-   "source": "Johnson & Johnson",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-jj:/job/Raritan-New-Jersey-United-States-of-America/Associate-Site-Manager-Early-Development_R-114669-1": {
-   "src": "wd-jj",
-   "ext": "/job/Raritan-New-Jersey-United-States-of-America/Associate-Site-Manager-Early-Development_R-114669-1",
-   "title": "Associate Site Manager Early Development",
-   "company": "Johnson & Johnson",
-   "location": "8 個地點",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Associate-Site-Manager-Early-Development_R-114669-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-jj:/job/Raritan-New-Jersey-United-States-of-America/Associate-Site-Manager-Early-Development_R-114669-1",
-   "group": "藥廠／CRO 官網",
-   "source": "Johnson & Johnson",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/Senior-Associate-Biostatistical-Programming--Taipei--Taiwan-_R-230098": {
    "src": "wd-amgen",
@@ -6363,7 +6550,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/Senior-Associate-Biostatistical-Programming-Taipei--Taiwan-_R-230099": {
    "src": "wd-amgen",
@@ -6390,7 +6577,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/XMLNAME--Sr--Medical-Science-Liaison---Oncology_R-249044": {
    "src": "wd-amgen",
@@ -6417,7 +6604,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/XMLNAME--Sr--Medical-Science-Liaison---Cardiometabolic_R-249046": {
    "src": "wd-amgen",
@@ -6444,7 +6631,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/Associate-Director-Biostatistics_R-250026": {
    "src": "wd-amgen",
@@ -6471,7 +6658,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/Business-Analytics-and-Insights-Manager_R-249444": {
    "src": "wd-amgen",
@@ -6498,7 +6685,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/Biostatistical-Programming-Senior-Associate_R-257157": {
    "src": "wd-amgen",
@@ -6525,7 +6712,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/Biostatistical-Programming-Senior-Associate_R-257166": {
    "src": "wd-amgen",
@@ -6552,7 +6739,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/Biostatistics-Manager_R-257164": {
    "src": "wd-amgen",
@@ -6579,7 +6766,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Taiwan---Taipei/XMLNAME--Sr--Product-Manager--OHBU--Lung-_R-262890": {
    "src": "wd-amgen",
@@ -6606,7 +6793,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Singapore-Affiliate---Duo-Tower/Admin-Coordinator_R-260094-1": {
    "src": "wd-amgen",
@@ -6632,7 +6819,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Singapore-Affiliate---Duo-Tower/International-Medical-Director--IMD---Cardiovascular-JAPAC_R-261793-1": {
    "src": "wd-amgen",
@@ -6658,7 +6845,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Biostatistics-Senior-Manager--Biosimilars-US--Remote_R-242819": {
    "src": "wd-amgen",
@@ -6684,7 +6871,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Biostatistics-Director--Oncology-Biosimilars--US-Remote_R-257644": {
    "src": "wd-amgen",
@@ -6711,7 +6898,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Manager--Global-Web-Ecosystem---Web-Analytics-Lead--Remote-_R-261575": {
    "src": "wd-amgen",
@@ -6737,7 +6924,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Value---Access-Senior-Manager--340B-Analytics---US-Remote_R-261999": {
    "src": "wd-amgen",
@@ -6763,7 +6950,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/US---North-Carolina---Charlotte/Uplizna-Neurology-Medical-Marketing-Manager--Insights---Congress-Planning---Remote_R-262049": {
    "src": "wd-amgen",
@@ -6790,7 +6977,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Associate-Director--Supply-Chain-Data-Science_R-242484": {
    "src": "wd-amgen",
@@ -6817,7 +7004,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Spain---Remote/Clinical-Scientist-Director---Late-Development-Oncology_R-246861": {
    "src": "wd-amgen",
@@ -6843,7 +7030,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/Poland---Remote/Clinical-Scientist-Director---Late-Development-Oncology_R-246862-1": {
    "src": "wd-amgen",
@@ -6869,7 +7056,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Biostatistical-Programming-Manager_R-246383": {
    "src": "wd-amgen",
@@ -6895,7 +7082,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Centralized-Statistical-Monitoring--Senior-Manager_R-245636": {
    "src": "wd-amgen",
@@ -6922,7 +7109,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Global-Health-Economics---Outcomes-Research--HEOR--Senior-Manager_R-247688": {
    "src": "wd-amgen",
@@ -6948,7 +7135,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-amgen:/job/United-States---Remote/Oncology-Strategy-Director_R-251561": {
    "src": "wd-amgen",
@@ -6974,7 +7161,7 @@
    "source": "Amgen",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gsk:/job/Taiwan---Taipei/Market-Access-Manager_451845": {
    "src": "wd-gsk",
@@ -7001,7 +7188,7 @@
    "source": "GSK",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gsk:/job/Taiwan---Taipei/MSL--oncology_450998-1": {
    "src": "wd-gsk",
@@ -7028,7 +7215,34 @@
    "source": "GSK",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-gsk:/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1": {
+   "src": "wd-gsk",
+   "ext": "/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1",
+   "title": "Associate Director, Global Real-World Evidence and Health Outcomes Research, OPAV, Pipeline & Above Brand Vaccines",
+   "company": "GSK",
+   "location": "GSK HQ / GSK Asia House / Upper Providence（混合（遠端和現場)）",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1",
+   "salary": "",
+   "posted": "2026-12-17",
+   "snippet": "The CPO organization partners closely with R&D and Commercial to translate cutting-edge science into measurable health outcomes, grounded in the patient voice and external insights from healthcare systems and decisionmak…",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": true,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "detail": true,
+   "id": "wd-gsk:/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-gsk:/job/Singapore---Jurong/Product-Owner-Manager_453022-2": {
    "src": "wd-gsk",
@@ -7054,67 +7268,96 @@
    "source": "GSK",
    "firstSeen": "2026-12-10",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
-  "wd-gsk:/job/USA---Pennsylvania---Upper-Providence/Director--Global-Strategic-Insights---Oncology_453255": {
+  "wd-gsk:/job/USA---Massachusetts---Waltham/Senior-Medical-Director-Clinical-Development--Aging_453178-1": {
    "src": "wd-gsk",
-   "ext": "/job/USA---Pennsylvania---Upper-Providence/Director--Global-Strategic-Insights---Oncology_453255",
-   "title": "Director, Global Strategic Insights - Oncology",
+   "ext": "/job/USA---Massachusetts---Waltham/Senior-Medical-Director-Clinical-Development--Aging_453178-1",
+   "title": "Senior Medical Director Clinical Development- Aging",
    "company": "GSK",
-   "location": "3 個地點",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Upper-Providence/Director--Global-Strategic-Insights---Oncology_453255",
+   "location": "USA - Massachusetts - Waltham / UK - Hertfordshire - Stevenage / UK - London / USA - Pennsylvania - Upper Providence（混合（遠端和現場)）",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Massachusetts---Waltham/Senior-Medical-Director-Clinical-Development--Aging_453178-1",
+   "salary": "",
+   "posted": "2026-12-17",
+   "snippet": "Business Introduction At GSK, we have bold ambitions for patients, aiming to positively impact the health of 2.5 billion people by the end of the decade. Our R&D focuses on discovering and delivering vaccines and medicin…",
+   "cats": [
+    "clinical",
+    "medical"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": true,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "detail": true,
+   "id": "wd-gsk:/job/USA---Massachusetts---Waltham/Senior-Medical-Director-Clinical-Development--Aging_453178-1",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-gsk:/job/UK--London--New-Oxford-Street/Medical-and-Scientific-Advisor_453629-2": {
+   "src": "wd-gsk",
+   "ext": "/job/UK--London--New-Oxford-Street/Medical-and-Scientific-Advisor_453629-2",
+   "title": "Medical and Scientific Advisor",
+   "company": "GSK",
+   "location": "UK – London – New Oxford Street",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Medical-and-Scientific-Advisor_453629-2",
    "salary": "",
    "posted": "",
    "snippet": "",
    "cats": [
-    "data"
+    "medical"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-gsk:/job/UK--London--New-Oxford-Street/Medical-and-Scientific-Advisor_453629-2",
+   "group": "藥廠／CRO 官網",
+   "source": "GSK",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-gsk:/job/UK--London--New-Oxford-Street/SERM-Medical-Director--Oncology_450327-2": {
+   "src": "wd-gsk",
+   "ext": "/job/UK--London--New-Oxford-Street/SERM-Medical-Director--Oncology_450327-2",
+   "title": "SERM Medical Director, Oncology",
+   "company": "GSK",
+   "location": "UK – London – New Oxford Street / Poznan Grunwaldzka / Belgium-Wavre / Italy - Siena（混合（遠端和現場)）",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/SERM-Medical-Director--Oncology_450327-2",
+   "salary": "",
+   "posted": "2026-12-17",
+   "snippet": "Business Introduction At GSK, we have bold ambitions for patients, aiming to positively impact the health of 2.5 billion people by the end of the decade. Our R&D focuses on discovering and delivering vaccines and medicin…",
+   "cats": [
+    "medical"
    ],
    "bio": true,
    "level": "lead",
    "phd": false,
    "flow": false,
-   "remote": false,
+   "remote": true,
    "region": "overseas",
-   "id": "wd-gsk:/job/USA---Pennsylvania---Upper-Providence/Director--Global-Strategic-Insights---Oncology_453255",
+   "detail": true,
+   "id": "wd-gsk:/job/UK--London--New-Oxford-Street/SERM-Medical-Director--Oncology_450327-2",
    "group": "藥廠／CRO 官網",
    "source": "GSK",
-   "firstSeen": "2026-12-17",
+   "firstSeen": "2026-12-18",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
-  "wd-gsk:/job/USA---Pennsylvania---Philadelphia/Senior-Director--Cross-Brand-Strategy--Omnichannel---Marketing-Excellence_452969": {
+  "wd-gsk:/job/UK--London--New-Oxford-Street/Associate-Director--Global-Real-World-Evidence---Health-Outcomes-Research-Scientist--Neisseria_453099-2": {
    "src": "wd-gsk",
-   "ext": "/job/USA---Pennsylvania---Philadelphia/Senior-Director--Cross-Brand-Strategy--Omnichannel---Marketing-Excellence_452969",
-   "title": "Senior Director, Cross-Brand Strategy, Omnichannel & Marketing Excellence",
+   "ext": "/job/UK--London--New-Oxford-Street/Associate-Director--Global-Real-World-Evidence---Health-Outcomes-Research-Scientist--Neisseria_453099-2",
+   "title": "Associate Director, Global Real-World Evidence & Health Outcomes Research Scientist, Neisseria",
    "company": "GSK",
    "location": "2 個地點",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Philadelphia/Senior-Director--Cross-Brand-Strategy--Omnichannel---Marketing-Excellence_452969",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/USA---Pennsylvania---Philadelphia/Senior-Director--Cross-Brand-Strategy--Omnichannel---Marketing-Excellence_452969",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-17",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-gsk:/job/USA---Pennsylvania---Philadelphia/Senior-Commercial-Data-Science-Manager_450832": {
-   "src": "wd-gsk",
-   "ext": "/job/USA---Pennsylvania---Philadelphia/Senior-Commercial-Data-Science-Manager_450832",
-   "title": "Senior Commercial Data Science Manager",
-   "company": "GSK",
-   "location": "4 個地點",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Philadelphia/Senior-Commercial-Data-Science-Manager_450832",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Associate-Director--Global-Real-World-Evidence---Health-Outcomes-Research-Scientist--Neisseria_453099-2",
    "salary": "",
    "posted": "",
    "snippet": "",
@@ -7122,17 +7365,17 @@
     "data"
    ],
    "bio": true,
-   "level": "senior",
+   "level": "lead",
    "phd": false,
    "flow": false,
    "remote": false,
    "region": "overseas",
-   "id": "wd-gsk:/job/USA---Pennsylvania---Philadelphia/Senior-Commercial-Data-Science-Manager_450832",
+   "id": "wd-gsk:/job/UK--London--New-Oxford-Street/Associate-Director--Global-Real-World-Evidence---Health-Outcomes-Research-Scientist--Neisseria_453099-2",
    "group": "藥廠／CRO 官網",
    "source": "GSK",
-   "firstSeen": "2026-12-17",
+   "firstSeen": "2026-12-18",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-beigene:/job/Taipei-Xinyi/XMLNAME--Sr--Product-Manager---Taiwan_R37081": {
    "src": "wd-beigene",
@@ -7633,7 +7876,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bristolmyerssquibb:/job/Remote---United-States---US/Associate-Director--Biostatistics_R1607780": {
    "src": "wd-bristolmyerssquibb",
@@ -7659,7 +7902,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bristolmyerssquibb:/job/Remote---United-States---US/US-MSL-Lead---West_R1608297": {
    "src": "wd-bristolmyerssquibb",
@@ -7685,7 +7928,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-10",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bristolmyerssquibb:/job/Remote---United-States---US/Director--Advertising-and-Promotion-Regulatory-Affairs_R1608459": {
    "src": "wd-bristolmyerssquibb",
@@ -7711,7 +7954,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bristolmyerssquibb:/job/Remote---United-States---US/Associate-Director--GCP-Quality_R1609321": {
    "src": "wd-bristolmyerssquibb",
@@ -7737,7 +7980,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bristolmyerssquibb:/job/Remote---United-States---US/Clinical-Trial-Physician_R1609484-1": {
    "src": "wd-bristolmyerssquibb",
@@ -7763,7 +8006,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bristolmyerssquibb:/job/Indianapolis---RayzeBio---IN/Senior-Manager-of-CMC--Quality-Assurance_R1608905": {
    "src": "wd-bristolmyerssquibb",
@@ -7790,7 +8033,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bristolmyerssquibb:/job/Princeton---NJ---US/Associate-Director--BI-T-Technical-Engineering-Lead---Analytics---AI--Drug-Development_R1607680-1": {
    "src": "wd-bristolmyerssquibb",
@@ -7816,7 +8059,7 @@
    "source": "Bristol Myers Squibb",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/SMM-Clinical-Project-Manager--Remote-_REQ-10094689-1": {
    "src": "wd-novartis",
@@ -7843,7 +8086,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Dir--MAPS--Market-Access-Patient-Services--Medical-Data-Partnerships-Lead_REQ-10086345-1": {
    "src": "wd-novartis",
@@ -7869,7 +8112,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Executive-Director--Analytics-Engineering_REQ-10086603-1": {
    "src": "wd-novartis",
@@ -7895,7 +8138,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Director--Patient-Intelligence-Strategy---Governance_REQ-10090072-2": {
    "src": "wd-novartis",
@@ -7921,7 +8164,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Director--Field-Intelligence-Strategy---Governance_REQ-10090123-2": {
    "src": "wd-novartis",
@@ -7947,7 +8190,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Executive-Director--Data-Science---Applied-AI_REQ-10092235-1": {
    "src": "wd-novartis",
@@ -7973,7 +8216,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Senior-Director--Medical-Communications_REQ-10093374-2": {
    "src": "wd-novartis",
@@ -7999,7 +8242,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Associate-Director---Integrated-Field-Deployment-and-GTM-Analytics_REQ-10093658-1": {
    "src": "wd-novartis",
@@ -8025,7 +8268,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/Associate-Director--Market-Access-Early-Pipeline_REQ-10094419-2": {
    "src": "wd-novartis",
@@ -8052,7 +8295,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-12",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Remote-Position-USA/ED--Advance-Analytics-and-Precision-Health_REQ-10090236-2": {
    "src": "wd-novartis",
@@ -8079,7 +8322,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/INSURGENTES/SMM-Portfolio-Team-Lead--Remote-_REQ-10094794-1": {
    "src": "wd-novartis",
@@ -8105,7 +8348,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-15",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/New-South-Wales-NSW/Clinical-Research-Associate_REQ-10093938": {
    "src": "wd-novartis",
@@ -8131,7 +8374,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-novartis:/job/Field-Non-Sales-USA/Senior-Clinical-Research-Associate_REQ-10094325-1": {
    "src": "wd-novartis",
@@ -8157,7 +8400,7 @@
    "source": "Novartis",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Taiwan/Medical-Advisor_R-265391": {
    "src": "wd-astrazeneca",
@@ -8184,7 +8427,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Taiwan/Medical-Advisor_R-265390": {
    "src": "wd-astrazeneca",
@@ -8211,7 +8454,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Taiwan/Medical-Advisor-RD_R-265777": {
    "src": "wd-astrazeneca",
@@ -8238,7 +8481,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Taiwan/TA-Medical-Lead_R-261144": {
    "src": "wd-astrazeneca",
@@ -8264,7 +8507,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/US---Gaithersburg---MD/Director--Patient-Assistance-Programs--Market-Access-_R-265759-1": {
    "src": "wd-astrazeneca",
@@ -8290,7 +8533,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/US---Gaithersburg---MD/Associate-Director--Clinical-Regulatory-Writing--Infectious-Disease-Unit_R-266663": {
    "src": "wd-astrazeneca",
@@ -8316,7 +8559,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/US/Senior-Strategy-Director--Senior-Consultant----Clinical-Development---Evinova_R-266087-1": {
    "src": "wd-astrazeneca",
@@ -8343,7 +8586,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Spain---Barcelona/Associate-Principal-AI-Scientist_R-265582-1": {
    "src": "wd-astrazeneca",
@@ -8369,7 +8612,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Poland---Warsaw/Senior-Statistical-Programmer-I---II_R-261639": {
    "src": "wd-astrazeneca",
@@ -8395,7 +8638,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-12",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/US---Gaithersburg---MD/Study-Start-Up-Associate-Director---Cell-Therapy_R-265975": {
    "src": "wd-astrazeneca",
@@ -8421,7 +8664,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Germany---Hamburg/Clinical-Research-Associate--CRA---m-w-d----Zelltherapie---Region-Sd--Sdwestdeutschland_R-266321": {
    "src": "wd-astrazeneca",
@@ -8447,7 +8690,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/Field-UK/Senior-Clinical-Solution-Analyst---Evinova_R-263957-1": {
    "src": "wd-astrazeneca",
@@ -8473,7 +8716,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/US---Dallas---TX/Clinical-Research-Associate--CRA----Dallas--TX_R-266104": {
    "src": "wd-astrazeneca",
@@ -8499,7 +8742,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/US---Atlanta---GA/Clinical-Research-Associate--CRA----Atlanta--GA_R-266103": {
    "src": "wd-astrazeneca",
@@ -8525,7 +8768,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-astrazeneca:/job/US---Boston---MA/Clinical-Research-Associate--CRA----Boston--MA_R-266102": {
    "src": "wd-astrazeneca",
@@ -8551,7 +8794,7 @@
    "source": "AstraZeneca",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-sanofi:/job/Petaling-Jaya/Customer-Contact-Management-Senior-Analyst_R2870425": {
    "src": "wd-sanofi",
@@ -9023,7 +9266,7 @@
    "source": "Gilead",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gilead:/job/United-States--Remote/Sr-Manager--Analysis-Oversight-Statistical-Programming-Lead_R0056611-2": {
    "src": "wd-gilead",
@@ -9049,7 +9292,7 @@
    "source": "Gilead",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gilead:/job/United-States--Remote/Manager--Quality-Assurance---Western-US--West-of-the-Mississippi----Florida_R0057152-1": {
    "src": "wd-gilead",
@@ -9075,7 +9318,7 @@
    "source": "Gilead",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gilead:/job/United-States--Remote/Manager--Quality-Assurance_R0057149-1": {
    "src": "wd-gilead",
@@ -9101,7 +9344,7 @@
    "source": "Gilead",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gilead:/job/United-States---California---Foster-City/Director--Clinical-Operations_R0054405-2": {
    "src": "wd-gilead",
@@ -9128,7 +9371,7 @@
    "source": "Gilead",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gilead:/job/United-Kingdom---Uxbridge/Sr-Manager--Program-Management--Evidence-Generation_R0056992-2": {
    "src": "wd-gilead",
@@ -9154,7 +9397,7 @@
    "source": "Gilead",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-gilead:/job/United-States---California---Foster-City/AI-Product-Owner---Digital-Content_R0056675-1": {
    "src": "wd-gilead",
@@ -9180,34 +9423,7 @@
    "source": "Gilead",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-gilead:/job/United-States---California---San-Francisco/Sr-Manager--Statistical-Programming_R0052057-1": {
-   "src": "wd-gilead",
-   "ext": "/job/United-States---California---San-Francisco/Sr-Manager--Statistical-Programming_R0052057-1",
-   "title": "Senior Manager, Statistical Programming",
-   "company": "Gilead",
-   "location": "United States - California - San Francisco / United States - North Carolina - Raleigh（Onsite - Hybrid Eligible）",
-   "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---San-Francisco/Sr-Manager--Statistical-Programming_R0052057-1",
-   "salary": "",
-   "posted": "2026-11-11",
-   "snippet": "At Gilead, we’re creating a healthier world for all people. For more than 35 years, we’ve tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer – working relentlessly to develop therapies that help improve l…",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": true,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "detail": true,
-   "id": "wd-gilead:/job/United-States---California---San-Francisco/Sr-Manager--Statistical-Programming_R0052057-1",
-   "group": "藥廠／CRO 官網",
-   "source": "Gilead",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/Taipei/Associate-Market-Access-Manager_202608-120167-1": {
    "src": "wd-roche",
@@ -9234,7 +9450,7 @@
    "source": "Roche",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/Taipei/Market-Access-and-Policy-Advisor_202609-124337-1": {
    "src": "wd-roche",
@@ -9261,7 +9477,87 @@
    "source": "Roche",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-roche:/job/Santa-Clara/Regulatory-Affairs-Manager---CGM-Continuous-Glucose-Monitor_202612-132467-1": {
+   "src": "wd-roche",
+   "ext": "/job/Santa-Clara/Regulatory-Affairs-Manager---CGM-Continuous-Glucose-Monitor_202612-132467-1",
+   "title": "Regulatory Affairs Manager - CGM Continuous Glucose Monitor",
+   "company": "Roche",
+   "location": "Santa Clara / Philadelphia / Branchburg / United States of America / Washington DC / Pleasanton / Indianapolis",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/Regulatory-Affairs-Manager---CGM-Continuous-Glucose-Monitor_202612-132467-1",
+   "salary": "",
+   "posted": "2026-12-17",
+   "snippet": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who…",
+   "cats": [
+    "clinical",
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": true,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "detail": true,
+   "id": "wd-roche:/job/Santa-Clara/Regulatory-Affairs-Manager---CGM-Continuous-Glucose-Monitor_202612-132467-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Roche",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-roche:/job/New-Jersey/Field-Applications-Specialist-Core-Lab-NY-NJ-PA_202612-131949-1": {
+   "src": "wd-roche",
+   "ext": "/job/New-Jersey/Field-Applications-Specialist-Core-Lab-NY-NJ-PA_202612-131949-1",
+   "title": "Field Applications Specialist-Core Lab-NY/NJ/PA",
+   "company": "Roche",
+   "location": "3 个地点",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/New-Jersey/Field-Applications-Specialist-Core-Lab-NY-NJ-PA_202612-131949-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "application"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-roche:/job/New-Jersey/Field-Applications-Specialist-Core-Lab-NY-NJ-PA_202612-131949-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Roche",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "wd-roche:/job/Burgess-Hill/Clinical-Development-Lead--Immunology_202611-128806-1": {
+   "src": "wd-roche",
+   "ext": "/job/Burgess-Hill/Clinical-Development-Lead--Immunology_202611-128806-1",
+   "title": "Clinical Development Lead, Immunology",
+   "company": "Roche",
+   "location": "5 个地点",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Burgess-Hill/Clinical-Development-Lead--Immunology_202611-128806-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-roche:/job/Burgess-Hill/Clinical-Development-Lead--Immunology_202611-128806-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Roche",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/Sant-Cugat-del-Valls/Application-Specialist-Corelab_202612-132296": {
    "src": "wd-roche",
@@ -9287,7 +9583,7 @@
    "source": "Roche",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/Pleasanton/Senior-Specialist---Bioinformatics--Global-Customer-Support-Molecular-Labs-_202610-127801-3": {
    "src": "wd-roche",
@@ -9313,7 +9609,7 @@
    "source": "Roche",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/Petaling-Jaya/Medical-Application-Specialist---Diagnostics--APAC--Office---Hybrid-Model-_202609-123288": {
    "src": "wd-roche",
@@ -9339,7 +9635,7 @@
    "source": "Roche",
    "firstSeen": "2026-12-14",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/Boston/Senior-Design-Quality-Assurance-Specialist_202612-131358-1": {
    "src": "wd-roche",
@@ -9365,7 +9661,7 @@
    "source": "Roche",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/Boston/Staff-Product-Manager--AI-Product_202612-131206-2": {
    "src": "wd-roche",
@@ -9391,7 +9687,7 @@
    "source": "Roche",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-roche:/job/San-Jose-Costa-Rica/Pricing---Contracting-Analyst_202611-130627": {
    "src": "wd-roche",
@@ -9417,7 +9713,7 @@
    "source": "Roche",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/Singapore---Woodlands---NorthCoast/Senior-Staff-Bioinformatics-Scientist--AI-guided-protein-engineering-_43547-JOB": {
    "src": "wd-illumina",
@@ -9443,7 +9739,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/US---California---San-Diego/Director--Global-Market-Access-Strategy---Oncology--Remote-_43611-JOB": {
    "src": "wd-illumina",
@@ -9471,7 +9767,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/France---Remote/Senior-Manager--BioInsight-Business-Development_43785-JOB-1": {
    "src": "wd-illumina",
@@ -9499,7 +9795,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/US---Remote/Director--Market-Access---Commercial-Coverage---Reimbursement_43686-JOB": {
    "src": "wd-illumina",
@@ -9525,7 +9821,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/US---Remote/Sr-Staff-Software-Technical-Product-Manager---AI_43905-JOB": {
    "src": "wd-illumina",
@@ -9551,7 +9847,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/Mexico---Remote/CRM-Senior-Business-Systems-Analyst_43006-JOB": {
    "src": "wd-illumina",
@@ -9578,7 +9874,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/Brazil---Sao-Paulo---Remote/Senior-Manager--Medical-Affairs--LATAM_43106-JOB": {
    "src": "wd-illumina",
@@ -9605,7 +9901,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/US---California---Southern---Remote/Associate-Director--Digital-Analytics---Data-Integration_43824-JOB": {
    "src": "wd-illumina",
@@ -9632,7 +9928,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-illumina:/job/US---Florida---Remote/SrStaff-Medical-Science-Liaison---Oncology_43645-JOB": {
    "src": "wd-illumina",
@@ -9659,7 +9955,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-medtronic:/job/Singapore-Singapore-Singapore/Business-Process-Improvement-Analyst_R77185-1": {
    "src": "wd-medtronic",
@@ -9685,33 +9981,7 @@
    "source": "Medtronic",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-bdx:/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-550857-1": {
-   "src": "wd-bdx",
-   "ext": "/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-550857-1",
-   "title": "Senior Engineer – Applied ML/AI Algorithms R&D for Advanced Patient Monitoring",
-   "company": "BD",
-   "location": "USA CA - Irvine Laguna Canyon",
-   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-550857-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-bdx:/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-550857-1",
-   "group": "儀器／試劑公司官網",
-   "source": "BD",
-   "firstSeen": "2026-12-08",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bdx:/job/USA-CA---Irvine-Laguna-Canyon/Staff-Machine-Learning-Engineer_R-558196-1": {
    "src": "wd-bdx",
@@ -9737,7 +10007,7 @@
    "source": "BD",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bdx:/job/USA-PR---Guaynabo/Field-Inventory-Analyst_R-562471-1": {
    "src": "wd-bdx",
@@ -9763,7 +10033,7 @@
    "source": "BD",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bdx:/job/USA-RI---Warwick/Medical-Science-Liaison_R-557655-1": {
    "src": "wd-bdx",
@@ -9790,7 +10060,7 @@
    "source": "BD",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-bdx:/job/USA-RI---Warwick/Medical-Science-Liaison_R-557798-1": {
    "src": "wd-bdx",
@@ -9817,7 +10087,7 @@
    "source": "BD",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/Taipei-Taipei-City-Taiwan/Specialist--Commercial-Quality---Regulatory-Affairs_R1312792": {
    "src": "wd-danaher",
@@ -9844,7 +10114,7 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/Flow-Cytometry-Instructor_R1324096": {
    "src": "wd-danaher",
@@ -9870,7 +10140,7 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/Dassel-Germany/R-D-Project-Manager---Scientist--f-m-d-_R1324201": {
    "src": "wd-danaher",
@@ -9896,7 +10166,7 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/Nanomedicine-Field-Application-Scientist---USCAN_R1323399": {
    "src": "wd-danaher",
@@ -9922,7 +10192,7 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-11",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/Application-Scientist_R1322190": {
    "src": "wd-danaher",
@@ -9948,47 +10218,20 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-09",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
-  "wd-danaher:/job/Project-Manager--R-D-New-Product-Development--Cell-and-Particle-Counters--Genomics--Centrifuges-_R1322914": {
+  "wd-danaher:/job/Muskegon-Michigan-United-States/Technical-Project-Manager--Tech-Transfer--Biopharma--Protein-Mfg-_R1323992": {
    "src": "wd-danaher",
-   "ext": "/job/Project-Manager--R-D-New-Product-Development--Cell-and-Particle-Counters--Genomics--Centrifuges-_R1322914",
-   "title": "Project Manager, R&D New Product Development (Cell and Particle Counters, Genomics, Centrifuges)",
+   "ext": "/job/Muskegon-Michigan-United-States/Technical-Project-Manager--Tech-Transfer--Biopharma--Protein-Mfg-_R1323992",
+   "title": "Technical Project Manager (Tech Transfer, Biopharma, Protein Mfg.)",
    "company": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "location": "印第安纳波利斯（美国印第安纳州） / Loveland, Colorado, United States / USA - Loveland - Beckman Coulter, Inc / USA - Indianapolis - Lakeview Parkway - Multiple OpCo",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Project-Manager--R-D-New-Product-Development--Cell-and-Particle-Counters--Genomics--Centrifuges-_R1322914",
-   "salary": "",
-   "posted": "2026-12-02",
-   "snippet": "Bring more to life. Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology? At Beckman Coulter Life Sciences, one of Danaher’s 15+ operating companies, o…",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": true,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "detail": true,
-   "id": "wd-danaher:/job/Project-Manager--R-D-New-Product-Development--Cell-and-Particle-Counters--Genomics--Centrifuges-_R1322914",
-   "group": "儀器／試劑公司官網",
-   "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "firstSeen": "2026-12-08",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-danaher:/job/Senior-Logistics-Analyst_R1321530-1": {
-   "src": "wd-danaher",
-   "ext": "/job/Senior-Logistics-Analyst_R1321530-1",
-   "title": "Senior Logistics Analyst",
-   "company": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "location": "希伯伦（美国肯塔基州）",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Senior-Logistics-Analyst_R1321530-1",
+   "location": "Muskegon, Michigan, United States",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Muskegon-Michigan-United-States/Technical-Project-Manager--Tech-Transfer--Biopharma--Protein-Mfg-_R1323992",
    "salary": "",
    "posted": "",
    "snippet": "",
    "cats": [
-    "data"
+    "product"
    ],
    "bio": true,
    "level": "senior",
@@ -9996,12 +10239,38 @@
    "flow": false,
    "remote": false,
    "region": "overseas",
-   "id": "wd-danaher:/job/Senior-Logistics-Analyst_R1321530-1",
+   "id": "wd-danaher:/job/Muskegon-Michigan-United-States/Technical-Project-Manager--Tech-Transfer--Biopharma--Protein-Mfg-_R1323992",
    "group": "儀器／試劑公司官網",
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "firstSeen": "2026-12-15",
+   "firstSeen": "2026-12-18",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-danaher:/job/USA---Remote/Manager--Clinical-Site-Operations_R1324013-1": {
+   "src": "wd-danaher",
+   "ext": "/job/USA---Remote/Manager--Clinical-Site-Operations_R1324013-1",
+   "title": "Manager, Clinical Site Operations",
+   "company": "Danaher（Beckman Coulter、Leica、Cytiva…）",
+   "location": "USA - Remote",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Remote/Manager--Clinical-Site-Operations_R1324013-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "wd-danaher:/job/USA---Remote/Manager--Clinical-Site-Operations_R1324013-1",
+   "group": "儀器／試劑公司官網",
+   "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/Pasching-Austria/Director--Global-Materials-Strategy--DMS----Cell-Culture-Media--f-m-d-_R1324189-1": {
    "src": "wd-danaher",
@@ -10027,7 +10296,7 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/SGP---Singapore---Leica-Microsystems/Senior-Supply-Chain-Analyst_R1321911": {
    "src": "wd-danaher",
@@ -10053,7 +10322,7 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-danaher:/job/The-Sr-Field-Application-Scientist--Cell-Culture-Automation_R1319908": {
    "src": "wd-danaher",
@@ -10079,7 +10348,33 @@
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
+  },
+  "wd-danaher:/job/Singapore-Singapore/QC-Analyst-III_R1323939": {
+   "src": "wd-danaher",
+   "ext": "/job/Singapore-Singapore/QC-Analyst-III_R1323939",
+   "title": "QC Analyst III",
+   "company": "Danaher（Beckman Coulter、Leica、Cytiva…）",
+   "location": "Singapore, Singapore",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Singapore-Singapore/QC-Analyst-III_R1323939",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-danaher:/job/Singapore-Singapore/QC-Analyst-III_R1323939",
+   "group": "儀器／試劑公司官網",
+   "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
+   "firstSeen": "2026-12-18",
+   "initial": false,
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/Taiwan-Chungli/Instrument-Sales-Beijing_4035991": {
    "src": "wd-agilent",
@@ -10106,7 +10401,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/China-Remote-Location-Shanghai/Field-Application-Scientist_4040521": {
    "src": "wd-agilent",
@@ -10133,7 +10428,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/Germany-Remote-Location-Waldbronn/Field-Application-Scientist---Flow-cytometry-M-F-D_4038233": {
    "src": "wd-agilent",
@@ -10160,7 +10455,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/Singapore-Yishun/AI---Data-Scientist---Smart-Manufacturing_4039673-1": {
    "src": "wd-agilent",
@@ -10186,7 +10481,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/Singapore-Yishun/Decision-Support-Data-Scientist--Global-Manufacturing-Analytics-_4039242-1": {
    "src": "wd-agilent",
@@ -10212,7 +10507,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/US-CA-Carpinteria/CLIA-Laboratory-Manager---Anatomic-Pathology_4035903": {
    "src": "wd-agilent",
@@ -10238,7 +10533,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/India-Hyderabad-Unit-202/Field-Service-Application-Engineer_4040580": {
    "src": "wd-agilent",
@@ -10264,7 +10559,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/China-Shanghai/Field-Service-Application-Engineer_4041097": {
    "src": "wd-agilent",
@@ -10290,7 +10585,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-14",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/UK-Remote-Location-Cheadle/Field-Service-Application-Engineer---Atomic-Spectroscopy_4040858": {
    "src": "wd-agilent",
@@ -10317,7 +10612,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/US-IL-Chicago/Application-Engineer_4040775": {
    "src": "wd-agilent",
@@ -10344,7 +10639,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/India-New-Delhi/Lab-Informatics-Application-Engineer_4039984": {
    "src": "wd-agilent",
@@ -10371,7 +10666,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/US-MA-Boston/Field-Project-Manager_4040023-1": {
    "src": "wd-agilent",
@@ -10397,7 +10692,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/Singapore-Yishun/Marketing-Program-Manager--Singapore_4040803": {
    "src": "wd-agilent",
@@ -10423,7 +10718,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-agilent:/job/Singapore-Yishun/Global-Trade-Data-Analyst_4037251": {
    "src": "wd-agilent",
@@ -10449,7 +10744,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-biotechne:/job/Newark-CA/Applications-Scientist_JR102162-1": {
    "src": "wd-biotechne",
@@ -10475,34 +10770,7 @@
    "source": "Bio-Techne",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-biotechne:/job/US---Minnesota---Remote/Field-Applications-Scientist--Immunoassay-Specialist--Midwest-_JR102210": {
-   "src": "wd-biotechne",
-   "ext": "/job/US---Minnesota---Remote/Field-Applications-Scientist--Immunoassay-Specialist--Midwest-_JR102210",
-   "title": "Field Applications Scientist",
-   "company": "Bio-Techne",
-   "location": "US - Minnesota - Remote / US - Texas - Remote / Chicago, IL（Fully remote）",
-   "url": "https://biotechne.wd5.myworkdayjobs.com/BioTechne/job/US---Minnesota---Remote/Field-Applications-Scientist--Immunoassay-Specialist--Midwest-_JR102210",
-   "salary": "",
-   "posted": "2026-12-04",
-   "snippet": "By joining Bio-Techne, you’ll join a company with a powerful and positive purpose of enabling cutting-edge research in Life Sciences and Clinical Diagnostics. Bio-Techne, and all of its brands, provides tools for researc…",
-   "cats": [
-    "application"
-   ],
-   "bio": true,
-   "level": "mid",
-   "phd": true,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "detail": true,
-   "id": "wd-biotechne:/job/US---Minnesota---Remote/Field-Applications-Scientist--Immunoassay-Specialist--Midwest-_JR102210",
-   "group": "儀器／試劑公司官網",
-   "source": "Bio-Techne",
-   "firstSeen": "2026-12-08",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-biotechne:/job/DE---Remote/Field-Applications-Scientist_JR102318": {
    "src": "wd-biotechne",
@@ -10529,7 +10797,7 @@
    "source": "Bio-Techne",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-biotechne:/job/US---Missouri---Remote/Field-Applications-Scientist--St-Louis-MO-_JR102330": {
    "src": "wd-biotechne",
@@ -10555,7 +10823,7 @@
    "source": "Bio-Techne",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-biotechne:/job/Newark-CA/Technical-Support-Scientist_JR102251": {
    "src": "wd-biotechne",
@@ -10581,7 +10849,7 @@
    "source": "Bio-Techne",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-biotechne:/job/Minneapolis-MN/QC-Analyst_JR102322-2": {
    "src": "wd-biotechne",
@@ -10607,7 +10875,7 @@
    "source": "Bio-Techne",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Taiwan----Taipei----Mingsheng-Commercial-Building/Market-Access-Manager--HK-TW_31157609": {
    "src": "wd-abbott",
@@ -10634,7 +10902,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Taiwan----Taipei----Mingsheng-Commercial-Building/Senior-Product-Manager_31163932": {
    "src": "wd-abbott",
@@ -10661,7 +10929,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Taiwan----Taipei----Mingsheng-Commercial-Building/XMLNAME--Assistant--Product-Manager_31169369": {
    "src": "wd-abbott",
@@ -10688,7 +10956,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States---California---Pomona/Technical-Support-Scientist_31165798-1": {
    "src": "wd-abbott",
@@ -10714,7 +10982,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Philippines---Taguig-City/Application-Technical-Specialist_31168888": {
    "src": "wd-abbott",
@@ -10740,7 +11008,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Colombia---Bogota/Data-Scientist_31166260": {
    "src": "wd-abbott",
@@ -10766,7 +11034,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States--Sylmar--15900-Valley-View-Court/Senior-Clinical-Scientist_31164014-1": {
    "src": "wd-abbott",
@@ -10792,59 +11060,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-abbott:/job/United-States---Wisconsin---Madison/Senior-Application-Analyst---BTP-Administration_35000191-2": {
-   "src": "wd-abbott",
-   "ext": "/job/United-States---Wisconsin---Madison/Senior-Application-Analyst---BTP-Administration_35000191-2",
-   "title": "Senior Application Analyst - BTP Administration",
-   "company": "Abbott",
-   "location": "United States - Wisconsin - Madison",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Wisconsin---Madison/Senior-Application-Analyst---BTP-Administration_35000191-2",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-abbott:/job/United-States---Wisconsin---Madison/Senior-Application-Analyst---BTP-Administration_35000191-2",
-   "group": "儀器／試劑公司官網",
-   "source": "Abbott",
-   "firstSeen": "2026-12-08",
-   "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-abbott:/job/United-States---Minnesota---Plymouth/Senior-Clinical-Research-Scientist_31166607-1": {
-   "src": "wd-abbott",
-   "ext": "/job/United-States---Minnesota---Plymouth/Senior-Clinical-Research-Scientist_31166607-1",
-   "title": "Senior Clinical Research Scientist",
-   "company": "Abbott",
-   "location": "United States - Minnesota - Plymouth",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Minnesota---Plymouth/Senior-Clinical-Research-Scientist_31166607-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-abbott:/job/United-States---Minnesota---Plymouth/Senior-Clinical-Research-Scientist_31166607-1",
-   "group": "儀器／試劑公司官網",
-   "source": "Abbott",
-   "firstSeen": "2026-12-10",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States---California---San-Diego/Associate-Principal-Bioinformatics-Scientist_35000071-1": {
    "src": "wd-abbott",
@@ -10870,7 +11086,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States---Illinois---Lake-Forest/Marketing---Applications-Manager-AMS---Digital-Health-Solutions_31165991-1": {
    "src": "wd-abbott",
@@ -10896,7 +11112,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-13",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst_31168145-1": {
    "src": "wd-abbott",
@@ -10922,7 +11138,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst_31168147-1": {
    "src": "wd-abbott",
@@ -10948,7 +11164,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Senior-Application-Analyst_31161667-1": {
    "src": "wd-abbott",
@@ -10974,7 +11190,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Australia--Macquarie-Park--299-Lane-Cove-Road/Field-Technical-Specialist_31166624": {
    "src": "wd-abbott",
@@ -11000,7 +11216,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Senior-Application-Analyst---Epic-Environments_31161669": {
    "src": "wd-abbott",
@@ -11026,7 +11242,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Senior-Application-Analyst---Epic-Environments_31165282-1": {
    "src": "wd-abbott",
@@ -11052,33 +11268,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
-  },
-  "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst---Epic-Beaker---EpicCare-Link_31167288-1": {
-   "src": "wd-abbott",
-   "ext": "/job/United-States--Madison--1-Exact-Lane/Application-Analyst---Epic-Beaker---EpicCare-Link_31167288-1",
-   "title": "Application Analyst — Epic Beaker & EpicCare Link",
-   "company": "Abbott",
-   "location": "United States > Madison : 1 Exact Lane",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Application-Analyst---Epic-Beaker---EpicCare-Link_31167288-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "mid",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst---Epic-Beaker---EpicCare-Link_31167288-1",
-   "group": "儀器／試劑公司官網",
-   "source": "Abbott",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst---Epic-Beaker---EpicCare-Link_31167289": {
    "src": "wd-abbott",
@@ -11104,7 +11294,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Singapore/Director--Business-Development-APAC_31163408": {
    "src": "wd-abbott",
@@ -11130,7 +11320,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Singapore/Product-Specialist_31165845": {
    "src": "wd-abbott",
@@ -11156,7 +11346,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "wd-abbott:/job/Singapore/Product-Manager---Adult-Nutrition_31166261": {
    "src": "wd-abbott",
@@ -11182,7 +11372,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-17"
+   "lastSeen": "2026-12-18"
   },
   "gh-natera:6098931004": {
    "src": "gh-natera",
@@ -11470,32 +11660,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-natera:6236212004": {
-   "src": "gh-natera",
-   "ext": "6236212004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6236212004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
   "gh-natera:6233380004": {
    "src": "gh-natera",
    "ext": "6233380004",
@@ -11522,13 +11686,13 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-natera:6250688004": {
+  "gh-natera:6236212004": {
    "src": "gh-natera",
-   "ext": "6250688004",
-   "title": "Lead Biostatistician (IVD Analytical)",
+   "ext": "6236212004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
    "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6236212004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11539,9 +11703,9 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": true,
+   "remote": false,
    "region": "overseas",
-   "id": "gh-natera:6250688004",
+   "id": "gh-natera:6236212004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11568,6 +11732,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6253508004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-natera:6250688004": {
+   "src": "gh-natera",
+   "ext": "6250688004",
+   "title": "Lead Biostatistician (IVD Analytical)",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6250688004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11860,32 +12050,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-natera:6237859004": {
-   "src": "gh-natera",
-   "ext": "6237859004",
-   "title": "Senior Bioinformatics & Genomics Data System Engineer",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6237859004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
   "gh-natera:6230402004": {
    "src": "gh-natera",
    "ext": "6230402004",
@@ -11912,15 +12076,15 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-natera:6291448004": {
+  "gh-natera:6237859004": {
    "src": "gh-natera",
-   "ext": "6291448004",
-   "title": "Senior Biostatistician (IVD Analytical)",
+   "ext": "6237859004",
+   "title": "Senior Bioinformatics & Genomics Data System Engineer",
    "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6291448004",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6237859004",
    "salary": "",
-   "posted": "2026-12-17",
+   "posted": "2026-11-20",
    "snippet": "",
    "cats": [
     "data"
@@ -11929,13 +12093,13 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": true,
+   "remote": false,
    "region": "overseas",
-   "id": "gh-natera:6291448004",
+   "id": "gh-natera:6237859004",
    "group": "歐美生技官網",
    "source": "Natera",
-   "firstSeen": "2026-12-18",
-   "initial": false,
+   "firstSeen": "2026-12-08",
+   "initial": true,
    "lastSeen": "2026-12-18"
   },
   "gh-natera:6296009004": {
@@ -11964,15 +12128,15 @@
    "initial": false,
    "lastSeen": "2026-12-18"
   },
-  "gh-natera:6188125004": {
+  "gh-natera:6291448004": {
    "src": "gh-natera",
-   "ext": "6188125004",
-   "title": "Senior Biostatistician (Oncology Clinical Studies)",
+   "ext": "6291448004",
+   "title": "Senior Biostatistician (IVD Analytical)",
    "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6188125004",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6291448004",
    "salary": "",
-   "posted": "2026-11-20",
+   "posted": "2026-12-17",
    "snippet": "",
    "cats": [
     "data"
@@ -11981,13 +12145,13 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": false,
+   "remote": true,
    "region": "overseas",
-   "id": "gh-natera:6188125004",
+   "id": "gh-natera:6291448004",
    "group": "歐美生技官網",
    "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
+   "firstSeen": "2026-12-18",
+   "initial": false,
    "lastSeen": "2026-12-18"
   },
   "gh-natera:6187349004": {
@@ -12010,6 +12174,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6187349004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-natera:6188125004": {
+   "src": "gh-natera",
+   "ext": "6188125004",
+   "title": "Senior Biostatistician (Oncology Clinical Studies)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6188125004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6188125004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12042,32 +12232,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-natera:6270794004": {
-   "src": "gh-natera",
-   "ext": "6270794004",
-   "title": "Senior Regulatory Affairs Specialist",
-   "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6270794004",
-   "salary": "",
-   "posted": "2026-12-03",
-   "snippet": "",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-natera:6270794004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
   "gh-natera:6207281004": {
    "src": "gh-natera",
    "ext": "6207281004",
@@ -12088,6 +12252,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6207281004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-natera:6270794004": {
+   "src": "gh-natera",
+   "ext": "6270794004",
+   "title": "Senior Regulatory Affairs Specialist",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6270794004",
+   "salary": "",
+   "posted": "2026-12-03",
+   "snippet": "",
+   "cats": [
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6270794004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12224,32 +12414,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-natera:6221120004": {
-   "src": "gh-natera",
-   "ext": "6221120004",
-   "title": "Staff Biostatistician (Clinical Validation)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6221120004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6221120004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
   "gh-natera:6219612004": {
    "src": "gh-natera",
    "ext": "6219612004",
@@ -12270,6 +12434,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6219612004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-natera:6221120004": {
+   "src": "gh-natera",
+   "ext": "6221120004",
+   "title": "Staff Biostatistician (Clinical Validation)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6221120004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6221120004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -12666,32 +12856,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-recursionpharmaceuticals:8334455": {
-   "src": "gh-recursionpharmaceuticals",
-   "ext": "8334455",
-   "title": "Director, Biostatistics",
-   "company": "Recursion",
-   "location": "Salt Lake City, Utah",
-   "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8334455",
-   "salary": "",
-   "posted": "2026-12-14",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-recursionpharmaceuticals:8334455",
-   "group": "歐美生技官網",
-   "source": "Recursion",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
   "gh-recursionpharmaceuticals:8439905": {
    "src": "gh-recursionpharmaceuticals",
    "ext": "8439905",
@@ -12712,6 +12876,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-recursionpharmaceuticals:8439905",
+   "group": "歐美生技官網",
+   "source": "Recursion",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-recursionpharmaceuticals:8334455": {
+   "src": "gh-recursionpharmaceuticals",
+   "ext": "8334455",
+   "title": "Director, Biostatistics",
+   "company": "Recursion",
+   "location": "Salt Lake City, Utah",
+   "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8334455",
+   "salary": "",
+   "posted": "2026-12-14",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-recursionpharmaceuticals:8334455",
    "group": "歐美生技官網",
    "source": "Recursion",
    "firstSeen": "2026-12-08",
@@ -13524,33 +13714,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6114465004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6114465004",
-   "title": "Clinical Project Manager / Senior Clinical Project Manager",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Romania",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6114465004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical",
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6114465004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
   "gh-precisionmedicinegroup:5991285004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "5991285004",
@@ -13572,33 +13735,6 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-precisionmedicinegroup:5991285004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
-  "gh-precisionmedicinegroup:6114469004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6114469004",
-   "title": "Clinical Project Manager / Senior Clinical Project Manager",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Slovakia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6114469004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical",
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6114469004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -13707,6 +13843,60 @@
    "remote": true,
    "region": "remote",
    "id": "gh-precisionmedicinegroup:6114462004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6114465004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6114465004",
+   "title": "Clinical Project Manager / Senior Clinical Project Manager",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Romania",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6114465004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical",
+    "product"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6114465004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6114469004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6114469004",
+   "title": "Clinical Project Manager / Senior Clinical Project Manager",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Slovakia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6114469004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical",
+    "product"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6114469004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -13843,13 +14033,13 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6263942004": {
+  "gh-precisionmedicinegroup:6226433004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6263942004",
+   "ext": "6226433004",
    "title": "Clinical Trial Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Spain",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6263942004",
+   "location": "Remote, Hungary",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6226433004",
    "salary": "",
    "posted": "2026-12-14",
    "snippet": "",
@@ -13861,8 +14051,8 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6263942004",
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6226433004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -13889,6 +14079,58 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-precisionmedicinegroup:6263945004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6230567004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6230567004",
+   "title": "Clinical Trial Manager",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Singapore; Remote, South Korea; Remote, Taiwan",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6230567004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "taiwan",
+   "id": "gh-precisionmedicinegroup:6230567004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6263942004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6263942004",
+   "title": "Clinical Trial Manager",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Spain",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6263942004",
+   "salary": "",
+   "posted": "2026-12-14",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6263942004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -13993,58 +14235,6 @@
    "remote": true,
    "region": "remote",
    "id": "gh-precisionmedicinegroup:6263925004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
-  "gh-precisionmedicinegroup:6226433004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6226433004",
-   "title": "Clinical Trial Manager",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hungary",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6226433004",
-   "salary": "",
-   "posted": "2026-12-14",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6226433004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
-  "gh-precisionmedicinegroup:6230567004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6230567004",
-   "title": "Clinical Trial Manager",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Singapore; Remote, South Korea; Remote, Taiwan",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6230567004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "taiwan",
-   "id": "gh-precisionmedicinegroup:6230567004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14655,6 +14845,32 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
+  "gh-precisionmedicinegroup:6202609004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6202609004",
+   "title": "Regulatory Manager / Senior Regulatory Manager",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Serbia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202609004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "regulatory"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6202609004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
   "gh-precisionmedicinegroup:6202620004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6202620004",
@@ -14681,13 +14897,13 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6202606004": {
+  "gh-precisionmedicinegroup:6202615004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202606004",
+   "ext": "6202615004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202606004",
+   "location": "Remote, Hungary",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202615004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14699,8 +14915,8 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202606004",
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6202615004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14733,13 +14949,13 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6202609004": {
+  "gh-precisionmedicinegroup:6202606004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202609004",
+   "ext": "6202606004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Serbia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202609004",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202606004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14751,8 +14967,8 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202609004",
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6202606004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14779,32 +14995,6 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-precisionmedicinegroup:6202543004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
-  "gh-precisionmedicinegroup:6202615004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6202615004",
-   "title": "Regulatory Manager / Senior Regulatory Manager",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hungary",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202615004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202615004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14995,32 +15185,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6202584004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6202584004",
-   "title": "Senior Clinical Research Associate",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202584004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202584004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
   "gh-precisionmedicinegroup:6202610004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6202610004",
@@ -15041,32 +15205,6 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-precisionmedicinegroup:6202610004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-18"
-  },
-  "gh-precisionmedicinegroup:6253912004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6253912004",
-   "title": "Senior Clinical Research Associate",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hong Kong",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6253912004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6253912004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -15119,6 +15257,58 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-precisionmedicinegroup:6202570004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6202584004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6202584004",
+   "title": "Senior Clinical Research Associate",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202584004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6202584004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6253912004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6253912004",
+   "title": "Senior Clinical Research Associate",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Hong Kong",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6253912004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6253912004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -15255,32 +15445,6 @@
    "initial": true,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6211877004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6211877004",
-   "title": "Senior Medical Writer/Principal Medical Writer",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211877004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "writing"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6211877004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-10",
-   "initial": false,
-   "lastSeen": "2026-12-18"
-  },
   "gh-precisionmedicinegroup:6211892004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6211892004",
@@ -15307,13 +15471,13 @@
    "initial": false,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6128136004": {
+  "gh-precisionmedicinegroup:6210653004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6128136004",
+   "ext": "6210653004",
    "title": "Senior Medical Writer/Principal Medical Writer",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6128136004",
+   "location": "Remote, Spain",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6210653004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -15326,33 +15490,7 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6128136004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-10",
-   "initial": false,
-   "lastSeen": "2026-12-18"
-  },
-  "gh-precisionmedicinegroup:6211899004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6211899004",
-   "title": "Senior Medical Writer/Principal Medical Writer",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hungary",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211899004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "writing"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6211899004",
+   "id": "gh-precisionmedicinegroup:6210653004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -15385,13 +15523,13 @@
    "initial": false,
    "lastSeen": "2026-12-18"
   },
-  "gh-precisionmedicinegroup:6210653004": {
+  "gh-precisionmedicinegroup:6128136004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6210653004",
+   "ext": "6128136004",
    "title": "Senior Medical Writer/Principal Medical Writer",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Spain",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6210653004",
+   "location": "Remote, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6128136004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -15404,7 +15542,59 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6210653004",
+   "id": "gh-precisionmedicinegroup:6128136004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-10",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6211877004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6211877004",
+   "title": "Senior Medical Writer/Principal Medical Writer",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211877004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "writing"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6211877004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-10",
+   "initial": false,
+   "lastSeen": "2026-12-18"
+  },
+  "gh-precisionmedicinegroup:6211899004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6211899004",
+   "title": "Senior Medical Writer/Principal Medical Writer",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Hungary",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211899004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "writing"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6211899004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -16511,7 +16701,7 @@
    "ok": true,
    "raw": 1934,
    "kept": 2,
-   "lastOk": "2026-12-18T03:00",
+   "lastOk": "2026-12-18T08:00",
    "error": ""
   },
   "yourator": {
@@ -16520,7 +16710,7 @@
    "ok": true,
    "raw": 397,
    "kept": 40,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:01",
    "error": ""
   },
   "cde": {
@@ -16529,7 +16719,7 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:01",
    "error": ""
   },
   "wd-iqvia": {
@@ -16553,11 +16743,11 @@
   "wd-fortrea": {
    "group": "藥廠／CRO 官網",
    "name": "Fortrea",
-   "ok": false,
+   "ok": true,
    "raw": 29,
    "kept": 24,
-   "lastOk": "2026-12-17T08:02",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "lastOk": "2026-12-18T08:05",
+   "error": ""
   },
   "wd-syneoshealth": {
    "group": "藥廠／CRO 官網",
@@ -16565,43 +16755,43 @@
    "ok": true,
    "raw": 28,
    "kept": 16,
-   "lastOk": "2026-12-17T18:04",
+   "lastOk": "2026-12-18T08:05",
    "error": ""
   },
   "wd-icon": {
    "group": "藥廠／CRO 官網",
    "name": "ICON",
-   "ok": true,
+   "ok": false,
    "raw": 53,
    "kept": 38,
    "lastOk": "2026-12-17T18:04",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-thermofisher": {
    "group": "儀器／試劑公司官網",
    "name": "Thermo Fisher／PPD",
-   "ok": false,
-   "raw": 90,
+   "ok": true,
+   "raw": 88,
    "kept": 20,
-   "lastOk": "2026-12-17T08:02",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "lastOk": "2026-12-18T08:07",
+   "error": ""
   },
   "wd-pfizer": {
    "group": "藥廠／CRO 官網",
    "name": "Pfizer",
-   "ok": false,
+   "ok": true,
    "raw": 36,
-   "kept": 11,
-   "lastOk": "2026-12-17T08:03",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "kept": 10,
+   "lastOk": "2026-12-18T08:09",
+   "error": ""
   },
   "wd-msd": {
    "group": "藥廠／CRO 官網",
    "name": "MSD",
    "ok": true,
    "raw": 42,
-   "kept": 5,
-   "lastOk": "2026-12-17T18:08",
+   "kept": 7,
+   "lastOk": "2026-12-18T08:09",
    "error": ""
   },
   "wd-jj": {
@@ -16609,8 +16799,8 @@
    "name": "Johnson & Johnson",
    "ok": true,
    "raw": 51,
-   "kept": 18,
-   "lastOk": "2026-12-17T18:08",
+   "kept": 24,
+   "lastOk": "2026-12-18T08:09",
    "error": ""
   },
   "wd-amgen": {
@@ -16619,26 +16809,26 @@
    "ok": true,
    "raw": 56,
    "kept": 24,
-   "lastOk": "2026-12-17T18:10",
+   "lastOk": "2026-12-18T08:10",
    "error": ""
   },
   "wd-gsk": {
    "group": "藥廠／CRO 官網",
    "name": "GSK",
-   "ok": false,
+   "ok": true,
    "raw": 56,
-   "kept": 6,
-   "lastOk": "2026-12-17T08:03",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "kept": 8,
+   "lastOk": "2026-12-18T08:10",
+   "error": ""
   },
   "wd-beigene": {
    "group": "藥廠／CRO 官網",
    "name": "BeiGene／BeOne",
-   "ok": true,
+   "ok": false,
    "raw": 34,
    "kept": 18,
    "lastOk": "2026-12-17T18:13",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-bristolmyerssquibb": {
    "group": "藥廠／CRO 官網",
@@ -16646,43 +16836,43 @@
    "ok": true,
    "raw": 22,
    "kept": 8,
-   "lastOk": "2026-12-17T18:15",
+   "lastOk": "2026-12-18T08:11",
    "error": ""
   },
   "wd-novartis": {
    "group": "藥廠／CRO 官網",
    "name": "Novartis",
    "ok": true,
-   "raw": 40,
+   "raw": 38,
    "kept": 13,
-   "lastOk": "2026-12-17T18:15",
+   "lastOk": "2026-12-18T08:12",
    "error": ""
   },
   "wd-astrazeneca": {
    "group": "藥廠／CRO 官網",
    "name": "AstraZeneca",
    "ok": true,
-   "raw": 46,
+   "raw": 45,
    "kept": 15,
-   "lastOk": "2026-12-17T18:15",
+   "lastOk": "2026-12-18T08:13",
    "error": ""
   },
   "wd-sanofi": {
    "group": "藥廠／CRO 官網",
    "name": "Sanofi",
-   "ok": true,
+   "ok": false,
    "raw": 49,
    "kept": 17,
    "lastOk": "2026-12-17T18:16",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-gilead": {
    "group": "藥廠／CRO 官網",
    "name": "Gilead",
    "ok": true,
    "raw": 22,
-   "kept": 8,
-   "lastOk": "2026-12-17T18:18",
+   "kept": 7,
+   "lastOk": "2026-12-18T08:16",
    "error": ""
   },
   "wd-roche": {
@@ -16690,35 +16880,35 @@
    "name": "Roche",
    "ok": true,
    "raw": 50,
-   "kept": 8,
-   "lastOk": "2026-12-17T18:18",
+   "kept": 11,
+   "lastOk": "2026-12-18T08:18",
    "error": ""
   },
   "wd-illumina": {
    "group": "藥廠／CRO 官網",
    "name": "Illumina",
-   "ok": false,
+   "ok": true,
    "raw": 40,
    "kept": 9,
-   "lastOk": "2026-12-17T08:05",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "lastOk": "2026-12-18T08:19",
+   "error": ""
   },
   "wd-medtronic": {
    "group": "藥廠／CRO 官網",
    "name": "Medtronic",
-   "ok": false,
-   "raw": 28,
+   "ok": true,
+   "raw": 30,
    "kept": 1,
-   "lastOk": "2026-12-17T08:05",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "lastOk": "2026-12-18T08:19",
+   "error": ""
   },
   "gh-natera": {
    "group": "歐美生技官網",
    "name": "Natera",
    "ok": true,
-   "raw": 200,
+   "raw": 203,
    "kept": 47,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:24",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -16727,7 +16917,7 @@
    "ok": true,
    "raw": 27,
    "kept": 10,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:24",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -16736,7 +16926,7 @@
    "ok": true,
    "raw": 28,
    "kept": 11,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:24",
    "error": ""
   },
   "gh-komodohealth": {
@@ -16745,25 +16935,25 @@
    "ok": true,
    "raw": 17,
    "kept": 1,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:24",
    "error": ""
   },
   "gh-abcellera": {
    "group": "歐美生技官網",
    "name": "AbCellera",
    "ok": true,
-   "raw": 39,
+   "raw": 40,
    "kept": 18,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:24",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
    "group": "歐美生技官網",
    "name": "Precision for Medicine（CRO）",
    "ok": true,
-   "raw": 143,
+   "raw": 144,
    "kept": 86,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:24",
    "error": ""
   },
   "gh-healthverity": {
@@ -16772,16 +16962,16 @@
    "ok": true,
    "raw": 15,
    "kept": 3,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:24",
    "error": ""
   },
   "gh-truveta": {
    "group": "歐美生技官網",
    "name": "Truveta（RWE）",
    "ok": true,
-   "raw": 34,
+   "raw": 35,
    "kept": 7,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:25",
    "error": ""
   },
   "gh-pathai": {
@@ -16790,44 +16980,44 @@
    "ok": true,
    "raw": 19,
    "kept": 6,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:25",
    "error": ""
   },
   "gh-freenome": {
    "group": "歐美生技官網",
    "name": "Freenome",
    "ok": true,
-   "raw": 26,
+   "raw": 28,
    "kept": 7,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:25",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
    "group": "歐美生技官網",
    "name": "Adaptive Biotechnologies",
    "ok": true,
-   "raw": 24,
+   "raw": 25,
    "kept": 6,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:25",
    "error": ""
   },
   "wd-bdx": {
    "group": "儀器／試劑公司官網",
    "name": "BD",
-   "ok": false,
-   "raw": 28,
-   "kept": 5,
-   "lastOk": "2026-12-17T08:06",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "raw": 29,
+   "kept": 4,
+   "lastOk": "2026-12-18T08:20",
+   "error": ""
   },
   "wd-danaher": {
    "group": "儀器／試劑公司官網",
    "name": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "ok": false,
-   "raw": 63,
-   "kept": 10,
-   "lastOk": "2026-12-17T08:06",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "raw": 64,
+   "kept": 11,
+   "lastOk": "2026-12-18T08:21",
+   "error": ""
   },
   "wd-agilent": {
    "group": "儀器／試劑公司官網",
@@ -16835,7 +17025,7 @@
    "ok": true,
    "raw": 56,
    "kept": 14,
-   "lastOk": "2026-12-17T18:26",
+   "lastOk": "2026-12-18T08:21",
    "error": ""
   },
   "wd-biotechne": {
@@ -16843,18 +17033,18 @@
    "name": "Bio-Techne",
    "ok": true,
    "raw": 27,
-   "kept": 6,
-   "lastOk": "2026-12-17T18:27",
+   "kept": 5,
+   "lastOk": "2026-12-18T08:23",
    "error": ""
   },
   "wd-abbott": {
    "group": "儀器／試劑公司官網",
    "name": "Abbott",
-   "ok": false,
+   "ok": true,
    "raw": 71,
-   "kept": 22,
-   "lastOk": "2026-12-17T08:06",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "kept": 19,
+   "lastOk": "2026-12-18T08:24",
+   "error": ""
   },
   "gh-parsebiosciences": {
    "group": "歐美生技官網",
@@ -16862,7 +17052,7 @@
    "ok": true,
    "raw": 11,
    "kept": 2,
-   "lastOk": "2026-12-18T03:01",
+   "lastOk": "2026-12-18T08:25",
    "error": ""
   }
  }
