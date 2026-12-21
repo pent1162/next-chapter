@@ -847,9 +847,9 @@
    "company": "錨點影音",
    "location": "臺北市",
    "url": "https://www.yourator.co/companies/anchorfilmtw/jobs/38419",
-   "salary": "NT$ 32,000 - 40,000 (月薪)",
+   "salary": "NT$ 31,000 - 60,000 (月薪)",
    "posted": "",
-   "snippet": "一週內更新 數位行銷",
+   "snippet": "一天內更新 數位行銷",
    "cats": [
     "data"
    ],
@@ -927,7 +927,7 @@
    "url": "https://www.yourator.co/companies/pegatroncorp/jobs/49827",
    "salary": "NT$ 35,500 - 62,000 (月薪)",
    "posted": "",
-   "snippet": "兩週內更新",
+   "snippet": "一個月內更新",
    "cats": [
     "product"
    ],
@@ -994,6 +994,32 @@
    "source": "Yourator",
    "firstSeen": "2026-12-08",
    "initial": true,
+   "lastSeen": "2026-12-21"
+  },
+  "yourator:19756": {
+   "src": "yourator",
+   "ext": "19756",
+   "title": "資料科學家 Data Scientist R&D - 資料科學研發科 (數數發中心, DDT)",
+   "company": "國泰金控 Cathay Financial Holdings",
+   "location": "臺北市",
+   "url": "https://www.yourator.co/companies/Cathay-Financial-Holding/jobs/19756",
+   "salary": "面議（經常性薪資達4萬元）",
+   "posted": "",
+   "snippet": "一天內更新 AI MachineLearning DeepLearning Data Scientist Research developer",
+   "cats": [
+    "data"
+   ],
+   "bio": false,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "taipei",
+   "id": "yourator:19756",
+   "group": "Yourator",
+   "source": "Yourator",
+   "firstSeen": "2026-12-21",
+   "initial": false,
    "lastSeen": "2026-12-21"
   },
   "yourator:51257": {
@@ -3545,33 +3571,6 @@
    "source": "Syneos Health",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
-  },
-  "wd-syneoshealth:/job/TWN-Taipei-Hybrid/Country-Regulatory-Specialist_25114623": {
-   "src": "wd-syneoshealth",
-   "ext": "/job/TWN-Taipei-Hybrid/Country-Regulatory-Specialist_25114623",
-   "title": "Country Regulatory Specialist",
-   "company": "Syneos Health",
-   "location": "TWN-Taipei-Hybrid（Hybrid）",
-   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TWN-Taipei-Hybrid/Country-Regulatory-Specialist_25114623",
-   "salary": "",
-   "posted": "2026-12-17",
-   "snippet": "Country Regulatory Specialist Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development a…",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "mid",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "taipei",
-   "detail": true,
-   "id": "wd-syneoshealth:/job/TWN-Taipei-Hybrid/Country-Regulatory-Specialist_25114623",
-   "group": "藥廠／CRO 官網",
-   "source": "Syneos Health",
-   "firstSeen": "2026-12-17",
-   "initial": false,
    "lastSeen": "2026-12-21"
   },
   "wd-syneoshealth:/job/Country-Regulatory-Specialist_25114615": {
@@ -9838,6 +9837,32 @@
    "initial": true,
    "lastSeen": "2026-12-21"
   },
+  "wd-medtronic:/job/Singapore-Singapore-Singapore/Clinical-Specialist_R79935-1": {
+   "src": "wd-medtronic",
+   "ext": "/job/Singapore-Singapore-Singapore/Clinical-Specialist_R79935-1",
+   "title": "臨床專科",
+   "company": "Medtronic",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Singapore-Singapore-Singapore/Clinical-Specialist_R79935-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-medtronic:/job/Singapore-Singapore-Singapore/Clinical-Specialist_R79935-1",
+   "group": "藥廠／CRO 官網",
+   "source": "Medtronic",
+   "firstSeen": "2026-12-21",
+   "initial": false,
+   "lastSeen": "2026-12-21"
+  },
   "wd-bdx:/job/USA-CA---Irvine-Laguna-Canyon/Staff-Machine-Learning-Engineer_R-558196-1": {
    "src": "wd-bdx",
    "ext": "/job/USA-CA---Irvine-Laguna-Canyon/Staff-Machine-Learning-Engineer_R-558196-1",
@@ -10233,18 +10258,18 @@
    "initial": false,
    "lastSeen": "2026-12-21"
   },
-  "wd-danaher:/job/The-Sr-Field-Application-Scientist--Cell-Culture-Automation_R1319908": {
+  "wd-danaher:/job/Product-Manager--Medical-Portfolio_R1325477": {
    "src": "wd-danaher",
-   "ext": "/job/The-Sr-Field-Application-Scientist--Cell-Culture-Automation_R1319908",
-   "title": "Sr. Field Application Scientist, Cell Culture Automation",
+   "ext": "/job/Product-Manager--Medical-Portfolio_R1325477",
+   "title": "Product Manager, Medical Portfolio",
    "company": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "location": "新加坡（新加坡）",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/The-Sr-Field-Application-Scientist--Cell-Culture-Automation_R1319908",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Product-Manager--Medical-Portfolio_R1325477",
    "salary": "",
    "posted": "",
    "snippet": "",
    "cats": [
-    "application"
+    "product"
    ],
    "bio": true,
    "level": "senior",
@@ -10252,10 +10277,10 @@
    "flow": false,
    "remote": false,
    "region": "overseas",
-   "id": "wd-danaher:/job/The-Sr-Field-Application-Scientist--Cell-Culture-Automation_R1319908",
+   "id": "wd-danaher:/job/Product-Manager--Medical-Portfolio_R1325477",
    "group": "儀器／試劑公司官網",
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "firstSeen": "2026-12-08",
+   "firstSeen": "2026-12-21",
    "initial": false,
    "lastSeen": "2026-12-21"
   },
@@ -10282,32 +10307,6 @@
    "group": "儀器／試劑公司官網",
    "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "firstSeen": "2026-12-18",
-   "initial": false,
-   "lastSeen": "2026-12-21"
-  },
-  "wd-danaher:/job/Singapore-Singapore/Director-Quality-Assurance---Microelectronics-APAC_R1324563": {
-   "src": "wd-danaher",
-   "ext": "/job/Singapore-Singapore/Director-Quality-Assurance---Microelectronics-APAC_R1324563",
-   "title": "Director Quality Assurance - Microelectronics/APAC",
-   "company": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "location": "Singapore, Singapore",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Singapore-Singapore/Director-Quality-Assurance---Microelectronics-APAC_R1324563",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-danaher:/job/Singapore-Singapore/Director-Quality-Assurance---Microelectronics-APAC_R1324563",
-   "group": "儀器／試劑公司官網",
-   "source": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "firstSeen": "2026-12-21",
    "initial": false,
    "lastSeen": "2026-12-21"
   },
@@ -15743,32 +15742,6 @@
    "initial": true,
    "lastSeen": "2026-12-21"
   },
-  "gh-healthverity:4082023008": {
-   "src": "gh-healthverity",
-   "ext": "4082023008",
-   "title": "Director, Corporate Strategy",
-   "company": "HealthVerity（RWE）",
-   "location": "Philadelphia, PA",
-   "url": "https://healthverity.com/careers/jobs/?gh_jid=4082023008",
-   "salary": "",
-   "posted": "2026-10-18",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-healthverity:4082023008",
-   "group": "歐美生技官網",
-   "source": "HealthVerity（RWE）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-21"
-  },
   "gh-healthverity:5395220008": {
    "src": "gh-healthverity",
    "ext": "5395220008",
@@ -16581,18 +16554,18 @@
    "group": "台灣就業通",
    "name": "台灣就業通（勞動部開放資料）",
    "ok": true,
-   "raw": 1881,
+   "raw": 1877,
    "kept": 2,
-   "lastOk": "2026-12-21T08:00",
+   "lastOk": "2026-12-21T18:00",
    "error": ""
   },
   "yourator": {
    "group": "Yourator",
    "name": "Yourator",
    "ok": true,
-   "raw": 399,
-   "kept": 42,
-   "lastOk": "2026-12-21T08:01",
+   "raw": 396,
+   "kept": 43,
+   "lastOk": "2026-12-21T18:01",
    "error": ""
   },
   "cde": {
@@ -16601,43 +16574,43 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-21T08:01",
+   "lastOk": "2026-12-21T18:01",
    "error": ""
   },
   "wd-iqvia": {
    "group": "藥廠／CRO 官網",
    "name": "IQVIA",
-   "ok": true,
+   "ok": false,
    "raw": 56,
    "kept": 29,
    "lastOk": "2026-12-21T08:02",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-parexel": {
    "group": "藥廠／CRO 官網",
    "name": "Parexel",
-   "ok": true,
+   "ok": false,
    "raw": 35,
    "kept": 32,
    "lastOk": "2026-12-21T08:02",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-fortrea": {
    "group": "藥廠／CRO 官網",
    "name": "Fortrea",
-   "ok": true,
+   "ok": false,
    "raw": 29,
    "kept": 24,
    "lastOk": "2026-12-21T08:02",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-syneoshealth": {
    "group": "藥廠／CRO 官網",
    "name": "Syneos Health",
    "ok": true,
-   "raw": 28,
-   "kept": 16,
-   "lastOk": "2026-12-21T08:03",
+   "raw": 26,
+   "kept": 15,
+   "lastOk": "2026-12-21T18:04",
    "error": ""
   },
   "wd-icon": {
@@ -16647,141 +16620,141 @@
    "raw": 53,
    "kept": 38,
    "lastOk": "2026-12-18T18:04",
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-thermofisher": {
    "group": "儀器／試劑公司官網",
    "name": "Thermo Fisher／PPD",
-   "ok": true,
+   "ok": false,
    "raw": 85,
    "kept": 18,
    "lastOk": "2026-12-21T08:04",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-pfizer": {
    "group": "藥廠／CRO 官網",
    "name": "Pfizer",
-   "ok": true,
+   "ok": false,
    "raw": 35,
    "kept": 10,
    "lastOk": "2026-12-21T08:04",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-msd": {
    "group": "藥廠／CRO 官網",
    "name": "MSD",
-   "ok": true,
+   "ok": false,
    "raw": 43,
    "kept": 5,
    "lastOk": "2026-12-21T08:04",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-jj": {
    "group": "藥廠／CRO 官網",
    "name": "Johnson & Johnson",
-   "ok": true,
+   "ok": false,
    "raw": 52,
    "kept": 25,
    "lastOk": "2026-12-21T08:05",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-amgen": {
    "group": "藥廠／CRO 官網",
    "name": "Amgen",
-   "ok": true,
+   "ok": false,
    "raw": 56,
    "kept": 22,
    "lastOk": "2026-12-21T08:05",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-gsk": {
    "group": "藥廠／CRO 官網",
    "name": "GSK",
-   "ok": true,
+   "ok": false,
    "raw": 57,
    "kept": 11,
    "lastOk": "2026-12-21T08:05",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-beigene": {
    "group": "藥廠／CRO 官網",
    "name": "BeiGene／BeOne",
-   "ok": true,
+   "ok": false,
    "raw": 34,
    "kept": 17,
    "lastOk": "2026-12-21T08:05",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-bristolmyerssquibb": {
    "group": "藥廠／CRO 官網",
    "name": "Bristol Myers Squibb",
-   "ok": true,
+   "ok": false,
    "raw": 21,
    "kept": 9,
    "lastOk": "2026-12-21T08:05",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-novartis": {
    "group": "藥廠／CRO 官網",
    "name": "Novartis",
-   "ok": true,
+   "ok": false,
    "raw": 38,
    "kept": 12,
    "lastOk": "2026-12-21T08:06",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-astrazeneca": {
    "group": "藥廠／CRO 官網",
    "name": "AstraZeneca",
-   "ok": true,
+   "ok": false,
    "raw": 46,
    "kept": 15,
    "lastOk": "2026-12-21T08:06",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-sanofi": {
    "group": "藥廠／CRO 官網",
    "name": "Sanofi",
-   "ok": true,
+   "ok": false,
    "raw": 48,
    "kept": 13,
    "lastOk": "2026-12-21T08:06",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-gilead": {
    "group": "藥廠／CRO 官網",
    "name": "Gilead",
-   "ok": true,
+   "ok": false,
    "raw": 22,
    "kept": 7,
    "lastOk": "2026-12-21T08:06",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-roche": {
    "group": "藥廠／CRO 官網",
    "name": "Roche",
-   "ok": true,
+   "ok": false,
    "raw": 50,
    "kept": 11,
    "lastOk": "2026-12-21T08:06",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-illumina": {
    "group": "藥廠／CRO 官網",
    "name": "Illumina",
-   "ok": true,
+   "ok": false,
    "raw": 40,
    "kept": 9,
    "lastOk": "2026-12-21T08:07",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-medtronic": {
    "group": "藥廠／CRO 官網",
    "name": "Medtronic",
    "ok": true,
-   "raw": 29,
-   "kept": 1,
-   "lastOk": "2026-12-21T08:07",
+   "raw": 30,
+   "kept": 2,
+   "lastOk": "2026-12-21T18:26",
    "error": ""
   },
   "gh-natera": {
@@ -16790,7 +16763,7 @@
    "ok": true,
    "raw": 202,
    "kept": 46,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -16799,7 +16772,7 @@
    "ok": true,
    "raw": 38,
    "kept": 14,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -16808,7 +16781,7 @@
    "ok": true,
    "raw": 28,
    "kept": 11,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-komodohealth": {
@@ -16817,7 +16790,7 @@
    "ok": true,
    "raw": 18,
    "kept": 1,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-abcellera": {
@@ -16826,7 +16799,7 @@
    "ok": true,
    "raw": 39,
    "kept": 18,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
@@ -16835,16 +16808,16 @@
    "ok": true,
    "raw": 137,
    "kept": 80,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-healthverity": {
    "group": "歐美生技官網",
    "name": "HealthVerity（RWE）",
    "ok": true,
-   "raw": 14,
-   "kept": 3,
-   "lastOk": "2026-12-21T08:09",
+   "raw": 13,
+   "kept": 2,
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-truveta": {
@@ -16853,7 +16826,7 @@
    "ok": true,
    "raw": 35,
    "kept": 7,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-pathai": {
@@ -16862,7 +16835,7 @@
    "ok": true,
    "raw": 19,
    "kept": 6,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-freenome": {
@@ -16871,7 +16844,7 @@
    "ok": true,
    "raw": 29,
    "kept": 8,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
@@ -16880,7 +16853,7 @@
    "ok": true,
    "raw": 23,
    "kept": 6,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   },
   "wd-bdx": {
@@ -16889,7 +16862,7 @@
    "ok": true,
    "raw": 30,
    "kept": 4,
-   "lastOk": "2026-12-21T08:07",
+   "lastOk": "2026-12-21T18:27",
    "error": ""
   },
   "wd-danaher": {
@@ -16897,8 +16870,8 @@
    "name": "Danaher（Beckman Coulter、Leica、Cytiva…）",
    "ok": true,
    "raw": 63,
-   "kept": 14,
-   "lastOk": "2026-12-21T08:08",
+   "kept": 13,
+   "lastOk": "2026-12-21T18:28",
    "error": ""
   },
   "wd-agilent": {
@@ -16907,7 +16880,7 @@
    "ok": true,
    "raw": 57,
    "kept": 14,
-   "lastOk": "2026-12-21T08:08",
+   "lastOk": "2026-12-21T18:31",
    "error": ""
   },
   "wd-biotechne": {
@@ -16916,17 +16889,17 @@
    "ok": true,
    "raw": 27,
    "kept": 5,
-   "lastOk": "2026-12-21T08:08",
+   "lastOk": "2026-12-21T18:31",
    "error": ""
   },
   "wd-abbott": {
    "group": "儀器／試劑公司官網",
    "name": "Abbott",
-   "ok": true,
+   "ok": false,
    "raw": 70,
    "kept": 19,
    "lastOk": "2026-12-21T08:09",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gh-parsebiosciences": {
    "group": "歐美生技官網",
@@ -16934,7 +16907,7 @@
    "ok": true,
    "raw": 11,
    "kept": 2,
-   "lastOk": "2026-12-21T08:09",
+   "lastOk": "2026-12-21T18:33",
    "error": ""
   }
  }
