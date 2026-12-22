@@ -1005,7 +1005,7 @@
    "url": "https://www.yourator.co/companies/Cathay-Financial-Holding/jobs/19756",
    "salary": "面議（經常性薪資達4萬元）",
    "posted": "",
-   "snippet": "一天內更新 AI MachineLearning DeepLearning Data Scientist Research developer",
+   "snippet": "一週內更新 AI MachineLearning DeepLearning Data Scientist Research developer",
    "cats": [
     "data"
    ],
@@ -6939,124 +6939,17 @@
    "initial": true,
    "lastSeen": "2026-12-22"
   },
-  "wd-gsk:/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1": {
+  "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Senior-Statistician-Global-MSAT_451196-1": {
    "src": "wd-gsk",
-   "ext": "/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1",
-   "title": "Associate Director, Global Real-World Evidence and Health Outcomes Research, OPAV, Pipeline & Above Brand Vaccines",
-   "company": "GSK",
-   "location": "GSK HQ / GSK Asia House / Upper Providence（混合（遠端和現場)）",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1",
-   "salary": "",
-   "posted": "2026-12-17",
-   "snippet": "The CPO organization partners closely with R&D and Commercial to translate cutting-edge science into measurable health outcomes, grounded in the patient voice and external insights from healthcare systems and decisionmak…",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": true,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "detail": true,
-   "id": "wd-gsk:/job/GSK-HQ/Associate-Director--Global-Real-World-Evidence-and-Health-Outcomes-Research_453315-1",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-18",
-   "initial": false,
-   "lastSeen": "2026-12-22"
-  },
-  "wd-gsk:/job/UK--London--New-Oxford-Street/Senior--AI-Product-Manager--ModelHub---Fixed-Term-Contract_449775": {
-   "src": "wd-gsk",
-   "ext": "/job/UK--London--New-Oxford-Street/Senior--AI-Product-Manager--ModelHub---Fixed-Term-Contract_449775",
-   "title": "Senior, AI Product Manager, ModelHub - Fixed Term Contract",
-   "company": "GSK",
-   "location": "UK – London – New Oxford Street",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Senior--AI-Product-Manager--ModelHub---Fixed-Term-Contract_449775",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/UK--London--New-Oxford-Street/Senior--AI-Product-Manager--ModelHub---Fixed-Term-Contract_449775",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-22",
-   "initial": false,
-   "lastSeen": "2026-12-22"
-  },
-  "wd-gsk:/job/Panama---Panamas-Capital---Ciudad-de-Panama/Alliance-Manager-CARICAM_453262": {
-   "src": "wd-gsk",
-   "ext": "/job/Panama---Panamas-Capital---Ciudad-de-Panama/Alliance-Manager-CARICAM_453262",
-   "title": "Alliance Manager CARICAM",
-   "company": "GSK",
-   "location": "Panama - Panama's Capital - Ciudad de Panama",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Panama---Panamas-Capital---Ciudad-de-Panama/Alliance-Manager-CARICAM_453262",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/Panama---Panamas-Capital---Ciudad-de-Panama/Alliance-Manager-CARICAM_453262",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-22",
-   "initial": false,
-   "lastSeen": "2026-12-22"
-  },
-  "wd-gsk:/job/Poznan-Grunwaldzka/Regulatory-Manager--Delivery---CMC-RA-Excellence--New-Registration_452791-1": {
-   "src": "wd-gsk",
-   "ext": "/job/Poznan-Grunwaldzka/Regulatory-Manager--Delivery---CMC-RA-Excellence--New-Registration_452791-1",
-   "title": "Regulatory Manager, Delivery - CMC RA Excellence, New Registration",
-   "company": "GSK",
-   "location": "Poznan Grunwaldzka / Warsaw Rzymowskiego 53（混合（遠端和現場)）",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Poznan-Grunwaldzka/Regulatory-Manager--Delivery---CMC-RA-Excellence--New-Registration_452791-1",
-   "salary": "",
-   "posted": "2026-12-21",
-   "snippet": "Regulatory Project Manager, New Registration CMC, CMC Excellence Within the CMC RA group, the New Registration CMC team bring together the operational and execution aspects for key regulatory deliverables such as new mar…",
-   "cats": [
-    "regulatory"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": true,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "detail": true,
-   "id": "wd-gsk:/job/Poznan-Grunwaldzka/Regulatory-Manager--Delivery---CMC-RA-Excellence--New-Registration_452791-1",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-22",
-   "initial": false,
-   "lastSeen": "2026-12-22"
-  },
-  "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742": {
-   "src": "wd-gsk",
-   "ext": "/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
-   "title": "Senior Analyst/Lead/Senior Lead -Quality Regulatory Intelligence",
+   "ext": "/job/Bengaluru-Luxor-North-Tower/Senior-Statistician-Global-MSAT_451196-1",
+   "title": "Senior Statistician Global MSAT",
    "company": "GSK",
    "location": "Bengaluru Luxor North Tower",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Statistician-Global-MSAT_451196-1",
    "salary": "",
    "posted": "",
    "snippet": "",
    "cats": [
-    "regulatory",
     "data"
    ],
    "bio": true,
@@ -7065,46 +6958,20 @@
    "flow": false,
    "remote": false,
    "region": "overseas",
-   "id": "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Senior-Analyst-Lead-Senior-Lead--Quality-Regulatory-Intelligence_452742",
+   "id": "wd-gsk:/job/Bengaluru-Luxor-North-Tower/Senior-Statistician-Global-MSAT_451196-1",
    "group": "藥廠／CRO 官網",
    "source": "GSK",
    "firstSeen": "2026-12-22",
    "initial": false,
    "lastSeen": "2026-12-22"
   },
-  "wd-gsk:/job/Netherlands---Amersfoort/Scientific-Education-Program-Manager_453669-1": {
+  "wd-gsk:/job/Warsaw/Data-Management-Quality-Lead--Data-Lead-_452688-2": {
    "src": "wd-gsk",
-   "ext": "/job/Netherlands---Amersfoort/Scientific-Education-Program-Manager_453669-1",
-   "title": "Scientific Education Program Manager",
+   "ext": "/job/Warsaw/Data-Management-Quality-Lead--Data-Lead-_452688-2",
+   "title": "Data Management Quality Lead (Data Lead)",
    "company": "GSK",
-   "location": "Netherlands - Amersfoort",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Netherlands---Amersfoort/Scientific-Education-Program-Manager_453669-1",
-   "salary": "",
-   "posted": "",
-   "snippet": "",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "wd-gsk:/job/Netherlands---Amersfoort/Scientific-Education-Program-Manager_453669-1",
-   "group": "藥廠／CRO 官網",
-   "source": "GSK",
-   "firstSeen": "2026-12-22",
-   "initial": false,
-   "lastSeen": "2026-12-22"
-  },
-  "wd-gsk:/job/Pakistan---Sindh---Karachi/Demand-Analyst_453467-1": {
-   "src": "wd-gsk",
-   "ext": "/job/Pakistan---Sindh---Karachi/Demand-Analyst_453467-1",
-   "title": "Demand Analyst",
-   "company": "GSK",
-   "location": "Pakistan - Sindh - Karachi",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Pakistan---Sindh---Karachi/Demand-Analyst_453467-1",
+   "location": "Warsaw",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Warsaw/Data-Management-Quality-Lead--Data-Lead-_452688-2",
    "salary": "",
    "posted": "",
    "snippet": "",
@@ -7112,12 +6979,12 @@
     "data"
    ],
    "bio": true,
-   "level": "mid",
+   "level": "senior",
    "phd": false,
    "flow": false,
    "remote": false,
    "region": "overseas",
-   "id": "wd-gsk:/job/Pakistan---Sindh---Karachi/Demand-Analyst_453467-1",
+   "id": "wd-gsk:/job/Warsaw/Data-Management-Quality-Lead--Data-Lead-_452688-2",
    "group": "藥廠／CRO 官網",
    "source": "GSK",
    "firstSeen": "2026-12-22",
@@ -7149,12 +7016,12 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Taipei-Xinyi/Manager--Regulatory-Affairs--Taiwan-_R37272-1": {
    "src": "wd-beigene",
    "ext": "/job/Taipei-Xinyi/Manager--Regulatory-Affairs--Taiwan-_R37272-1",
-   "title": "Manager, Regulatory Affairs (Taiwan)",
+   "title": "Associate Manager, Regulatory Affairs (Taiwan)",
    "company": "BeiGene／BeOne",
    "location": "Taipei Xinyi",
    "url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Taipei-Xinyi/Manager--Regulatory-Affairs--Taiwan-_R37272-1",
@@ -7176,7 +7043,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Taipei-Xinyi/XMLNAME--Senior--Associate--Clinical-Site-Budget-Planning_R35980": {
    "src": "wd-beigene",
@@ -7203,7 +7070,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Taipei-Neihu/XMLNAME--Senior--Specialist---Associate-Manager-of-Site-Operation--Strategy-Planning-and-Operation_R37444": {
    "src": "wd-beigene",
@@ -7230,61 +7097,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
-  },
-  "wd-beigene:/job/Taipei-Xinyi/Product-Manager_R38544": {
-   "src": "wd-beigene",
-   "ext": "/job/Taipei-Xinyi/Product-Manager_R38544",
-   "title": "Product Manager",
-   "company": "BeiGene／BeOne",
-   "location": "Taipei Xinyi",
-   "url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Taipei-Xinyi/Product-Manager_R38544",
-   "salary": "",
-   "posted": "2026-12-15",
-   "snippet": "About us BeOne is a global oncology company that is discovering and developing innovative treatments that are more affordable and accessible to cancer patients worldwide. With a broad portfolio, we are expediting develop…",
-   "cats": [
-    "product"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "taipei",
-   "detail": true,
-   "id": "wd-beigene:/job/Taipei-Xinyi/Product-Manager_R38544",
-   "group": "藥廠／CRO 官網",
-   "source": "BeiGene／BeOne",
-   "firstSeen": "2026-12-16",
-   "initial": false,
-   "lastSeen": "2026-12-21"
-  },
-  "wd-beigene:/job/Singapore/Senior-Manager--Clinical-Site-Budget-Planning_R37870": {
-   "src": "wd-beigene",
-   "ext": "/job/Singapore/Senior-Manager--Clinical-Site-Budget-Planning_R37870",
-   "title": "(Senior) Manager, Clinical Site Budget Planning",
-   "company": "BeiGene／BeOne",
-   "location": "Singapore / Malaysia - Home Office",
-   "url": "https://beigene.wd5.myworkdayjobs.com/BeiGene/job/Singapore/Senior-Manager--Clinical-Site-Budget-Planning_R37870",
-   "salary": "",
-   "posted": "2026-12-17",
-   "snippet": "About us BeOne is a global oncology company that is discovering and developing innovative treatments that are more affordable and accessible to cancer patients worldwide. With a broad portfolio, we are expediting develop…",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "detail": true,
-   "id": "wd-beigene:/job/Singapore/Senior-Manager--Clinical-Site-Budget-Planning_R37870",
-   "group": "藥廠／CRO 官網",
-   "source": "BeiGene／BeOne",
-   "firstSeen": "2026-12-17",
-   "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Malaysia---Home-Office/XMLNAME--Senior--Associate--Clinical-Site-Budget-Planning_R36487": {
    "src": "wd-beigene",
@@ -7311,7 +7124,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Sydney/Associate-Director--Market-Access---Pricing--JAPAC_R37114-1": {
    "src": "wd-beigene",
@@ -7338,7 +7151,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Malaysia---Home-Office/XMLNAME--Senior--Associate--Clinical-Site-Budget-Planning_R37873": {
    "src": "wd-beigene",
@@ -7365,7 +7178,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Brazil-Remote/Senior-Clinical-Research-Associate_R37793": {
    "src": "wd-beigene",
@@ -7391,7 +7204,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/So-Paulo/Associate-Director--Strategic-Market-Access--Sao-Paulo_R37735": {
    "src": "wd-beigene",
@@ -7417,7 +7230,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Warsaw/Project-Manager--Finance-Technology-Solutions_R35234": {
    "src": "wd-beigene",
@@ -7443,7 +7256,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Turkey-Remote/Clinical-Research-Associate_R37903": {
    "src": "wd-beigene",
@@ -7469,7 +7282,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Germany-Remote/Senior-Clinical-Research-Associate_R37318": {
    "src": "wd-beigene",
@@ -7495,7 +7308,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Turkey-Remote/Senior-Clinical-Research-Associate_R37904": {
    "src": "wd-beigene",
@@ -7521,7 +7334,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-16",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Vietnam/Medical-Affairs-Manager--Solid-Tumor--Vietnam_R38510": {
    "src": "wd-beigene",
@@ -7547,7 +7360,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-beigene:/job/Brazil-Remote/Medical-Science-Liaison---Sao-Paulo-and-South-Region--POA-and-Region-_R37516": {
    "src": "wd-beigene",
@@ -7573,7 +7386,7 @@
    "source": "BeiGene／BeOne",
    "firstSeen": "2026-12-19",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-bristolmyerssquibb:/job/Singapore---SG/Director--Regional-Medical-Lead--RML--APAC--Neuroscience_R1608023": {
    "src": "wd-bristolmyerssquibb",
@@ -9360,7 +9173,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-20",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/US---California---San-Diego/Director--Global-Market-Access-Strategy---Oncology--Remote-_43611-JOB": {
    "src": "wd-illumina",
@@ -9388,7 +9201,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/France---Remote/Senior-Manager--BioInsight-Business-Development_43785-JOB-1": {
    "src": "wd-illumina",
@@ -9416,7 +9229,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/England---Remote/Senior-Bioinformatics-Scientist_43634-JOB": {
    "src": "wd-illumina",
@@ -9443,7 +9256,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-19",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/US---Remote/Director--Market-Access---Commercial-Coverage---Reimbursement_43686-JOB": {
    "src": "wd-illumina",
@@ -9469,7 +9282,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/US---Remote/Sr-Staff-Software-Technical-Product-Manager---AI_43905-JOB": {
    "src": "wd-illumina",
@@ -9495,7 +9308,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/Mexico---Remote/CRM-Senior-Business-Systems-Analyst_43006-JOB": {
    "src": "wd-illumina",
@@ -9522,7 +9335,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/US---California---Southern---Remote/Associate-Director--Digital-Analytics---Data-Integration_43824-JOB": {
    "src": "wd-illumina",
@@ -9549,7 +9362,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-illumina:/job/US---Florida---Remote/SrStaff-Medical-Science-Liaison---Oncology_43645-JOB": {
    "src": "wd-illumina",
@@ -9576,7 +9389,7 @@
    "source": "Illumina",
    "firstSeen": "2026-12-08",
    "initial": true,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-medtronic:/job/Singapore-Singapore-Singapore/Business-Process-Improvement-Analyst_R77185-1": {
    "src": "wd-medtronic",
@@ -10048,7 +9861,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/China-Remote-Location-Shanghai/Field-Application-Scientist_4040521": {
    "src": "wd-agilent",
@@ -10075,7 +9888,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/Germany-Remote-Location-Waldbronn/Field-Application-Scientist---Flow-cytometry-M-F-D_4038233": {
    "src": "wd-agilent",
@@ -10102,7 +9915,33 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
+  },
+  "wd-agilent:/job/UK-Cheadle/Application-Specialist-Manager---Liquid-Chromatography---Mass-Spectrometry--LC-MS-_4041155": {
+   "src": "wd-agilent",
+   "ext": "/job/UK-Cheadle/Application-Specialist-Manager---Liquid-Chromatography---Mass-Spectrometry--LC-MS-_4041155",
+   "title": "Application Specialist Manager – Liquid Chromatography & Mass Spectrometry (LC-MS)",
+   "company": "Agilent",
+   "location": "UK-Cheadle",
+   "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/UK-Cheadle/Application-Specialist-Manager---Liquid-Chromatography---Mass-Spectrometry--LC-MS-_4041155",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "application"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-agilent:/job/UK-Cheadle/Application-Specialist-Manager---Liquid-Chromatography---Mass-Spectrometry--LC-MS-_4041155",
+   "group": "儀器／試劑公司官網",
+   "source": "Agilent",
+   "firstSeen": "2026-12-22",
+   "initial": false,
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/Singapore-Yishun/AI---Data-Scientist---Smart-Manufacturing_4039673-1": {
    "src": "wd-agilent",
@@ -10128,7 +9967,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/US-CA-Carpinteria/CLIA-Laboratory-Manager---Anatomic-Pathology_4035903": {
    "src": "wd-agilent",
@@ -10154,7 +9993,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/India-Hyderabad-Unit-202/Field-Service-Application-Engineer_4040580": {
    "src": "wd-agilent",
@@ -10180,7 +10019,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/China-Shanghai/Field-Service-Application-Engineer_4041097": {
    "src": "wd-agilent",
@@ -10206,7 +10045,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-14",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/UK-Remote-Location-Cheadle/Field-Service-Application-Engineer---Atomic-Spectroscopy_4040858": {
    "src": "wd-agilent",
@@ -10233,7 +10072,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/US-IL-Chicago/Application-Engineer_4040775": {
    "src": "wd-agilent",
@@ -10260,7 +10099,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/India-New-Delhi/Lab-Informatics-Application-Engineer_4039984": {
    "src": "wd-agilent",
@@ -10287,7 +10126,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/US-MA-Boston/Field-Project-Manager_4040023-1": {
    "src": "wd-agilent",
@@ -10313,7 +10152,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/Singapore-Yishun/Marketing-Program-Manager--Singapore_4040803": {
    "src": "wd-agilent",
@@ -10339,7 +10178,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/Singapore-Yishun/Global-Trade-Data-Analyst_4037251": {
    "src": "wd-agilent",
@@ -10365,7 +10204,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-agilent:/job/Singapore-Yishun/Business-Development-Manager---Performance-Chemistries_4040769": {
    "src": "wd-agilent",
@@ -10391,7 +10230,7 @@
    "source": "Agilent",
    "firstSeen": "2026-12-18",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-biotechne:/job/Newark-CA/Applications-Scientist_JR102162-1": {
    "src": "wd-biotechne",
@@ -10549,7 +10388,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/Taiwan----Taipei----Mingsheng-Commercial-Building/XMLNAME--Assistant--Product-Manager_31169369": {
    "src": "wd-abbott",
@@ -10576,7 +10415,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States---California---Pomona/Technical-Support-Scientist_31165798-1": {
    "src": "wd-abbott",
@@ -10602,7 +10441,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/Philippines---Taguig-City/Application-Technical-Specialist_31168888": {
    "src": "wd-abbott",
@@ -10628,7 +10467,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Sylmar--15900-Valley-View-Court/Senior-Clinical-Scientist_31164014-1": {
    "src": "wd-abbott",
@@ -10654,7 +10493,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States---California---Santa-Clara/Staff-Scientist---Real-World-Evidence_31166217-1": {
    "src": "wd-abbott",
@@ -10680,7 +10519,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-19",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States---California---San-Diego/Associate-Principal-Bioinformatics-Scientist_35000071-1": {
    "src": "wd-abbott",
@@ -10706,7 +10545,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States---Illinois---Lake-Forest/Marketing---Applications-Manager-AMS---Digital-Health-Solutions_31165991-1": {
    "src": "wd-abbott",
@@ -10732,7 +10571,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-13",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst_31168145-1": {
    "src": "wd-abbott",
@@ -10758,7 +10597,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst_31168147-1": {
    "src": "wd-abbott",
@@ -10784,7 +10623,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Senior-Application-Analyst_31161667-1": {
    "src": "wd-abbott",
@@ -10810,7 +10649,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Senior-Application-Analyst---Epic-Environments_31161669": {
    "src": "wd-abbott",
@@ -10836,7 +10675,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Senior-Application-Analyst---Epic-Environments_31165282-1": {
    "src": "wd-abbott",
@@ -10862,7 +10701,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst---Epic-Beaker---EpicCare-Link_31167289": {
    "src": "wd-abbott",
@@ -10888,7 +10727,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-17",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/United-States--Madison--1-Exact-Lane/Application-Analyst---Epic-Beaker---EpicCare-Link_31167290-1": {
    "src": "wd-abbott",
@@ -10914,7 +10753,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-18",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/Singapore/Director--Business-Development-APAC_31163408": {
    "src": "wd-abbott",
@@ -10940,7 +10779,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/Singapore/Product-Specialist_31165845": {
    "src": "wd-abbott",
@@ -10966,7 +10805,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/Singapore/Product-Manager---Adult-Nutrition_31166261": {
    "src": "wd-abbott",
@@ -10992,7 +10831,33 @@
    "source": "Abbott",
    "firstSeen": "2026-12-08",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
+  },
+  "wd-abbott:/job/Singapore/Lab-Analyst-I--Micro-_31168232-1": {
+   "src": "wd-abbott",
+   "ext": "/job/Singapore/Lab-Analyst-I--Micro-_31168232-1",
+   "title": "Lab Analyst I (Micro)",
+   "company": "Abbott",
+   "location": "Singapore",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Singapore/Lab-Analyst-I--Micro-_31168232-1",
+   "salary": "",
+   "posted": "",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "entry",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "wd-abbott:/job/Singapore/Lab-Analyst-I--Micro-_31168232-1",
+   "group": "儀器／試劑公司官網",
+   "source": "Abbott",
+   "firstSeen": "2026-12-22",
+   "initial": false,
+   "lastSeen": "2026-12-22"
   },
   "wd-abbott:/job/Singapore/Market-Access-Director_31168689": {
    "src": "wd-abbott",
@@ -11018,7 +10883,7 @@
    "source": "Abbott",
    "firstSeen": "2026-12-18",
    "initial": false,
-   "lastSeen": "2026-12-21"
+   "lastSeen": "2026-12-22"
   },
   "gh-natera:6183733004": {
    "src": "gh-natera",
@@ -11280,32 +11145,6 @@
    "initial": true,
    "lastSeen": "2026-12-22"
   },
-  "gh-natera:6250248004": {
-   "src": "gh-natera",
-   "ext": "6250248004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6250248004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6250248004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-22"
-  },
   "gh-natera:6239427004": {
    "src": "gh-natera",
    "ext": "6239427004",
@@ -11332,13 +11171,13 @@
    "initial": true,
    "lastSeen": "2026-12-22"
   },
-  "gh-natera:6233380004": {
+  "gh-natera:6250248004": {
    "src": "gh-natera",
-   "ext": "6233380004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
+   "ext": "6250248004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist",
    "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6233380004",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6250248004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11349,9 +11188,9 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": true,
+   "remote": false,
    "region": "overseas",
-   "id": "gh-natera:6233380004",
+   "id": "gh-natera:6250248004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11384,13 +11223,13 @@
    "initial": true,
    "lastSeen": "2026-12-22"
   },
-  "gh-natera:6250688004": {
+  "gh-natera:6233380004": {
    "src": "gh-natera",
-   "ext": "6250688004",
-   "title": "Lead Biostatistician (IVD Analytical)",
+   "ext": "6233380004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
    "company": "Natera",
    "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6233380004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11403,7 +11242,7 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-natera:6250688004",
+   "id": "gh-natera:6233380004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11430,6 +11269,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6253508004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-22"
+  },
+  "gh-natera:6250688004": {
+   "src": "gh-natera",
+   "ext": "6250688004",
+   "title": "Lead Biostatistician (IVD Analytical)",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6250688004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -16346,18 +16211,18 @@
    "group": "台灣就業通",
    "name": "台灣就業通（勞動部開放資料）",
    "ok": true,
-   "raw": 1867,
+   "raw": 1885,
    "kept": 2,
-   "lastOk": "2026-12-22T08:00",
+   "lastOk": "2026-12-22T18:00",
    "error": ""
   },
   "yourator": {
    "group": "Yourator",
    "name": "Yourator",
    "ok": true,
-   "raw": 397,
+   "raw": 401,
    "kept": 43,
-   "lastOk": "2026-12-22T08:01",
+   "lastOk": "2026-12-22T18:01",
    "error": ""
   },
   "cde": {
@@ -16366,7 +16231,7 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-22T08:01",
+   "lastOk": "2026-12-22T18:01",
    "error": ""
   },
   "wd-iqvia": {
@@ -16375,26 +16240,26 @@
    "ok": true,
    "raw": 57,
    "kept": 29,
-   "lastOk": "2026-12-22T08:01",
+   "lastOk": "2026-12-22T18:03",
    "error": ""
   },
   "wd-parexel": {
    "group": "藥廠／CRO 官網",
    "name": "Parexel",
-   "ok": true,
+   "ok": false,
    "raw": 35,
    "kept": 32,
    "lastOk": "2026-12-22T08:02",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-fortrea": {
    "group": "藥廠／CRO 官網",
    "name": "Fortrea",
-   "ok": true,
+   "ok": false,
    "raw": 27,
    "kept": 23,
    "lastOk": "2026-12-22T08:03",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-syneoshealth": {
    "group": "藥廠／CRO 官網",
@@ -16402,7 +16267,7 @@
    "ok": true,
    "raw": 26,
    "kept": 15,
-   "lastOk": "2026-12-22T08:03",
+   "lastOk": "2026-12-22T18:05",
    "error": ""
   },
   "wd-icon": {
@@ -16426,29 +16291,29 @@
   "wd-pfizer": {
    "group": "藥廠／CRO 官網",
    "name": "Pfizer",
-   "ok": true,
+   "ok": false,
    "raw": 36,
    "kept": 10,
    "lastOk": "2026-12-22T08:07",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-msd": {
    "group": "藥廠／CRO 官網",
    "name": "MSD",
-   "ok": true,
+   "ok": false,
    "raw": 43,
    "kept": 5,
    "lastOk": "2026-12-22T08:08",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-jj": {
    "group": "藥廠／CRO 官網",
    "name": "Johnson & Johnson",
-   "ok": true,
+   "ok": false,
    "raw": 52,
    "kept": 20,
    "lastOk": "2026-12-22T08:09",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-amgen": {
    "group": "藥廠／CRO 官網",
@@ -16463,19 +16328,19 @@
    "group": "藥廠／CRO 官網",
    "name": "GSK",
    "ok": true,
-   "raw": 53,
-   "kept": 8,
-   "lastOk": "2026-12-22T08:10",
+   "raw": 46,
+   "kept": 3,
+   "lastOk": "2026-12-22T18:14",
    "error": ""
   },
   "wd-beigene": {
    "group": "藥廠／CRO 官網",
    "name": "BeiGene／BeOne",
-   "ok": false,
-   "raw": 34,
-   "kept": 17,
-   "lastOk": "2026-12-21T08:05",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "raw": 32,
+   "kept": 15,
+   "lastOk": "2026-12-22T18:14",
+   "error": ""
   },
   "wd-bristolmyerssquibb": {
    "group": "藥廠／CRO 官網",
@@ -16483,7 +16348,7 @@
    "ok": true,
    "raw": 21,
    "kept": 9,
-   "lastOk": "2026-12-22T08:14",
+   "lastOk": "2026-12-22T18:16",
    "error": ""
   },
   "wd-novartis": {
@@ -16534,28 +16399,28 @@
   "wd-illumina": {
    "group": "藥廠／CRO 官網",
    "name": "Illumina",
-   "ok": false,
+   "ok": true,
    "raw": 40,
    "kept": 9,
-   "lastOk": "2026-12-21T08:07",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "lastOk": "2026-12-22T18:26",
+   "error": ""
   },
   "wd-medtronic": {
    "group": "藥廠／CRO 官網",
    "name": "Medtronic",
-   "ok": true,
+   "ok": false,
    "raw": 30,
    "kept": 2,
    "lastOk": "2026-12-22T08:22",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "gh-natera": {
    "group": "歐美生技官網",
    "name": "Natera",
    "ok": true,
-   "raw": 211,
+   "raw": 210,
    "kept": 46,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -16564,7 +16429,7 @@
    "ok": true,
    "raw": 38,
    "kept": 14,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -16573,7 +16438,7 @@
    "ok": true,
    "raw": 28,
    "kept": 11,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-komodohealth": {
@@ -16582,7 +16447,7 @@
    "ok": true,
    "raw": 22,
    "kept": 5,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-abcellera": {
@@ -16591,7 +16456,7 @@
    "ok": true,
    "raw": 39,
    "kept": 18,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
@@ -16600,7 +16465,7 @@
    "ok": true,
    "raw": 138,
    "kept": 80,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-healthverity": {
@@ -16609,7 +16474,7 @@
    "ok": true,
    "raw": 13,
    "kept": 2,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-truveta": {
@@ -16618,7 +16483,7 @@
    "ok": true,
    "raw": 35,
    "kept": 7,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-pathai": {
@@ -16627,7 +16492,7 @@
    "ok": true,
    "raw": 18,
    "kept": 5,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-freenome": {
@@ -16636,7 +16501,7 @@
    "ok": true,
    "raw": 29,
    "kept": 8,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
@@ -16645,35 +16510,35 @@
    "ok": true,
    "raw": 25,
    "kept": 6,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   },
   "wd-bdx": {
    "group": "儀器／試劑公司官網",
    "name": "BD",
-   "ok": true,
+   "ok": false,
    "raw": 31,
    "kept": 2,
    "lastOk": "2026-12-22T08:24",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-danaher": {
    "group": "儀器／試劑公司官網",
    "name": "Danaher（Beckman Coulter、Leica、Cytiva…）",
-   "ok": true,
+   "ok": false,
    "raw": 63,
    "kept": 13,
    "lastOk": "2026-12-22T08:25",
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "wd-agilent": {
    "group": "儀器／試劑公司官網",
    "name": "Agilent",
-   "ok": false,
+   "ok": true,
    "raw": 57,
-   "kept": 14,
-   "lastOk": "2026-12-21T18:31",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "kept": 15,
+   "lastOk": "2026-12-22T18:32",
+   "error": ""
   },
   "wd-biotechne": {
    "group": "儀器／試劑公司官網",
@@ -16681,17 +16546,17 @@
    "ok": true,
    "raw": 27,
    "kept": 5,
-   "lastOk": "2026-12-22T08:28",
+   "lastOk": "2026-12-22T18:35",
    "error": ""
   },
   "wd-abbott": {
    "group": "儀器／試劑公司官網",
    "name": "Abbott",
-   "ok": false,
-   "raw": 70,
-   "kept": 19,
-   "lastOk": "2026-12-21T08:09",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "raw": 72,
+   "kept": 20,
+   "lastOk": "2026-12-22T18:38",
+   "error": ""
   },
   "gh-parsebiosciences": {
    "group": "歐美生技官網",
@@ -16699,7 +16564,7 @@
    "ok": true,
    "raw": 11,
    "kept": 2,
-   "lastOk": "2026-12-22T08:31",
+   "lastOk": "2026-12-22T18:38",
    "error": ""
   }
  }
