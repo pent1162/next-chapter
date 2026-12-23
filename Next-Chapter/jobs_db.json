@@ -736,32 +736,6 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "yourator:46447": {
-   "src": "yourator",
-   "ext": "46447",
-   "title": "【TPD0803】Data Analyst",
-   "company": "SHOPLINE 商線科技股份有限公司",
-   "location": "臺北市",
-   "url": "https://www.yourator.co/companies/shopline/jobs/46447",
-   "salary": "面議（經常性薪資達4萬元）",
-   "posted": "",
-   "snippet": "一個月內更新 Data Analyst",
-   "cats": [
-    "data"
-   ],
-   "bio": false,
-   "level": "mid",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "taipei",
-   "id": "yourator:46447",
-   "group": "Yourator",
-   "source": "Yourator",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-23"
-  },
   "yourator:47348": {
    "src": "yourator",
    "ext": "47348",
@@ -840,6 +814,32 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
+  "yourator:49652": {
+   "src": "yourator",
+   "ext": "49652",
+   "title": "OPPO_運營管理/數據分析專員",
+   "company": "薩摩亞商新茂環球有限公司台灣分公司",
+   "location": "臺北市",
+   "url": "https://www.yourator.co/companies/oppo/jobs/49652",
+   "salary": "面議（經常性薪資達4萬元）",
+   "posted": "",
+   "snippet": "一天內更新",
+   "cats": [
+    "data"
+   ],
+   "bio": false,
+   "level": "mid",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "taipei",
+   "id": "yourator:49652",
+   "group": "Yourator",
+   "source": "Yourator",
+   "firstSeen": "2026-12-23",
+   "initial": false,
+   "lastSeen": "2026-12-23"
+  },
   "yourator:38419": {
    "src": "yourator",
    "ext": "38419",
@@ -849,7 +849,7 @@
    "url": "https://www.yourator.co/companies/anchorfilmtw/jobs/38419",
    "salary": "NT$ 31,000 - 60,000 (月薪)",
    "posted": "",
-   "snippet": "一天內更新 數位行銷",
+   "snippet": "一週內更新 數位行銷",
    "cats": [
     "data"
    ],
@@ -1135,7 +1135,7 @@
    "url": "https://www.yourator.co/companies/jkopay/jobs/48737",
    "salary": "面議（經常性薪資達4萬元）",
    "posted": "",
-   "snippet": "一天內更新",
+   "snippet": "一週內更新",
    "cats": [
     "data"
    ],
@@ -11121,32 +11121,6 @@
    "initial": false,
    "lastSeen": "2026-12-23"
   },
-  "gh-natera:6270547004": {
-   "src": "gh-natera",
-   "ext": "6270547004",
-   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
-   "salary": "",
-   "posted": "2026-12-07",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "lead",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6270547004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-23"
-  },
   "gh-natera:6268558004": {
    "src": "gh-natera",
    "ext": "6268558004",
@@ -11167,6 +11141,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6268558004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-23"
+  },
+  "gh-natera:6270547004": {
+   "src": "gh-natera",
+   "ext": "6270547004",
+   "title": "Associate Director of Bioinformatics (Oncology Algorithms)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6270547004",
+   "salary": "",
+   "posted": "2026-12-07",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "lead",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6270547004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11303,32 +11303,6 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-natera:6233380004": {
-   "src": "gh-natera",
-   "ext": "6233380004",
-   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
-   "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6233380004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-natera:6233380004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-23"
-  },
   "gh-natera:6236212004": {
    "src": "gh-natera",
    "ext": "6236212004",
@@ -11355,13 +11329,13 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-natera:6250688004": {
+  "gh-natera:6233380004": {
    "src": "gh-natera",
-   "ext": "6250688004",
-   "title": "Lead Biostatistician (IVD Analytical)",
+   "ext": "6233380004",
+   "title": "Lead Bioinformatics & Machine Learning Scientist (Epigenomics)",
    "company": "Natera",
    "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6233380004",
    "salary": "",
    "posted": "2026-11-20",
    "snippet": "",
@@ -11374,7 +11348,7 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-natera:6250688004",
+   "id": "gh-natera:6233380004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11401,6 +11375,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6253508004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-23"
+  },
+  "gh-natera:6250688004": {
+   "src": "gh-natera",
+   "ext": "6250688004",
+   "title": "Lead Biostatistician (IVD Analytical)",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6250688004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6250688004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11693,32 +11693,6 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-natera:6296009004": {
-   "src": "gh-natera",
-   "ext": "6296009004",
-   "title": "Senior Biostatistician (IVD Analytical)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6296009004",
-   "salary": "",
-   "posted": "2026-12-17",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6296009004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-18",
-   "initial": false,
-   "lastSeen": "2026-12-23"
-  },
   "gh-natera:6291448004": {
    "src": "gh-natera",
    "ext": "6291448004",
@@ -11745,15 +11719,15 @@
    "initial": false,
    "lastSeen": "2026-12-23"
   },
-  "gh-natera:6187349004": {
+  "gh-natera:6296009004": {
    "src": "gh-natera",
-   "ext": "6187349004",
-   "title": "Senior Biostatistician (Oncology Clinical Studies)",
+   "ext": "6296009004",
+   "title": "Senior Biostatistician (IVD Analytical)",
    "company": "Natera",
-   "location": "US Remote",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6187349004",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6296009004",
    "salary": "",
-   "posted": "2026-11-20",
+   "posted": "2026-12-17",
    "snippet": "",
    "cats": [
     "data"
@@ -11762,13 +11736,13 @@
    "level": "senior",
    "phd": false,
    "flow": false,
-   "remote": true,
+   "remote": false,
    "region": "overseas",
-   "id": "gh-natera:6187349004",
+   "id": "gh-natera:6296009004",
    "group": "歐美生技官網",
    "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
+   "firstSeen": "2026-12-18",
+   "initial": false,
    "lastSeen": "2026-12-23"
   },
   "gh-natera:6188125004": {
@@ -11791,6 +11765,32 @@
    "remote": false,
    "region": "overseas",
    "id": "gh-natera:6188125004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-23"
+  },
+  "gh-natera:6187349004": {
+   "src": "gh-natera",
+   "ext": "6187349004",
+   "title": "Senior Biostatistician (Oncology Clinical Studies)",
+   "company": "Natera",
+   "location": "US Remote",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6187349004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-natera:6187349004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -11953,32 +11953,6 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-natera:6221120004": {
-   "src": "gh-natera",
-   "ext": "6221120004",
-   "title": "Staff Biostatistician (Clinical Validation)",
-   "company": "Natera",
-   "location": "San Carlos, CA",
-   "url": "https://job-boards.greenhouse.io/natera/jobs/6221120004",
-   "salary": "",
-   "posted": "2026-11-20",
-   "snippet": "",
-   "cats": [
-    "data"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": false,
-   "region": "overseas",
-   "id": "gh-natera:6221120004",
-   "group": "歐美生技官網",
-   "source": "Natera",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-23"
-  },
   "gh-natera:6219612004": {
    "src": "gh-natera",
    "ext": "6219612004",
@@ -11999,6 +11973,32 @@
    "remote": true,
    "region": "overseas",
    "id": "gh-natera:6219612004",
+   "group": "歐美生技官網",
+   "source": "Natera",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-23"
+  },
+  "gh-natera:6221120004": {
+   "src": "gh-natera",
+   "ext": "6221120004",
+   "title": "Staff Biostatistician (Clinical Validation)",
+   "company": "Natera",
+   "location": "San Carlos, CA",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6221120004",
+   "salary": "",
+   "posted": "2026-11-20",
+   "snippet": "",
+   "cats": [
+    "data"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": false,
+   "region": "overseas",
+   "id": "gh-natera:6221120004",
    "group": "歐美生技官網",
    "source": "Natera",
    "firstSeen": "2026-12-08",
@@ -13358,32 +13358,6 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6273156004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6273156004",
-   "title": "Clinical Research Associate II",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Spain",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6273156004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "entry",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6273156004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-23"
-  },
   "gh-precisionmedicinegroup:6228148004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6228148004",
@@ -14092,13 +14066,13 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6202606004": {
+  "gh-precisionmedicinegroup:6202620004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202606004",
+   "ext": "6202620004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202606004",
+   "location": "Remote, Slovakia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202620004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14110,8 +14084,8 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202606004",
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6202620004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14144,13 +14118,13 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6202624004": {
+  "gh-precisionmedicinegroup:6202606004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202624004",
+   "ext": "6202606004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Romania",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202624004",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202606004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14162,21 +14136,21 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202624004",
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6202606004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6202620004": {
+  "gh-precisionmedicinegroup:6202609004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202620004",
+   "ext": "6202609004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Slovakia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202620004",
+   "location": "Remote, Serbia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202609004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14189,7 +14163,7 @@
    "flow": false,
    "remote": true,
    "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202620004",
+   "id": "gh-precisionmedicinegroup:6202609004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14222,13 +14196,13 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6202609004": {
+  "gh-precisionmedicinegroup:6202624004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202609004",
+   "ext": "6202624004",
    "title": "Regulatory Manager / Senior Regulatory Manager",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Serbia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202609004",
+   "location": "Remote, Romania",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202624004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14241,7 +14215,7 @@
    "flow": false,
    "remote": true,
    "region": "remote",
-   "id": "gh-precisionmedicinegroup:6202609004",
+   "id": "gh-precisionmedicinegroup:6202624004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14432,32 +14406,6 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6202598004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6202598004",
-   "title": "Senior Clinical Research Associate",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, France",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202598004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "clinical"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202598004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-08",
-   "initial": true,
-   "lastSeen": "2026-12-23"
-  },
   "gh-precisionmedicinegroup:6202610004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6202610004",
@@ -14484,13 +14432,13 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6202584004": {
+  "gh-precisionmedicinegroup:6253912004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6202584004",
+   "ext": "6253912004",
    "title": "Senior Clinical Research Associate",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202584004",
+   "location": "Remote, Hong Kong",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6253912004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14503,7 +14451,7 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6202584004",
+   "id": "gh-precisionmedicinegroup:6253912004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14536,13 +14484,13 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6253912004": {
+  "gh-precisionmedicinegroup:6202584004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6253912004",
+   "ext": "6202584004",
    "title": "Senior Clinical Research Associate",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Hong Kong",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6253912004",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202584004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14555,7 +14503,33 @@
    "flow": false,
    "remote": true,
    "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6253912004",
+   "id": "gh-precisionmedicinegroup:6202584004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-08",
+   "initial": true,
+   "lastSeen": "2026-12-23"
+  },
+  "gh-precisionmedicinegroup:6202598004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6202598004",
+   "title": "Senior Clinical Research Associate",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, France",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6202598004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "clinical"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6202598004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-08",
@@ -14718,32 +14692,6 @@
    "initial": true,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6211877004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6211877004",
-   "title": "Senior Medical Writer/Principal Medical Writer",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Poland",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211877004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "writing"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6211877004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-10",
-   "initial": false,
-   "lastSeen": "2026-12-23"
-  },
   "gh-precisionmedicinegroup:6211899004": {
    "src": "gh-precisionmedicinegroup",
    "ext": "6211899004",
@@ -14764,32 +14712,6 @@
    "remote": true,
    "region": "remote",
    "id": "gh-precisionmedicinegroup:6211899004",
-   "group": "歐美生技官網",
-   "source": "Precision for Medicine（CRO）",
-   "firstSeen": "2026-12-10",
-   "initial": false,
-   "lastSeen": "2026-12-23"
-  },
-  "gh-precisionmedicinegroup:6211892004": {
-   "src": "gh-precisionmedicinegroup",
-   "ext": "6211892004",
-   "title": "Senior Medical Writer/Principal Medical Writer",
-   "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Romania",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211892004",
-   "salary": "",
-   "posted": "2026-12-11",
-   "snippet": "",
-   "cats": [
-    "writing"
-   ],
-   "bio": true,
-   "level": "senior",
-   "phd": false,
-   "flow": false,
-   "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6211892004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -14822,13 +14744,13 @@
    "initial": false,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6211888004": {
+  "gh-precisionmedicinegroup:6210653004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6211888004",
+   "ext": "6210653004",
    "title": "Senior Medical Writer/Principal Medical Writer",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Serbia",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211888004",
+   "location": "Remote, Spain",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6210653004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14840,8 +14762,34 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "remote",
-   "id": "gh-precisionmedicinegroup:6211888004",
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6210653004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-10",
+   "initial": false,
+   "lastSeen": "2026-12-23"
+  },
+  "gh-precisionmedicinegroup:6211877004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6211877004",
+   "title": "Senior Medical Writer/Principal Medical Writer",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Poland",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211877004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "writing"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "overseas",
+   "id": "gh-precisionmedicinegroup:6211877004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -14874,13 +14822,13 @@
    "initial": false,
    "lastSeen": "2026-12-23"
   },
-  "gh-precisionmedicinegroup:6210653004": {
+  "gh-precisionmedicinegroup:6211888004": {
    "src": "gh-precisionmedicinegroup",
-   "ext": "6210653004",
+   "ext": "6211888004",
    "title": "Senior Medical Writer/Principal Medical Writer",
    "company": "Precision for Medicine（CRO）",
-   "location": "Remote, Spain",
-   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6210653004",
+   "location": "Remote, Serbia",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211888004",
    "salary": "",
    "posted": "2026-12-11",
    "snippet": "",
@@ -14892,8 +14840,34 @@
    "phd": false,
    "flow": false,
    "remote": true,
-   "region": "overseas",
-   "id": "gh-precisionmedicinegroup:6210653004",
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6211888004",
+   "group": "歐美生技官網",
+   "source": "Precision for Medicine（CRO）",
+   "firstSeen": "2026-12-10",
+   "initial": false,
+   "lastSeen": "2026-12-23"
+  },
+  "gh-precisionmedicinegroup:6211892004": {
+   "src": "gh-precisionmedicinegroup",
+   "ext": "6211892004",
+   "title": "Senior Medical Writer/Principal Medical Writer",
+   "company": "Precision for Medicine（CRO）",
+   "location": "Remote, Romania",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6211892004",
+   "salary": "",
+   "posted": "2026-12-11",
+   "snippet": "",
+   "cats": [
+    "writing"
+   ],
+   "bio": true,
+   "level": "senior",
+   "phd": false,
+   "flow": false,
+   "remote": true,
+   "region": "remote",
+   "id": "gh-precisionmedicinegroup:6211892004",
    "group": "歐美生技官網",
    "source": "Precision for Medicine（CRO）",
    "firstSeen": "2026-12-10",
@@ -15272,7 +15246,7 @@
    "location": "Seattle, WA",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6268596004",
    "salary": "",
-   "posted": "2026-11-23",
+   "posted": "2026-12-23",
    "snippet": "",
    "cats": [
     "data"
@@ -15298,7 +15272,7 @@
    "location": "Hyderabad, India",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6210395004",
    "salary": "",
-   "posted": "2026-09-29",
+   "posted": "2026-12-23",
    "snippet": "",
    "cats": [
     "data"
@@ -15350,7 +15324,7 @@
    "location": "Hyderabad, India",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6207309004",
    "salary": "",
-   "posted": "2026-09-24",
+   "posted": "2026-12-23",
    "snippet": "",
    "cats": [
     "product"
@@ -15376,7 +15350,7 @@
    "location": "Seattle, WA",
    "url": "https://job-boards.greenhouse.io/truveta/jobs/6150147004",
    "salary": "",
-   "posted": "2026-12-16",
+   "posted": "2026-12-23",
    "snippet": "",
    "cats": [
     "data"
@@ -15740,7 +15714,7 @@
    "location": "Remote (WFH)",
    "url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8969668002",
    "salary": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-22",
    "snippet": "",
    "cats": [
     "data"
@@ -15766,7 +15740,7 @@
    "location": "Remote (WFH)",
    "url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8760843002",
    "salary": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-22",
    "snippet": "",
    "cats": [
     "medical"
@@ -15792,7 +15766,7 @@
    "location": "Remote (WFH)",
    "url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8636987002",
    "salary": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-22",
    "snippet": "",
    "cats": [
     "data"
@@ -15818,7 +15792,7 @@
    "location": "Remote (WFH)",
    "url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8975289002",
    "salary": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-22",
    "snippet": "",
    "cats": [
     "clinical"
@@ -15844,7 +15818,7 @@
    "location": "Remote (WFH)",
    "url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8464777002",
    "salary": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-22",
    "snippet": "",
    "cats": [
     "data"
@@ -15870,7 +15844,7 @@
    "location": "Seattle",
    "url": "https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8959474002",
    "salary": "",
-   "posted": "2026-12-15",
+   "posted": "2026-12-22",
    "snippet": "",
    "cats": [
     "clinical"
@@ -15946,9 +15920,9 @@
    "group": "台灣就業通",
    "name": "台灣就業通（勞動部開放資料）",
    "ok": true,
-   "raw": 1865,
+   "raw": 1866,
    "kept": 2,
-   "lastOk": "2026-12-23T08:00",
+   "lastOk": "2026-12-23T19:26",
    "error": ""
   },
   "yourator": {
@@ -15957,7 +15931,7 @@
    "ok": true,
    "raw": 401,
    "kept": 43,
-   "lastOk": "2026-12-23T08:01",
+   "lastOk": "2026-12-23T19:27",
    "error": ""
   },
   "cde": {
@@ -15966,7 +15940,7 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-23T08:01",
+   "lastOk": "2026-12-23T19:27",
    "error": ""
   },
   "wd-iqvia": {
@@ -16153,9 +16127,9 @@
    "group": "歐美生技官網",
    "name": "Natera",
    "ok": true,
-   "raw": 211,
+   "raw": 210,
    "kept": 44,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:27",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -16164,7 +16138,7 @@
    "ok": true,
    "raw": 38,
    "kept": 14,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:27",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -16173,7 +16147,7 @@
    "ok": true,
    "raw": 26,
    "kept": 9,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:27",
    "error": ""
   },
   "gh-komodohealth": {
@@ -16182,7 +16156,7 @@
    "ok": true,
    "raw": 22,
    "kept": 5,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "gh-abcellera": {
@@ -16191,7 +16165,7 @@
    "ok": true,
    "raw": 36,
    "kept": 15,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
@@ -16199,8 +16173,8 @@
    "name": "Precision for Medicine（CRO）",
    "ok": true,
    "raw": 130,
-   "kept": 73,
-   "lastOk": "2026-12-23T08:28",
+   "kept": 72,
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "gh-healthverity": {
@@ -16209,7 +16183,7 @@
    "ok": true,
    "raw": 13,
    "kept": 2,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "gh-truveta": {
@@ -16218,7 +16192,7 @@
    "ok": true,
    "raw": 36,
    "kept": 7,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "gh-pathai": {
@@ -16227,7 +16201,7 @@
    "ok": true,
    "raw": 16,
    "kept": 5,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "gh-freenome": {
@@ -16236,7 +16210,7 @@
    "ok": true,
    "raw": 29,
    "kept": 8,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
@@ -16245,7 +16219,7 @@
    "ok": true,
    "raw": 27,
    "kept": 6,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   },
   "wd-bdx": {
@@ -16299,7 +16273,7 @@
    "ok": true,
    "raw": 11,
    "kept": 2,
-   "lastOk": "2026-12-23T08:28",
+   "lastOk": "2026-12-23T19:28",
    "error": ""
   }
  }
