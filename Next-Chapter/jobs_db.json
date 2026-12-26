@@ -249,7 +249,7 @@
    "url": "https://www.yourator.co/companies/grapeking/jobs/48692",
    "salary": "NT$ 40,000 - 50,000 (月薪)",
    "posted": "",
-   "snippet": "一個月內更新",
+   "snippet": "一個月前更新",
    "cats": [
     "product"
    ],
@@ -275,7 +275,7 @@
    "url": "https://www.yourator.co/companies/grapeking/jobs/48680",
    "salary": "NT$ 38,000 - 42,000 (月薪)",
    "posted": "",
-   "snippet": "一個月內更新",
+   "snippet": "一個月前更新",
    "cats": [
     "regulatory"
    ],
@@ -14982,9 +14982,9 @@
    "group": "台灣就業通",
    "name": "台灣就業通（勞動部開放資料）",
    "ok": true,
-   "raw": 1799,
+   "raw": 1798,
    "kept": 2,
-   "lastOk": "2026-12-26T03:49",
+   "lastOk": "2026-12-26T18:57",
    "error": ""
   },
   "yourator": {
@@ -14993,7 +14993,7 @@
    "ok": true,
    "raw": 401,
    "kept": 43,
-   "lastOk": "2026-12-26T03:50",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "cde": {
@@ -15002,7 +15002,7 @@
    "ok": true,
    "raw": 10,
    "kept": 4,
-   "lastOk": "2026-12-26T03:50",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "wd-iqvia": {
@@ -15191,7 +15191,7 @@
    "ok": true,
    "raw": 207,
    "kept": 45,
-   "lastOk": "2026-12-26T03:50",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-flatironhealth": {
@@ -15200,7 +15200,7 @@
    "ok": true,
    "raw": 39,
    "kept": 14,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-recursionpharmaceuticals": {
@@ -15209,7 +15209,7 @@
    "ok": true,
    "raw": 26,
    "kept": 9,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-komodohealth": {
@@ -15218,7 +15218,7 @@
    "ok": true,
    "raw": 21,
    "kept": 5,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-abcellera": {
@@ -15227,7 +15227,7 @@
    "ok": true,
    "raw": 40,
    "kept": 15,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-precisionmedicinegroup": {
@@ -15236,7 +15236,7 @@
    "ok": true,
    "raw": 127,
    "kept": 72,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-healthverity": {
@@ -15245,7 +15245,7 @@
    "ok": true,
    "raw": 13,
    "kept": 2,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-truveta": {
@@ -15254,7 +15254,7 @@
    "ok": true,
    "raw": 36,
    "kept": 7,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-pathai": {
@@ -15263,7 +15263,7 @@
    "ok": true,
    "raw": 16,
    "kept": 5,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-freenome": {
@@ -15272,7 +15272,7 @@
    "ok": true,
    "raw": 29,
    "kept": 8,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "gh-adaptivebiotechnologies": {
@@ -15281,7 +15281,7 @@
    "ok": true,
    "raw": 26,
    "kept": 6,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   },
   "wd-bdx": {
@@ -15335,7 +15335,7 @@
    "ok": true,
    "raw": 12,
    "kept": 3,
-   "lastOk": "2026-12-26T03:51",
+   "lastOk": "2026-12-26T18:58",
    "error": ""
   }
  }
